@@ -1,0 +1,90 @@
+% -*- root: ../SpherNavExercisebook.tex -*-
+
+
+\section{\taal{Triangle sphérique et choix de quadrant}{Boldriehoek en kwadrantkeuzes}}
+
+% \taal{\cbl{Données~:} x}{\cbl{Gegevens~:} Een boldriehoek met}
+\taal{Un triangle sphérique avec}{Een boldriehoek met}
+ \begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+      a   & = & \dmprint{103}{48} \\
+        b   & = & \dmprint{79}{12} \\
+        B   & = & \dmprint{59}{57} \\
+        C   & = & \dmprint{39}{38} \\
+      \end{array}
+  \end{eqnarray*}
+
+\cbl{\taal{Question~: Solutionnez complètement le triangle sphérique}{Vraag~: Los de boldriehoek volledig op}.}
+
+ \begin{figure}[!ht]
+    \begin{center}
+      \scalebox{1.0}{\input{./FIGS/OefBDHkwadrant.pdf_t}}
+      \caption{\taal{triangle sphérique de l'énoncé}{boldriehoek van de opgave}}
+      \label{fig:OefBDHkwadrant}
+    \end{center}
+  \end{figure}
+
+\taal{Application de la règle des sinus}{Toepassing van de sinus-regel}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+      \displaystyle\frac{\sin A}{\sin a} & = & \displaystyle\frac{\sin B}{\sin b} \\ \\
+       \sin A & = & \displaystyle\frac{\sin B \sin a}{\sin b} = \frac{\sin \degprint{59.95} \sin \degprint{103.8}}{\sin \degprint{79.2}} = \numprint{0.855761}\\ \\
+%       \sin A & = & \frac{\sin \degprint{59.95} \sin \degprint{103.8}}{\sin \degprint{79.2}} \\
+ %      \sin A & = & \numprint{0.855761} \\
+       A & = &  \degprint{58.84} = \dmprint{58}{51} \\
+      \end{array}
+  \end{eqnarray*}
+
+\taal{ou la solution alternative pour ce}{of de alternatieve oplossing voor deze} $\sin A$, \taal{notamment}{namelijk}
+
+\begin{center}
+$ A = \degprint{121.16} = \dmprint{121}{09}$
+\end{center}
+
+\taal{Comment déterminer laquelle des deux solutions est la bonne}{Hoe weet men nu welke van beide oplossingen de juiste is}~?
+
+\taal{Cherchons une autre formule\footnote{pour éliminer l'ambiguïté, celle-ci doit permettre de déterminer une \textbf{autre} fonction trigonométrique de $A$ que le sinus} qui permet de calculer $A$ avec les éléments donnés (\textit{4 éléments consécutifs})}{Zoeken naar een andere formule\footnote{om de dubbelzinnigheid van de oplossing op te lossen, moet deze formule toelaten om een \textbf{andere} driehoeksmeetkundige functie van $A$ te bepalen dan de sinus} die zou toelaten met de gegeven elementen $A$ te berekenen (\textit{4 opeenvolgende elementen})}~:  
+\begin{center}
+$ \cot a \sin b - \cot A \sin C = \cos b \cos C$
+\end{center}
+
+\taal{et son élaboration donne}{en de uitwerking geeft}
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+            \cot A \sin C & = & \cot a \sin b - \cos b \cos C \\ \\
+            \cot A & = & \displaystyle\frac{\cot a \sin b - \cos b \cos C}{\sin C} \\ \\
+            \tan A & = & \displaystyle\frac{\sin C}{\cot a \sin b - \cos b \cos C} = \numprint{-1.654305}\\ \\
+%\tan A & = & \numprint{-1.654305} \\
+A & = & \degprint{-58.85} = \degprint{301.15} = \dmprint{301}{09} \\
+      \end{array}
+  \end{eqnarray*}
+
+  \taal{ou}{of}
+
+  \begin{center}
+$ A = \degprint{121.15} = \dmprint{121}{09}$
+\end{center}
+
+\taal{mais les propriétés définissantes du triangle sphérique ne permettent que des angles qui appartiennent aux quadrants $I$ ou $II$, donc on ne retient que la seconde solution pour}{maar de definiërende eigenschappen van de boldriehoek laten enkel hoeken toe die behoren tot kwadrant $I$ of $II$, dus we weerhouden enkel de tweede oplossing voor} $\tan A$.\\ \taal{Il s'avère donc dans ce cas-ci que la première solution du}{Blijkt nu dus dat de eerst berekende oplossing van de} $\sin A$ \taal{n'est pas la bonne, mais que dans ce triangle sphérique-ci l'autre solution est la seule bonne}{niet zonder meer de juiste was, maar dat in deze boldriehoek de andere oplossing de enige juiste was}.
+
+\taal{Ceci démontre qu'on doit absolument traîter \textbf{très prudemment} les résultats qui vous sont proposés par votre calculatrice, et qu'on doit tout le temps considérer le choix des quadrants pour contrôler laquelle des deux solutions est la bonne pour le problème posé.\\ On peut également en déduire qu'il est préférable d'utiliser une formule qui détermine \textbf{la (co)tangente ou le cosinus} d'une inconnue, vu que ce-faisant le choix des quadrants sera plus clair\footnote{il y aura notamment toujours seulement une solution des deux qui se situe dans le quadrant $I$ ou $II$ (ce qui constitue une condition définissante à laquelle tant les côtés que les angles d'un triangle sphérique doivent satisfaire)}, plutôt que d'utiliser une formule qui détermine le sinus de l'inconnue. Dans certaines situations, on n'a cependant pas le choix}{Dit toont dat er absoluut \textbf{heel voorzichtig} moet worden omgegaan met de resultaten die door uw rekenmachine worden voorgesteld, en dat men steeds de kwadrantkeuze moet beschouwen om te controleren welke van beide oplossingen de juiste is voor het gestelde vraagstuk.\\ Men kan hieruit eveneens afleiden dat het de voorkeur geniet om een formule te gebruiken die de \textbf{(co)tangens of cosinus} van een onbekende bepaalt, aangezien de kwadrantkeuze hierbij duidelijker zal zijn\footnote{er zal namelijk telkens slechts één van beide oplossingen in kwadrant \textit{I} of \textit{II} liggen (hetgeen een definiërende voorwaarde is waaraan zowel de zijden als de hoeken van een boldriehoek dienen te voldoen)}, eerder dan het gebruik van een formule die de sinus van de onbekende bepaalt. Soms gaat het echter niet anders}.
+
+\taal{Jusqu'à présent, on a donc}{Tot hiertoe hebben we dus}
+  \begin{center}
+$ \cbl{A = \dmprint{121}{09}}$
+\end{center}
+
+\taal{Le conseil donné nous fait opter pour la règle des cosinus pour calculer $c$}{De zonet gegeven tip doet ons voor de cosinus-regel kiezen om $c$ te berekenen}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+            \cos c & = & \cos a \cos b + \sin a \sin b \cos C \\
+\cos c & = & \numprint{0.689967} \\
+\cbl{c} & \cbl{=} & \cbl{\degprint{46.37} = \dmprint{46}{22}} \\
+      \end{array}
+  \end{eqnarray*}
+\taal{ou}{of}
+  \begin{center}
+$ c = \degprint{313.63} = \dmprint{313}{38}$
+\end{center}
+\taal{(qu'on ne doit pas retenir)}{(die we niet hoeven te weerhouden)}.
+

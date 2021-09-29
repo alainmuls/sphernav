@@ -1,0 +1,620 @@
+% -*- root: ../SpherNavExercisebook.tex -*-
+
+%\newpage 
+\section{\taal{Vol Bruxelles-New York}{Vlucht Brussel-New York}}
+\label{section:BxlNY}
+
+% \taal{\cbl{Données~:} }{\cbl{Gegevens~:}}
+\taal{\textsc{Bruxelles} (aéroport), donné par le coordonnées}{\textsc{Brussel} (luchthaven), gegeven door coördinaten}
+\begin{center}
+ N $\dmprint{50}{54.0}$ , E $\dmprint{004}{29.3}$
+\end{center}
+\taal{\textsc{New York} (aéroport), donné par les coordonnées}{\textsc{New York} (luchthaven), gegeven door coördinaten}
+\begin{center}
+ N $\dmprint{40}{38.6}$ , W $\dmprint{073}{46.6}$
+\end{center}
+
+%\newpage 
+\textbf{\cbl{\taal{\newpage Question 1~: Calculez la distance (en km) le long du grand cercle entre \textsc{Bruxelles} et \textsc{New York} (au niveau de la mer)}{Vraag 1~: Bereken de afstand (in km) langsheen de grootcirkel tussen \textsc{Brussel} en \textsc{New York} (op zeeniveau)}.}}
+
+%\crd{\textbf{FIGUUR TOEVOEGEN}} 
+
+\taal{On forme un triangle sphérique, avec les éléments suivants}{We vormen een boldriehoek, met volgende elementen}~: 
+   \begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+      c & = & \degprint{90} - \varphi_{\mbox{Bxl}} = \dmprint{39}{06.0} \\
+     b & = & \degprint{90} - \varphi_{\mbox{NY}} = \dmprint{49}{21.4} \\
+     A & = & \Delta\lambda = \lambda_{\mbox{Bxl}} - \lambda_{\mbox{NY}} = \dmprint{78}{15.9}
+      \end{array}
+  \end{eqnarray*}
+
+\begin{figure}[!ht]
+    \begin{center}
+      \scalebox{1.0}{\input{./FIGS/OefBxlNY1.pdf_t}}
+      \caption{\taal{triangle sphérique pour navigation (orthodrome) Bruxelles}{boldriehoek voor (orthodrome) navigatie Brussel}-New York}
+      \label{fig:OefBxlNY1}
+    \end{center}
+  \end{figure}
+
+\taal{Application de la règle des cosinus}{Toepassing van de cosinus-regel}\footnote{\taal{à travers cet exercice, la précision des éléments des triangles sphériques sera (exceptionnellement) étendue de 2 chiffres significatifs (donc à}{doorheen deze oefening wordt de precisie van de elementen van de boldriehoek (uitzonderlijk) uitgebreid met 2 beduidende cijfers (dus tot op} $10^{-5}$ ° \taal{et à}{en tot op} $\numprint{0.1}''$\taal{ prés) pour pouvoir effectuer une comparaison précise avec ce que}{) om de resultaten met accuraatheid te kunnen vergelijken met wat} \textbf{GeodSolve} \taal{livrera}{zal opleveren}}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+            \cos a & = & \cos b \cos c + \sin b \sin c \cos A \\
+\cos a & = & \numprint{0.602805} \\ \\
+\cbl{a} & \cbl{=} & \cbl{\degprint{52.92892} = \dmsprint{52}{55}{44.1}} \\
+      \begin{array}[!ht]{lcl}
+\mbox{\taal{ou}{of}}\\
+      \end{array}
+&=& \degprint{307.07108} = \dmsprint{307}{04}{15.9}
+      \end{array}
+  \end{eqnarray*}
+\taal{(ce dernier ne doit pas être retenu, vu qu'il ne satisfait pas aux propriétés définissantes d'un triangle sphérique)}{(deze laatste hoeven we niet te weerhouden, want voldoet niet aan de definiërende eigenschappen van een boldriehoek)}\footnote{\taal{ceci est tout de même une solution qui est mathématiquement correcte (mais qu’on ne gardera pas pour des raisons économiques évidentes), car il s'agit alors du chemin parcouru entre $B$ et $C$ en suivant l'arc de grand cercle le plus grand au lieu de l'arc le plus court (donc en suivant le grand cercle de $B$ vers $C$, mais dans l'autre sens)}{dit is wiskundig wél een correcte oplossing (maar die we omwille van evidente economische redenen niet zullen weerhouden), want dit is de weg gevolgd tussen $B$ en $C$ langs de langste grootcirkelboog in plaats van de kortste (dus mits het volgen van de grootcirkel van $B$ naar $C$, maar in de andere zin)}}
+%\newpage 
+
+\taal{\newpage Transformation vers une distance (au niveau de la mer)}{Omzetting naar een afstand (op zeeniveau)}~:
+  \begin{center}
+$ a = \degprint{52.92892} = \numprint{3175.7}' = \numprint{3175.7}$ NM $= \numprint{5881.5} \kilo\meter$
+\end{center}
+(\taal{ou}{of} $\numprint{5881.0}\kilo\meter$ \taal{si on se base sur une circonférence terrestre de}{indien men zich op een aardomtrek van} $\numprint{40000}\kilo\meter$\taal{)}{ baseert)}
+
+\cgr{\taal{Pour certains, la confusion persiste pour comprendre si c’est l’angle}{Voor sommigen blijft er vaak verwarring bestaan of het nu de hoek} ($a$, \taal{dans le cas de cet exercice-ci}{in het geval van deze oefening}) \taal{ou le côté}{of de zijde} ($A$, \taal{dans le cas de cet exercice-ci}{in het geval van deze oefening}) \taal{qui décrit la distance (orthodrome) entre les deux positions terrestres. Pour éliminer cette éventuelle confusion, il est judicieux de reprendre les définitions de l’\textit{angle} et du \textit{côté} d’un triangle sphérique}{is die de (orthodrome) afstand beschrijft tussen de twee aardlocaties. Om deze eventuele verwarring weg te werken, is het raadzaam terug te grijpen naar de definities van de \textit{hoek} en \textit{zijde} van een boldriehoek}.}
+
+\cgr{\taal{L’\textit{angle} d’un triangle sphérique et l’angle formé entre les deux arcs de grand cercle dans le coin considéré du triangle sphérique, donc dans le cas de l’exercice de navigation ce n’est rien d’autre que l’angle entre les deux (demi-)plans méridien des deux positions terrestres. Cet angle ne changerait pas si les positions terrestres étaient choisies plus au nord ou plus au sud sur l’un des méridiens ou sur les deux, donc on comprend facilement qu’il est impossible que cela définisse (de façon univoque) la distance entre les deux endroits.}{De \textit{hoek} van een boldriehoek is de hoek gevormd tussen de twee grootcirkelbogen in het betrokken hoekpunt van de boldriehoek, dus in het geval van de navigatie-oefening is dat niets anders dan de hoek tussen de meridiaan(half)vlakken van beide aardlocaties. Deze hoek verandert niet als aardlocaties noordelijker of zuidelijker zouden worden gekozen op één of beide meridiaancirkels, dus dan begrijpt men vlot dat dat onmogelijk de (ondubbelzinnige) afstand tussen beide locaties kan definiëren.}}
+
+\cgr{\taal{Le \textit{côté} d’un triangle sphérique décrit l’angle qui est couvert par l’arc de grand cercle, comme vu à partir du centre du grand cercle concerné (et donc également à partir du centre de la sphère). Seulement ceci peut traduire la distance en grand cercle entre les deux endroits\footnote{l’expression angulaire pour la distance orthodrome doit alors encore être transformée dans son expression strictement distancielle, en unité de longueur}}{De \textit{zijde} van een boldriehoek beschrijft de hoek die de betrokken grootcirkelboog beslaat, zoals gezien wordt vanuit het midden van de betrokken grootcirkel (en dus ook vanuit het midden van de bol). Enkel dit kan de grootcirkelafstand vertalen tussen beide aardlocaties\footnote{de hoekuitdrukking voor de orthodrome afstand moet dan wel nog omgezet worden naar een strikte afstandsuitdrukking in lengte-eenheden}}.}
+
+\textbf{\cbl{\taal{Question 2~: Calculez l'azimut de départ et d'arrivée pour une navigation en grand cercle de \textsc{Bruxelles} vers}{Vraag 2~: Bereken vertrek- en aankomstazimut voor een grootcirkelnavigatie van \textsc{Brussel} naar} \textsc{New York}.}}
+
+\taal{Application de la règle des cosinus}{Toepassing van de cosinus-regel}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+            \cos b & = & \cos a \cos c + \sin a \sin c \cos B \\ \\
+            \cos B & = & \displaystyle\frac{\cos b - \cos a \cos c}{\sin a \sin c} = \numprint{0.364746}\\ \\
+%\cos B & = & \numprint{0.364746} \\
+\cbl{B} & \cbl{=} & \cbl{\degprint{68.60805} = \dmsprint{68}{36}{29.0}} \\
+      \begin{array}[!ht]{lcl}
+\mbox{\taal{ou}{of}}\\
+      \end{array}
+&=& \degprint{291.39195} = \dmsprint{291}{23}{31.0}
+      \end{array}
+  \end{eqnarray*}
+\taal{(ce dernier ne doit pas être retenu, vu qu'il ne satisfait pas aux propriétés définissantes d'un triangle sphérique)}{(deze laatste hoeven we niet te weerhouden, want voldoet niet aan de definiërende eigenschappen van een boldriehoek)}.
+
+\begin{figure}[!ht]
+    \begin{center}
+      \scalebox{1.0}{\input{./FIGS/OefBxlNY2.pdf_t}}
+      \caption{\taal{interprétation des azimuts pour navigation de Bruxelles vers}{interpretatie van de azimutten voor navigatie van Brussel naar} New York}
+      \label{fig:OefBxlNY2}
+    \end{center}
+  \end{figure}
+
+%\newpage 
+\taal{et vu que le méridien de la destination finale se situe à l'ouest par rapport au méridien de l'endroit de départ (voir Figure}{en aangezien de meridiaan van de eindbestemming zich westelijk bevindt ten opzichte van de meridiaan van de vertrekplaats (zie Figuur}~\vref{fig:OefBxlNY2}), \taal{on obtient l'azimut au départ de \textsc{Bruxelles} de la façon suivante}{bekomt men de azimut bij vertrek te \textsc{Brussel} als volgt}~:
+\begin{center}
+$ \cbl{A'_{\mbox{\small{dep,Bxl}}} = \degprint{360} - B = \dmsprint{291}{23}{31.0}}$
+%$ \cbl{A'_{\mbox{dep,Bxl}} = \degprint{360} - B = \dmprint{291}{23.5}}$
+\end{center}
+
+\taal{Application de la règle des cosinus}{Toepassing van de cosinus-regel}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+            \cos c & = & \cos a \cos b + \sin a \sin b \cos C \\ \\
+            \cos C & = & \displaystyle\frac{\cos c - \cos a \cos b}{\sin a \sin b} = \numprint{0.633295}\\ \\
+%\cos C & = & \numprint{0.633295} \\
+\cbl{C} & \cbl{=} & \cbl{\degprint{50.70633} = \dmsprint{50}{42}{22.8}} \\
+      \begin{array}[!ht]{lcl}
+\mbox{\taal{ou}{of}}\\
+      \end{array}
+&=& \degprint{309.29367} = \dmsprint{309}{17}{37.2}
+      \end{array}
+  \end{eqnarray*}
+\taal{(ce dernier ne doit pas être retenu, vu qu'il ne satisfait pas aux propriétés définissantes d'un triangle sphérique)}{(deze laatste hoeven we niet te weerhouden, want voldoet niet aan de definiërende eigenschappen van een boldriehoek)}.
+
+\taal{et vu que le méridien de la destination finale se situe à l'ouest par rapport à l'endroit de départ (voir Figure}{en aangezien de meridiaan van de eindbestemming zich westelijk bevindt ten opzichte van de meridiaan van de vertrekplaats (zie Figuur}~\vref{fig:OefBxlNY2}), \taal{on obtient l'azimut à l'arrivée à \textsc{New York} de la façon suivante}{bekomt men de azimut bij aankomst te \textsc{New York} als volgt}~:
+\begin{center}
+$ \cbl{A'_{\mbox{\small{arr,NY}}} = C + \degprint{180} = \dmsprint{230}{42}{22.8}}$
+\end{center}
+
+\taal{Donc également ici, on peut constater l'évolution constante et de façon graduelle de l'azimut le long du parcours orthodromique}{Dus ook hier merkt men langsheen de orthodrome navigatie een constante en geleidelijke evolutie van de azimut op}.\\
+\taal{Remarquons également que la position finale se situe plus au sud que la position de départ, mais que malgré tout l'azimut initial pointe plutôt vers le nord que le sud (vu que cet azimut se situe dans le quadrant boussole}{Merken we eveneens op dat de eindpositie zich zuidelijk bevindt ten opzichte van de vertrekpositie, maar dat desondanks de vertrekazimut toch eerder naar het noorden wijst dan naar het zuiden (aangezien deze azimut behoort tot kompas-kwadrant} \emph{IV}).
+
+\begin{vertbar}
+\taal{L’utilisation de la fonction}{Het gebruik van de functie} \textbf{GeodSolve -i} (\taal{voir Figure}{zie Figuur}~\vref{fig:GeodSolve_3_2_vraag1en2}) \taal{donne de nouveau les résultats pour la navigation orthodrome sur la sphère parfaite et sur la surface de}{geeft opnieuw de resultaten voor een orthodrome navigatie op de volmaakte bol en op het oppervlak van} \textsc{WGS84}. \taal{La faute angulaire causée par l’application du modèle de la sphère parfaite pour l’azimut n’est que d’une fraction d’un degré, tandis que la faute en distance ici est de plus ou moins}{De hoekfout veroorzaakt door de toepassing van het vereenvoudigd model van de volmaakte bol op de azimut bedraagt slechts een fractie van een graad, terwijl de afstandsfout hier zowat} $\numprint{0.3}\%$\taal{.}{ bedraagt.}
+
+\begin{figure}[htbp]
+  \begin{center}
+    \includegraphics[width=.7\textwidth]{./FIGS/GeodSolve_3_2_vraag1en2}
+    \caption{\taal{Calcul de l’orthodromie de \textsc{Bruxelles} vers \textsc{New-York} (respectivement) sur la surface de la sphère parfaite et sur la surface de}{Berekening van de orthodromie van \textsc{Brussel} naar \textsc{New-York} (respectievelijk) op het oppervlak van de volmaakte bol en op het oppervlak van} \textsc{WGS84} (\taal{en \textit{degrés-minutes-secondes}, par l’option}{in \textit{graden-minuten-seconden}, via de optie} \textit{-d})}
+    \label{fig:GeodSolve_3_2_vraag1en2}
+  \end{center}
+\end{figure}
+\end{vertbar}
+
+\textbf{\cbl{\taal{Question 3~: Déterminez le temps local (théorique)\footnote{la notion de \emph{temps local (théorique)} est introduit dans ce fascicule pour décrire le décalage horaire, \textbf{purement} dû à la différence en longitude entre deux endroits sur terre~: un décalage de deux endroits en longitude d’exactement \degprint{15} donnera lieu à un décalage en temps local (théorique) d’exactement \hrprint{1}, un décalage en longitude de \degprint{1} donnera un décalage en temps local (théorique) d’exactement $4^{\mbox{m}}$, etc.} (à la minute près) à}{\newpage Vraag 3~: Bepaal de (theoretische) lokale tijd\footnote{het begrip \textit{(theoretische) lokale tijd} wordt in deze bundel ingevoerd om een tijdsverschil te beschrijven, dat \textbf{zuiver} berust op een verschil in lengteligging tussen twee locaties op aarde~: een verschil in lengteligging tussen twee locaties van exact $\degprint{15}$ zal een exact (theoretisch) lokaal tijdsverschil van $\hrprint{1}$ opleveren, een verschil in lengteligging van $\degprint{1}$ zal een (theoretisch) lokaal tijdsverschil geven van exact $4^{\mbox{m}}$, enz.} (op de minuut na) in} \textsc{New York}, \taal{sachant qu'il est exactement}{wetende dat het exact} $\hmprint{12}{00}$ \taal{à \textsc{Bruxelles}}{is te \textsc{Brussel}}}}
+
+\taal{Reprenons l'angle $A$ du triangle sphérique}{We hernemen even de hoek $A$ van de boldriehoek}~:
+\begin{center}
+$A = \Delta\lambda = \lambda_{\mbox{\small{Bxl}}} - \lambda_{\mbox{\small{NY}}} = \dmprint{78}{15.9}$
+%   $A = \Delta\lambda = \lambda_{\mbox{Bxl}} - \lambda_{\mbox{NY}} = \dmprint{78}{15.9}$\\
+\end{center}
+
+\taal{Il suffit de convertir cet angle en unités d'\textit{heures} pour connaître le décalage horaire entre les deux endroits}{Het volstaat deze hoek om te zetten in \textit{uur}-eenheden om het tijdsverschil te kennen tussen beide locaties}~:
+\begin{center}
+   $A = \Delta\lambda = \dmprint{78}{15.9} = \degprint{78.265} = \hrprint{05.2177} = \hmprint{05}{13}$
+\end{center}
+
+\taal{Maintenant il nous reste encore à vérifier si la destination finale se situe à l'ouest ou à l'est par rapport à l'endroit de départ. Dans ce cas-ci c'est à l'ouest, donc là l'horloge retarde}{Nu moet men nog kijken of de meridiaan van de eindbestemming westelijk of oostelijk ligt ten opzichte van deze van de vertreklocatie. In dit geval is het westelijk, dus daar loopt de klok achter}.
+
+\cgr{\taal{Explication}{Verklaring}~:}
+
+\cgr{\taal{Il appartient à la connaissance générale que le soleil se lève à l’est le matin\footnote{cette affirmation sera raffinée et corrigée dans l'Exercice~\ref{section:DagLengte}}, et qu’il se couche à l’ouest le soir. On sait qu’il s’agît d’un mouvement \textit{apparent}, vu que cette observation est causée par la rotation diurne de la Terre autour de son propre axe (et on peut considérer que le soleil se situe dans une direction fixe dans l’espace).\\ Une affirmation plus correcte serait de dire que la Terre tourne autour de son axe dans la direction est dans l’espace (pseudo-)inertiel. Ceci fait de sorte qu’une observation du (cercle horaire du) soleil débute le matin à l’est du méridien de l’observateur, après quoi le méridien de l’observateur évolue vers l’est, se rapprochant ainsi du cercle horaire du soleil. A midi, le méridien de l’observateur croise le cercle horaire du soleil, après quoi le méridien de l’observateur continue à s’éloigner vers l’est du cercle horaire du soleil. Plus tard en soirée, le méridien s’est éloigné de trop vers l’est pour encore pouvoir observer le soleil, donc l’observateur voit disparaître le (cercle horaire du) soleil à l’ouest}{Het behoort tot de algemene kennis dat de zon ‘s ochtends opkomt in het oosten\footnote{deze bewering zal verfijnd en verbeterd worden in Oefening~\ref{section:DagLengte}}, en ‘s avonds ondergaat in het westen. We weten dat dit een \textit{schijnbare} beweging is, want eigenlijk is deze waarneming veroorzaakt door de dagelijkse rotatie van de Aarde rond zijn eigen as (en kunnen we veronderstellen dat de zon in de ruimte in een vaste richting ligt).\\ Een juistere bewering zou dus zijn dat de Aarde in oostelijke richting rond zijn as draait in de (pseudo-)inertiële ruimte. Dit zorgt ervoor dat een waarneming van de (uurcirkel van de) opkomende zon ‘s ochtends begint ten oosten van de meridiaan van de waarnemer, waarna de eigen meridiaan oostwaarts voortschrijdt en de uurcirkel van de zon nadert. ‘s Middags kruist de meridiaan van de waarnemer de uurcirkel van de zon, waarna de meridiaan van de waarnemer zich verder oostwaarts verwijderd van de uurcirkel van de zon. Later in de avond, is de meridiaan van de waarnemer te ver naar het oosten opgeschoven om de zon nog te zien, dus de waarnemer ziet de (uurcirkel van de) zon westwaarts verdwijnen}.}
+
+\cgr{\taal{Voyons maintenant ce qui se passe pour des observateurs différents se trouvant sur des méridiens avoisinants différents, pour ce qui est de la perception du temps. Considérez pour ce faire trois observateurs}{Bekijken we nu wat er voor verschillende waarnemers op verschillende nabij gelegen meridianen gebeurt, qua gewaarwording van de tijd. Beschouw hiertoe drie verschillende waarnemers} $A$, $B$ \taal{et}{en}, $C$, \taal{ordonnés d’une telle façon que}{zodanig geördend zodat} $\lambda_A<\lambda_B<\lambda_C$ (\taal{voir Figure}{zie Figuur}~\ref{fig:Tijdsverloop}), \taal{et supposez qu’on se trouve au moment où le méridien de l’observateur $B$ coïncide avec le cercle horaire du soleil (le \textit{midi astronomique} pour l’observateur $B$). Vu que la Terre tourne vers l’est autour de son axe de rotation par rapport au soleil, cela implique que le méridien de l’observateur $C$ encore plus à l’est a déjà vu passer le cercle horaire du soleil il y a un petit temps, tandis que cela doit encore se passer pour l’observateur $A$ se trouvant plus à l’ouest.\\ \textbf{Conclusion~: Un observateur se situant plus à l’est est en avance de la propre position pour ce qui est de son horloge locale, tandis qu’un observateur se situant plus à l’ouest est en retard de la propre position pour ce qui est de son horloge locale.}}
+{en veronderstel dat we op het ogenblik aanbeland zijn waarop de meridiaan van waarnemer $B$ samenvalt met de uurcirkel van de zon (de \textit{astronomische middag} voor waarnemer $B$). Aangezien de Aarde ten opzichte van de zon oostwaarts draait rond zijn rotatie-as, wil dat zeggen dat de meridiaan van de nog oostelijker gelegen waarnemer $C$ reeds een tijdje geleden de uurcirkel van de zon door zijn meridiaan zag passeren, terwijl dat bij de westelijker gelegen waarnemer $A$ vandaag nog moet gebeuren.\\ \textbf{Conclusie~: Een oostelijker gelegen waarnemer staat dus qua lokale klok voor op de eigen positie, terwijl een westelijker gelegen waarnemer qua lokale klok achterloopt op de eigen positie.}}}
+
+\cgr{\taal{Remarquez que l’emplacement d’un point sur le méridien considéré n’a pas d’importance, ce n’est que la longitude}{Merk hierbij op dat de positie van een punt op de beschouwde meridiaan niet uitmaakt, het is enkel de lengteligging} $\lambda$ \taal{d’une position qui détermine le temps local, et non}{van een positie die de lokale tijd bepaalt, niet} $\varphi$.}
+
+\begin{figure}[htbp]
+  \begin{center}
+    \includegraphics[width=.3\textwidth]{./FIGS/Tijdsverloop}
+    \caption{\taal{3 positions de méridien supposées sur la Terre}{3 veronderstelde meridiaanposities op de Aarde}}
+    \label{fig:Tijdsverloop}
+  \end{center}
+\end{figure}
+
+\taal{Nous devons donc dans ce cas-ci \textbf{soustraire} le décalage horaire de l'heure à \textsc{Bruxelles}}{We moeten in dit geval dus het tijdsverschil \textbf{aftrekken} van het tijdstip te \textsc{Brussel}}~:
+
+\begin{center}
+   \taal{Temps local}{Lokale tijd} \textsc{New York} $ = \hmprint{12}{00} - \hmprint{05}{13} = \cbl{\hmprint{06}{47}}$
+\end{center}
+
+\taal{Remarque~: la différence temporelle calculée est une légère surestimation de la réalité. Pour une exactitude stricte, il faut effectuer une correction d'environ}{Opmerking~: het berekend tijdsverschil is een lichte overschatting van de realiteit. Voor een strikt correcte oplossing, moet er een correctie van om en bij de} \numprint{0.3}\%\footnote{\taal{voir Exercice\ref{section:DagLengte}, Question 8}{zie Oefening \ref{section:DagLengte}, Vraag 8}} \taal{sur la différence temporelle. Dans ce cas-ci, cela donne lieu à une correction d'un peu moins d'une minute}{worden doorgevoerd op het tijdsverschil. In dit geval geeft dit aanleiding tot de correctie met iets minder dan één minuut}.
+%\newpage
+
+\taal{}{\newpage}
+\textbf{\cbl{\taal{Question 4~: Calculez les coordonnées du point qui se trouve parfaitement à mi-chemin entre \textsc{Bruxelles} et}{Vraag 4~: Bereken de coördinaten van het punt dat zich exact halfweg bevindt tussen \textsc{Brussel} en} \textsc{New York}.}}
+
+\taal{Pour résoudre ce problème on doit introduire un nouveau triangle sphérique (voir Figure}{Hiervoor dienen we een nieuwe boldriehoek in te voeren (zie Figuur}~\vref{fig:OefBxlNY3}), \taal{avec les éléments}{met de elementen}~:
+
+\begin{figure}[!ht]
+    \begin{center}
+      \scalebox{0.9}{\input{./FIGS/OefBxlNY3a.pdf_t}}
+      \scalebox{0.9}{\input{./FIGS/OefBxlNY3b.pdf_t}}
+    \caption{\taal{définition d'un nouveau triangle sphérique (à l’intérieur du précédent)}{definitie van een nieuwe boldriehoek (binnen de vorige)}}
+      \label{fig:OefBxlNY3}
+    \end{center}
+  \end{figure}
+%\crd{\textbf{FIGUUR TOEVOEGEN}}
+
+   \begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+      c_2 & = & c = \degprint{90} - \varphi_{\mbox{\small{Bxl}}} = \dmprint{39}{06.0} \\
+      B_2 & = & B = \dmprint{68}{36.5} \\
+      a_2 & = & \displaystyle\frac{a}{2} = \dmprint{26}{27.9} \\
+      \end{array}
+  \end{eqnarray*}
+
+\taal{Remarque importante~: ne \textsc{\textbf{jamais}} construire un raisonnement se basant sur}{Belangrijke opmerking~: \textsc{\textbf{nooit}} een redenering opbouwen op basis van} $A_2=\frac{A}{2}$ \taal{(au lieu de}{in plaats van} $a_2=\frac{a}{2}$), \taal{vu que ce raisonnement serait absolument fautif}{aan gezien deze redenering absoluut verkeerd is}~!
+
+\cbl{\taal{Exercice supplémentaire (ou si vous n'êtes pas persuadé de l'affirmation}{Bijkomende oefening (of als u niet overtuigd bent van de bewering} $A_2\neq\frac{A}{2}$)~: \taal{résolvez le triangle sphérique avec un}{los dan eens de boldriehoek op met een} $A_2=\frac{A}{2}$, \taal{et confirmez que dans ce cas}{en bevestig dat in dat geval} $a_2\neq\frac{a}{2}$.}
+
+\taal{Revenons sur la \textit{Question 4}~: application de la règle des cosinus}{Keren we terug naar \textit{Vraag 4}~: toepassing van de cosinus-regel}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+            \cos b_2 & = & \cos a_2 \cos c_2 + \sin a_2 \sin c_2 \cos B_2 = \numprint{0.797239}\\ \\
+%\cos b_2 & = & \numprint{0.797237} \\
+\cbl{b_2} & \cbl{=} & \cbl{\degprint{37.13272} = \dmsprint{37}{07}{57.8}} \\
+      \begin{array}[!ht]{lcl}
+\mbox{\taal{ou}{of}}\\
+      \end{array}
+&=& \degprint{322.86728} = \dmsprint{322}{52}{02.2}
+      \end{array}
+  \end{eqnarray*}
+\taal{(ce dernier ne doit pas être retenu, vu qu'il ne satisfait pas aux propriétés définissantes d'un triangle sphérique)}{(deze laatste hoeven we niet te weerhouden, want voldoet niet aan de definiërende eigenschappen van een boldriehoek)}\footnote{\taal{la solution non-retenue correspond de nouveau à la longueur d’une navigation hypothétique le long du côté le plus long du grand cercle}{de niet-weerhouden oplossing stemt opnieuw overeen met de lengte van een hypothetische navigatie langsheen de langste kant van de grootcirkel}}.
+%\newpage 
+\begin{center}
+\cbl{$\varphi_{1/2} = \degprint{90} - b_2 = + \dmsprint{52}{52}{02.2} = \hdmsprint{N}{52}{52}{02.2}$}
+\end{center}
+
+\taal{Application de la règle des cosinus}{Toepassing van de cosinus-regel}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+            \cos a_2 & = & \cos b_2 \cos c_2 + \sin b_2 \sin c_2 \cos A_2 \\ \\
+            \cos A_2 & = & \displaystyle\frac{\cos a_2 - \cos b_2 \cos c_2}{\sin b_2 \sin c_2} = \numprint{0.726306}\\ \\
+%\cos A_2 & = & \numprint{0.726296} \\
+\cbl{A_2} & \cbl{=} & \cbl{\degprint{43.42240} = \dmsprint{43}{25}{20.6}} \\
+      \begin{array}[!ht]{lcl}
+\mbox{\taal{ou}{of}}\\
+      \end{array}
+&=& \degprint{316.57760} = \dmsprint{316}{34}{39.4}
+      \end{array}
+  \end{eqnarray*}
+\taal{(ce dernier ne doit pas être retenu, vu qu'il ne satisfait pas aux propriétés définissantes d'un triangle sphérique)}{(deze laatste hoeven we niet te weerhouden, want voldoet niet aan de definiërende eigenschappen van een boldriehoek)}.
+
+\taal{et l'angle $A_2$ exprime à quel angle}{en de hoek $A_2$ drukt uit met welke hoek} $\Delta\lambda$ \taal{plus à l'ouest se situe le point, par rapport à}{het punt westelijker gelegen is dan} $\lambda_{\mbox{\small{Bxl}}}$, \taal{donc}{dus}
+
+\begin{center}
+\cbl{$\lambda_{1/2} = \lambda_{\mbox{\small{Bxl}}} - A_2 = -\dmsprint{038}{56}{02.6}=\hdmsprint{W}{038}{56}{02.6}$}
+\end{center}
+
+\cbl{\taal{Variante~: vous pouvez refaire l’exercice, mais en effectuant le calcul du point de vue de}{Variante~: u kan dezelfde oefening hermaken, maar mits nu de berekening te maken vanuit het standpunt van} \textsc{New York}. \taal{Le résultat final doit bien évidemment être identique à la solution trouvée ci-dessus}{Het uiteindelijk resultaat moet uiteraard identiek zijn aan bovenstaande oplossing}.}
+
+\begin{vertbar}
+\taal{L’utilisation de la fonction}{Het gebruik van de functie} \textbf{GeodSolve -i} (\taal{voir Figure}{zie Figuur}~\vref{fig:GeodSolve_3_2_vraag4}) \taal{donne de nouveau les résultats pour la sphère parfaite et sur la surface de}{geeft opnieuw de resultaten voor de volmaakte bol en op het oppervlak van} \textsc{WGS84}. \taal{Les coordonnées géographiques du point à mi-chemin (pour la sphère parfaite) correspondent aux valeurs qu’on a calculées ci-dessus}{De geografische coördinaten van het punt halfweg (voor de volmaakte bol) stemmen overeen met de hierboven berekende waarden}.
+
+\begin{figure}[htbp]
+  \begin{center}
+    \includegraphics[width=.94\textwidth]{./FIGS/GeodSolve_3_2_vraag4}
+    \caption{\taal{Calcul du point à mi-chemin de l’orthodromie entre \textsc{Bruxelles} et \textsc{New-York} (respectivement) sur la surface de la sphère parfaite et sur la surface de}{Berekening van het punt halfweg de orthodromie tussen \textsc{Brussel} en \textsc{New-York} (respectievelijk) op het oppervlak van de volmaakte bol en op het oppervlak van} \textsc{WGS84} (\taal{en \textit{degrés-minutes-secondes}, par l’option}{in \textit{graden-minuten-seconden}, via de optie} \textit{-d})}
+    \label{fig:GeodSolve_3_2_vraag4}
+  \end{center}
+\end{figure}
+\end{vertbar}
+
+
+\newpage
+\textbf{\cbl{\taal{Question 5~: Calculez les coordonnées du point le plus nordique qui est atteint lors de la navigation en grand cercle entre \textsc{Bruxelles} et}{Vraag 5~: Bereken de coördinaten van het meest noordelijke punt dat wordt bereikt bij de grootcirkelnavigatie tussen \textsc{Brussel} en} \textsc{New York}.}}
+
+\taal{Pour résoudre ceci, on a besoin d'un nouveau triangle sphérique (à l’intérieure de l’original), avec les éléments}{Hiervoor is een nieuwe boldriehoek nodig (binnen de oorspronkelijke), met de elementen}~:
+
+\begin{figure}[!ht]
+    \begin{center}
+      \scalebox{1.0}{\input{./FIGS/OefBxlNY4.pdf_t}}
+      \caption{\taal{le point le plus nordique $N$ de la navigation en grand cercle}{het meest noordelijke punt $N$ van de grootcirkelnavigatie}}
+      \label{fig:OefBxlNY4}
+    \end{center}
+  \end{figure}
+%\crd{\textbf{FIGUUR TOEVOEGEN}}
+
+   \begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+      c_3 & = & c = \degprint{90} - \varphi_{\mbox{\small{Bxl}}} = \dmprint{39}{06.0} \\
+      B_3 & = & B = \dmprint{68}{36.5} \\
+      C_3 & = & \degprint{90} \\
+      \end{array}
+  \end{eqnarray*}
+
+\taal{Application de la règle des sinus}{Toepassing van de sinus-regel}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+      \displaystyle\frac{\sin b_3}{\sin B_3} & = & \displaystyle\frac{\sin c_3}{\sin C_3} = \frac{\sin c_3}{\sin \degprint{90}} = \sin c_3 \\ \\
+        %\frac{\sin b_3}{\sin B_3} & = & \frac{\sin c_3}{\sin \degprint{90}} \\
+         % \frac{\sin b_3}{\sin B_3} & = & \sin c_3 \\      
+          \sin b_3 & = & \sin c_3 \sin B_3 = \numprint{0.587227}\\ \\     
+%            \sin b_3 & = & \numprint{0.587228} \\
+\cbl{b_3} & \cbl{=} & \cbl{\degprint{35.96045} = \dmsprint{35}{57}{37.6}} \\
+      \begin{array}[!ht]{lcl}
+\mbox{\taal{ou}{of}}\\
+      \end{array}
+&=& \degprint{144.03955} = \dmsprint{144}{02}{22.4}
+      \end{array}
+  \end{eqnarray*}
+\taal{(ce dernier ne doit pas être retenu\footnote{en fait, cette solution est tout de même une solution mathématique valable, car cette solution mène à la latitude du point \textbf{le plus au sud} du même grand cercle (au cas où on poursuivrait la navigation au-delà du point $C$ (\textsc{New York})), vu que pour ce point-là la condition $C_3=\degprint{90}$ est également remplie}, vu qu'on ne s'attend qu'à une réponse dans l'hémisphère nord)}{(deze laatste hoeven we niet te weerhouden\footnote{eigenlijk is dit wél een juiste wiskundige oplossing voor het vraagstuk, want deze oplossing leidt tot de breedteligging van het \textbf{meest zuidelijke} punt van dezelfde grootcirkel (als men deze navigatie voorbij punt $C$ (\textsc{New York}) zou blijven volgen), aangezien ook voor dit punt aan de voorwaarde $C_3=\degprint{90}$ is voldaan}, want we verwachten enkel een oplossing in het noordelijk halfrond)}.
+
+
+\begin{center}
+\cbl{$\varphi_{\mbox{\small{N}}} = \degprint{90} - b_3 = + \dmsprint{54}{02}{22.4} =\hdmsprint{N}{54}{02}{22.4}$}
+\end{center}
+
+\taal{\newpage Pour le calcul de $A_3$ nous avons un peu de peine pour trouver une équation explicite en $A$ (sauf si on utilise l'extension au formulaire de \ref{section:ExtraFormules}), mais vu que}{Voor de berekening van $A_3$ hebben we wat moeite om een expliciete vergelijking te vinden in $A$ (tenzij men het extra stuk formularium van \ref{section:ExtraFormules} gebruikt), maar aangezien} $C_3 = \degprint{90}$, \taal{la plupart des équations du formulaire de base vont se simplifier}{gaan de meeste vergelijkingen van het basis-formularium zich vereenvoudigen}~:
+
+\cbl{\taal{Méthode 1~: 4 éléments consécutifs}{Methode 1~: 4 opeenvolgende elementen.}}
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+      \cot c_3 \sin b_3 - \cot C_3 \sin A_3 & = & \cos b_3 \cos A_3 \\
+\cot c_3 \sin b_3 - \cot \degprint{90} \sin A_3 & = & \cos b_3 \cos A_3 \\
+\cot c_3 \sin b_3 & = & \cos b_3 \cos A_3 \\ \\
+\cos A_3 & = & \displaystyle\frac{\tan b_3}{tan c_3} = \numprint{0.892713}\\ \\
+            %\cos A_3 & = & \numprint{0.892716} \\
+\cbl{A_3} & \cbl{=} & \cbl{\degprint{26.78379} = \dmsprint{26}{47}{01.6}} \\
+      \begin{array}[!ht]{lcl}
+\mbox{\taal{ou}{of}}\\
+      \end{array}
+&=& \degprint{333.21621} = \dmsprint{333}{12}{58.4}
+      \end{array}
+  \end{eqnarray*}
+\taal{(ce dernier ne doit pas être retenu, vu qu'il ne satisfait pas aux propriétés définissantes d'un triangle sphérique)}{(deze laatste hoeven we niet te weerhouden, want voldoet niet aan de definiërende eigenschappen van een boldriehoek)}.
+
+\cbl{\taal{Méthode 2~: 3 angles et 1 côté}{Methode 2~: 3 hoeken en 1 zijde.}}
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+      \cos B_3 & = & - \cos C_3 \cos A_3 + \sin C_3 \sin A_3 \cos b_3 = - \cos \degprint{90} \cos A_3 + \sin \degprint{90} \sin A_3 \cos b_3 \\
+      %\cos B_3 & = & - \cos \degprint{90} \cos A_3 + \sin \degprint{90} \sin A_3 \cos b_3 \\
+ \cos B_3 & = &  \sin A_3 \cos b_3 \\ \\
+ \sin A_3 & = & \displaystyle\frac{\cos B_3}{\cos b_3} = \numprint{0.450625} \\ \\
+%            \sin A_3 & = & \numprint{0.45062} \\
+\cbl{A_3} & \cbl{=} & \cbl{\degprint{26.78379} = \dmsprint{26}{47}{01.6}} \\
+      \begin{array}[!ht]{lcl}
+\mbox{\taal{ou}{of}}\\
+      \end{array}
+&=& \degprint{153.21621} = \dmsprint{153}{12}{58.4}
+      \end{array}
+  \end{eqnarray*}
+\taal{( ce dernier ne doit pas être retenu, car on s'attend à un résultat qui se situe entre le point initial et final, donc avec un}{(deze laatste hoeven we niet te weerhouden, want we verwachten een resultaat dat ligt tussen begin- en eindpunt, dus met een} $\Delta\lambda < A$, \taal{donc un}{dus een} $A_3 < \dmprint{78}{15.9}$).
+
+%\newpage 
+\cbl{\taal{Calcul de}{Berekening} $\lambda_{\mbox{\small{N}}}$~:}
+
+\taal{L'angle $A_3$ décrit un}{Hoek $A_3$ beschrijft een} $\Delta\lambda$ \taal{en direction ouest par rapport à}{in westelijke richting ten opzichte van} $\lambda_{\mbox{\small{Bxl}}}$, \taal{donc on obtient}{dus bekomt men} $\lambda_{\mbox{\small{N}}}$ \taal{de la façon suivante}{op de volgende manier}~:
+ \begin{center}
+\cbl{$ \lambda_{\mbox{\small{N}}} = \lambda_{\mbox{\small{Bxl}}} - A_3 = -\dmsprint{022}{17}{43.6} =\hdmsprint{W}{022}{17}{43.6}$}
+\end{center}
+
+\taal{La position trouvée pour $N$ est représentée sur une carte sur la Figure}{De gevonden positie voor $N$ is op kaart voorgesteld op Figuur}~\ref{fig:googlemaps_3_2_N}.
+
+\begin{figure}[!ht]
+    \begin{center}
+      \scalebox{1.0}{\input{./FIGS/googlemaps_3_2_N.pdf_t}}
+      \caption{\taal{le point le plus nordique $N$ de la navigation en grand cercle, représenté sur une projection directe de Mercator}{het meest noordelijke punt $N$ van de grootcirkelnavigatie, voorgesteld op een rechtstreekse Mercator-projectie}}
+      \label{fig:googlemaps_3_2_N}
+    \end{center}
+  \end{figure}
+
+\cbl{\taal{Proposition de variante~:\\ Il y a moyen de refaire la \emph{question 5}, en considérant le triangle sphérique avec les coins}{\newpage Voorstel van variante~:\\ Het is mogelijk om de \emph{vraag 5} te herdoen, door de boldriehoek te beschouwen met hoekpunten} P, N \taal{et}{en} \textsc{New-York}, \taal{au lieu de celui qu'on a considéré dans la Figure}{in plaats van deze die we beschouwden in Figuur}~\vref{fig:OefBxlNY4}. \taal{Le résultat final}{Het eindresultaat} ($\varphi_{\mbox{N}}, \lambda_{\mbox{N}}$) \taal{doit bien évidemment être identique à celui qu'on vient de trouver}{moet uiteraard identiek zijn aan de oplossing die we zonet hebben gevonden}.}
+
+\begin{vertbar}
+\taal{L’utilisation de la fonction}{Het gebruik van de functie} \textbf{GeodSolve -i} (\taal{voir Figure}{zie Figuur}~\vref{fig:GeodSolve_3_2_vraag5}) \taal{ne permet cette fois-ci pas de résoudre de façon immédiate le problème posé.\\ Mais vu qu’on a calculé ci-dessus les coordonnées géographiques du point le plus nordique (pour la sphère parfaite) de la navigation orthodrome, on peut se servir de}{laat deze keer niet toe om rechtstreeks het gevraagde probleem op te lossen.\\ Aangezien we hierboven echter (voor de volmaakte bol) de geografische coördinaten berekenden van het meest noordelijke punt van de orthodrome navigatie, kunnen we} \textbf{GeodSolve -i} \taal{pour confirmer qu’on obtient bien un azimut d’arrivée de}{gebruiken om te bevestigen dat we bij een orthodrome navigatie van het vertrekpunt uit naar dit meest noordelijke punt, wel degelijk een aankomstazimut vinden van exact} \degprint{270}\taal{ lors d’une navigation orthodrome du point de départ vers ce point le plus nordique. Ceci est bien ce que l’on constate, lors de la première exécution de la commande (pour la sphère parfaite, donc avec l’option \textit{-e} dans la commande, voir Figure}{. Dat is wel degelijk wat we vaststellen, bij de eerste uitvoering van het commando (voor de volmaakte bol; dus met de optie \textit{-e} in het commando, zie Figuur}~\ref{fig:GeodSolve_3_2_vraag5}). \taal{On retrouve également dans l’output de la même commande un azimut de départ qui correspond au}{We vinden eveneens in de output van hetzelfde commando een vertrekazimut terug die overeenstemt met de} $\dmprint{291}{23.5}$ \taal{qui a été trouvé par l’angle $B$ dans le triangle sphérique de la Figure}{die werd gevonden via hoek $B$ in de boldriehoek van Figuur}~\vref{fig:OefBxlNY2}, \taal{ce qui confirme que l’on se trouve toujours bien sur le même orthodrome entre \textsc{Bruxelles} et}{hetgeen bevestigt dat we ons wel degelijk nog steeds op dezelfde orthodroom bevinden tussen \textsc{Brussel} en} \textsc{New York}.\\ \taal{On trouve dans l’output de cette commande également la distance de}{We vinden in de output van dit commando eveneens de afstand van} $\numprint{1834.694590}\kilo\meter$ \taal{qui a été parcourue le long de l’orthodrome pour atteindre ce point le plus nordique à partir de \textsc{Bruxelles} (ceci est donc l’expression en distance de $a_3$ (voir triangle sphérique dans Figure}{die langsheen de orthodroom werd afgelegd om vanuit \textsc{Brussel} dit meest noordelijke punt te bereiken (dit is dus de afstandsuitdrukking voor $a_3$ (zie boldriehoek in Figuur}~\vref{fig:OefBxlNY4}), \taal{mais nous n’avons pas calculé ce côté, vu qu’il ne nous était pas nécessaire pour répondre aux questions posées). Cette distance va toutefois nous aider pour trouver la réponse correspondante pour le point le plus nordique sur la surface de l’ellipsoïde}{maar die zijde hebben we hierboven niet berekend, omdat deze niet nodig was om de gestelde vragen te beantwoorden). Deze afstand gaat ons echter wel helpen om het overeenstemmende antwoord te vinden voor het meest noordelijke punt op de oppervlakte van de ellipsoïde} \textsc{WGS84}.
+
+\begin{figure}[htbp]
+  \begin{center}
+    \includegraphics[width=.84\textwidth]{./FIGS/GeodSolve_3_2_vraag5}
+    \caption{\taal{Calcul de validation et recherche du point le plus au nord de l’orthodromie entre \textsc{Bruxelles} et \textsc{New-York} (respectivement) sur la surface de la sphère parfaite et sur la surface de}{Validatieberekening van en zoektocht naar het meest noordelijke punt van de orthodromie tussen \textsc{Brussel} en \textsc{New-York} (respectievelijk) op het oppervlak van de volmaakte bol en op het oppervlak van} \textsc{WGS84} (\taal{ce dernier par}{deze laatste met} \textit{trial and error} \taal{et des techniques d’interpolation}{en interpolatietechnieken})}
+    \label{fig:GeodSolve_3_2_vraag5}
+  \end{center}
+\end{figure}
+
+\taal{Pour trouver la solution sur la surface de \textsc{WGS84} à l’aide de}{Om met} \textbf{GeodSolve}\taal{, on sait qu’elle va légèrement différer du calcul sur la sphère parfaite. On ne connais plus les coordonnées géographiques correctes du point le plus nordique, mais nous pouvons utiliser la fonction}{ de oplossing te vinden op het oppervlak van \textsc{WGS84}, weten we dat deze lichtjes gaat afwijken van de berekening op de volmaakte bol. We kennen nu niet de correcte geografische coördinaten van het meest noordelijke punt, maar kunnen de} \textbf{GeodSolve}\taal{ avec l’option}{-functie gebruiken met de optie} \textit{-l}, \taal{en entrant les coordonnées de départ connus de \textsc{Bruxelles}, suivi de l’azimut de départ connu (que l’on a obtenu pour la surface \textsc{WGS84}, voir Figure}{mits de gekende begin-coördinaten van \textsc{Brussel} in te geven, gevolgd door de gekende vertrekazimut (die we bekomen hebben voor het \textsc{WGS84}-oppervlak, zie Figuur}~\vref{fig:GeodSolve_3_2_vraag1en2}) \taal{et une estimation de la distance sur laquelle l’orthodrome doit être parcourue (pour ce faire, on utilise la distance qu’on vient de trouver pour la sphère parfaite comme indication de la distance qu’on obtiendra plus ou moins pour}{en een schatting van de afstand waarover de orthodroom dient te worden gevolgd (hiertoe gebruiken we de afstand die we zonet vonden voor de volmaakte bol als aanwijzing van wat de afstand voor} \textsc{WGS84}\taal{, on effectue une première tentative avec}{ ongeveer zal zijn, we doen een eerste poging met} $\numprint{1834}\kilo\meter$, \taal{voir Figure}{zie Figuur}~\ref{fig:GeodSolve_3_2_vraag5}).\\ \taal{La première tentative mène à un azimut d’arrivée de}{De eerste poging leidt tot een aankomstazimut van} $\dmsprint{270}{07}{44.9145}$. \taal{Quand on regarde la Figure}{Als we naar Figuur}~\vref{fig:OefBxlNY4} \taal{pour interprêter cet output, on voit que la distance rentrée semble trop faible pour aboutir au point recherché, car on trouve un azimut qui est supérieure à la valeur recherchée de}{kijken om deze output te interpreteren, zien we dat de ingegeven afstand te klein blijkt om het gezochte punt te vinden, want we vinden een azimut die groter is dan de gezochte waarde van} $\degprint{270}$ \taal{et on se situe en général sur un orthodrome le long duquel l’azimut décroit graduellement au fur et à mesure que la navigation se poursuit.\\ Lors de tentatives successives avec une distance de}{en we bevinden ons in het algemeen op een orthodroom waarlangs de azimut gestaag afneemt in waarde naarmate de navigatie vordert.\\ Bij opeenvolgende pogingen met een afstand van} $\numprint{1840}\kilo\meter$ \taal{et}{en} $\numprint{1850}\kilo\meter$ \taal{on observe qu’on a initialement encore une distance trop courte, mais qu’on a un azimut qui dépasse les}{zien we dat we eerst nog een te korte afstand hanteren, maar dat we bij de laatste poging een azimut vinden die de gewenste} $\degprint{270}$ \taal{voulu lors de la dernière tentative. En appliquant une interpolation intelligente (une sorte de \textit{dichotomie pondérée} (p.m.)), on aboutit relativement aisément à une distance qui mène à une convergence vers l’azimut d’arrivée recherché}{voorbijschiet. Mits een verstandige interpolatie toe te passen (een soort \textit{gewogen dichotomie} (p.m.)), komen we relatief vlot tot een afstand die leidt tot een convergentie naar de gezochte aankomstazimut}.
+
+\taal{On constate que les coordonnées}{We merken dat de coördinaten} $\hdmsprint{N}{54}{03}{26.9}$ ; $\hdmsprint{W}{022}{20}{14.5}$ \taal{qu’on trouve de telle façon pour}{die op die manier gevonden worden voor} \textsc{WGS84} \taal{diffèrent tout de même des}{toch wat verschillen van de} $\hdmsprint{N}{54}{02}{22.4}$ ; $\hdmsprint{W}{022}{17}{43.6}$ \taal{qu’on trouvait pour la sphère parfaite (les deux endroits sont plus ou moins distants de}{die we vonden voor de volmaakte bol (beide locaties liggen ongeveer op} $\numprint{3.4}\kilo\meter$\taal{}{ van elkaar}).
+\end{vertbar}
+
+
+\textbf{\cbl{\taal{Question 6a~: A quelle(s) longitude(s) est-ce que cette navigation croise le cercle parallèle}{\newpage Vraag 6a~: Op welke lengteligging(en) kruist deze navigatie de parallelcirkel} $\varphi_{\mbox{\small{crossing}}}=\degprint{52}$~?}}
+
+\begin{figure}[!ht]
+    \begin{center}
+      \scalebox{1.0}{\input{./FIGS/OefBxlNY5.pdf_t}}
+      \caption{\taal{départ de Bruxelles vers le nord (orthodromie en ligne à tirets noir)}{vertrek vanuit Brussel naar het noorden (orthodromie in zwarte streepjeslijn)}}
+      \label{fig:OefBxlNY5} 
+    \end{center}
+  \end{figure} 
+
+%\crd{\textbf{FIGUUR TOEVOEGEN}}
+
+\taal{On construit un triangle sphérique (voir Figure}{We construeren een boldriehoek (zie Figuur}~\vref{fig:OefBxlNY6}) \taal{avec les éléments}{met elementen}
+ \begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+      c_4 & = & c = \degprint{90} - \varphi_{\mbox{\small{Bxl}}} = \dmprint{39}{06.0} \\
+      B_4 & = & B = \dmprint{68}{36.5} \\
+      b_4 & = & \degprint{90} - \varphi_{\mbox{\small{crossing}}} = \degprint{38} \\
+      \end{array}
+  \end{eqnarray*}
+
+\taal{Application de la règle des sinus}{Toepassing van de sinus-regel}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+      \displaystyle\frac{\sin C_4}{\sin c_4} & = & \displaystyle\frac{\sin B_4}{\sin b_4} \\ \\
+      \sin C_4 & = & \displaystyle\frac{\sin B_4 \sin c_4}{\sin b_4} = \numprint{0.953814}\\ \\
+            %\sin C_4 & = & \numprint{0.953816 } \\
+C_4 & = & \degprint{72.51855} = \dmsprint{72}{31}{06.8} \\
+      \begin{array}[!ht]{lcl}
+\mbox{\taal{ou}{of}}\\
+      \end{array}
+&=& \degprint{107.48145} = \dmsprint{107}{28}{53.2}
+      \end{array}
+  \end{eqnarray*}
+
+\taal{Quelle solution doit-on retenir}{Welke oplossing moeten we weerhouden}~?
+
+\taal{Et bien, pour ce problème-ci la solution n'est pas unique. La réponse à la \textit{Question 5} a revélé que la latitude la plus nordique de la navigation au départ de \textsc{Bruxelles} est de}
+{Wel, voor dit vraagstuk is de oplossing niet uniek. Het antwoord op \textit{Vraag 5} heeft getoond dat de breedtegraad van het meest noordelijke punt van de navigatie bij vertrek uit \textsc{Brussel}}  $\varphi_{\mbox{\small{N}}} = \hdmsprint{N}{54}{02}{22.4}$\taal{.}{ bedraagt.}
+
+\taal{En combinaison avec la constatation précédente et en tenant compte des latitudes de départ et d’arrivée entre \textsc{Bruxelles} et}{In combinatie met vorige vaststelling en rekening houdend met de vertrek- en aankomst-breedte-liggingen van \textsc{Brussel} en} \textsc{New York}\footnote{\taal{notamment dû au fait que les deux latitudes sont inférieure à}{namelijk omwille van het feit dat beide breedteliggingen kleiner zijn dan} $+\degprint{52}$} (\taal{voir Figure}{zie Figuur}~\vref{fig:OefBxlNY1}), \taal{il est évident que durant la navigation orthodrome le cercle parallèle}{is het evident dat de parallelcirkel} $\varphi_{\mbox{\small{crossing}}}=\degprint{52}$ \taal{ne sera pas traversé qu’une seule fois, mais bien deux fois}{tijdens de orthodrome navigatie niet slechts één maal, maar wel degelijk twee maal zal worden doorkruist}.
+
+\taal{Lors de la navigation sur ce grand cercle, on s'engage donc à partir de \textsc{Bruxelles} venant du sud jusqu'au cercle parallèle voulu, ensuite on continue à naviguer vers le nord jusqu'au point le plus nordique de la navigation, pour enfin retourner vers le sud}{Vanuit \textsc{Brussel} komt men dus vanuit het zuiden tot aan de bedoelde parallelcirkel, navigeert nadien verder noordwaarts tot het meest noordelijke punt van de navigatie, om vervolgens opnieuw zuidelijk te navigeren op deze grootcirkel}.
+
+\begin{figure}[!ht]
+    \begin{center}
+       \scalebox{1.0}{\input{./FIGS/OefBxlNY6.pdf_t}}     
+      \caption{\taal{existence de deux intersections de l'orthodrome (noir) avec le cercle parallèle (brun)}{bestaan van twee snijpunten tussen orthodroom (zwart) en parallelcirkel (bruin)}}
+      \label{fig:OefBxlNY6}
+    \end{center}
+  \end{figure}
+
+\cgr{\taal{Jusqu’à présent, lors de la résolution de triangles sphériques, nous avons insisté sur le fait que seulement une des deux solutions goniométriques était la solution correcte, tandis qu’il est important de comprendre que pour certains problèmes les deux solutions peuvent et doivent être considérées comme étant des solutions correctes et possibles}{Tot hiertoe werd er bij het oplossen van boldriehoeken op aangedrongen dat er slechts één van de twee goniometrische oplossingen de juiste was, terwijl het belangrijk is om te begrijpen dat voor een aantal probleemstellingen beide oplossingen kunnen en moeten worden beschouwd als correct en mogelijk}.}
+
+
+\textbf{\cbl{\taal{Question 6b~: Laquelle des deux valeurs pour $C$ correspond avec la première intersection avec le cercle parallèle}{Vraag 6b~: Welke van beide $C$-waarden stemt overeen met de eerste kruising van parallelcirkel} $\varphi_{\mbox{\small{crossing}}}=\degprint{52}$~?}}
+
+\taal{Vu que relativement parlant on navigue vers le nord lors de la première intersection du cercle parallèle, la valeur de $C_4$ correspondante doit absolument}{Aangezien men relatief gesproken noordelijk navigeert bij de eerste kruising van de parallelcirkel, moet de overeenstemmende waarde voor $C_4$ absoluut} $> \degprint{90}$ (\taal{voir Figure}{zie Figuur}~\vref{fig:OefBxlNY6}).\\ 
+\taal{C'est donc bien}{Het is dus} $C_4 = \dmprint{107}{47}$ \taal{qui correspond à la première intersection avec le cercle parallèle}{die overeenstemt met de eerste kruising van de parallelcirkel}.
+
+\taal{On nomme les deux intersections du cercle parallèle (dans leur ordre d'occurrence le long de la navigation), avec respectivement leur valeur pour}
+{We benoemen beide kruisingen van de parallelcirkel (in de volgorde dat ze voorkomen langsheen de navigatie), met elk hun waarde voor} $C_4$~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+            C_{4a} & = & \dmsprint{107}{28}{53.2} \\
+            C_{4b} & = & \dmsprint{72}{31}{06.8} \\
+      \end{array}
+  \end{eqnarray*}
+  \taal{Vu qu'il existe deux intersections, il faudra résoudre deux triangles sphériques différents\footnote{au fait le même type de triangle sphérique, mais avec des valeurs différentes pour les angles} pour trouver les deux solutions}{Aangezien er twee snijpunten bestaan, zal het nodig zijn om twee verschillende\footnote{eigenlijk hetzelfde type boldriehoek, maar met verschillende waarden voor de hoeken} boldriehoeken op te lossen, teneinde beide oplossingen te vinden}.
+
+%\newpage{} 
+\textbf{\cbl{\taal{\newpage (suite) Question 6a~: A quelle(s) longitude(s) est-ce que cette navigation croise le cercle parallèle}{(vervolg) Vraag 6a~: Op welke lengteligging(en) kruist deze navigatie de parallelcirkel} $\varphi_{\mbox{\small{crossing}}}=\degprint{52}$~?}}
+
+\cbl{\taal{Première intersection du cercle parallèle}{Eerste kruising van de parallelcirkel}~:}
+
+\taal{Ceci est un type de triangle sphérique, qui nécessite l'application d'une des formules supplémentaires, notamment}{Dit is een type boldriehoek, waarbij je absoluut één van de extra opgestelde formules van \ref{section:ExtraFormules} nodig hebt, namelijk}
+\begin{center}
+$\cos A_4 = \displaystyle\frac{\sin B_4 \sin C_4 \cos b_4 \cos c_4 - \cos B_4 \cos C_4}{1 - \sin B_4 \sin C_4 \sin b_4 \sin c_4}$
+\end{center}
+
+\taal{ce qui donne}{hetgeen hetvolgende oplevert}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+            \cos A_{\mbox{4a}} & = & \numprint{0.996197} \\ \\
+\cbl{A_{\mbox{4a}}} & \cbl{=} & \cbl{\degprint{4.99877} = \dmsprint{4}{59}{55.6}} \\
+      \begin{array}[!ht]{lcl}
+\mbox{\taal{ou}{of}}\\
+      \end{array}
+&=& \degprint{355.00123} = \dmsprint{355}{00}{04.4}
+      \end{array}
+  \end{eqnarray*}
+\taal{(ce dernier ne doit pas être retenu, vu qu'il ne satisfait pas aux propriétés définissantes d'un triangle sphérique)}{(deze laatste hoeven we niet te weerhouden, want voldoet niet aan de definiërende eigenschap)}
+
+%\newpage
+\taal{et l'angle $A_{\mbox{4a}}$ exprime un}{en de hoek $A_{\mbox{4a}}$ drukt een westelijke} $\Delta\lambda$ \taal{vers l'ouest par rapport à}{uit ten opzichte van} $\lambda_{\mbox{\small{\taal{Bruxelles}{Brussel}}}}$, \taal{donc on obtient}{dus men bekomt} $\lambda_{4a}$ \taal{comme suit}{als volgt}~:
+
+\begin{center}
+\cbl{$\lambda_{\mbox{4a}} = \lambda_{\mbox{\small{\taal{Bruxelles}{Brussel}}}} - A_{\mbox{4a}}  = -\dmsprint{000}{30}{37.6} =\hdmsprint{W}{000}{30}{37.6}$}
+\end{center}
+
+
+\cbl{\taal{Seconde intersection du cercle parallèle}{Tweede kruising van de parallelcirkel}~:}
+
+\taal{Un applique de nouveau la formule supplémentaire de}{Opnieuw gebruik van de extra opgestelde formule van}~\ref{section:ExtraFormules}~:
+\begin{center}
+$\cos A_4 = \displaystyle\frac{\sin B_4 \sin C_4 \cos b_4 \cos c_4 - \cos B_4 \cos C_4}{1 - \sin B_4 \sin C_4 \sin b_4 \sin c_4}$
+\end{center}
+
+\taal{ce qui donne}{hetgeen hetvolgende oplevert}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+            \cos A_{\mbox{4b}} & = & \numprint{0.661720} \\ \\
+\cbl{A_{\mbox{4b}}} & \cbl{=} & \cbl{\degprint{48.56881} = \dmsprint{48}{34}{07.7}} \\
+      \begin{array}[!ht]{lcl}
+\mbox{\taal{ou}{of}}\\
+      \end{array}
+&=& \degprint{311.43119} = \dmsprint{311}{25}{52.3}
+      \end{array}
+  \end{eqnarray*}
+\taal{(ce dernier ne doit pas être retenu, vu qu'il ne satisfait pas aux propriétés définissantes d'un triangle sphérique)}{(deze laatste hoeven we niet te weerhouden, want voldoet niet aan de definiërende eigenschappen van een boldriehoek)}.
+
+\taal{et l'angle $A_{\mbox{4b}}$ exprime un}{en de hoek $A_{\mbox{4b}}$ drukt een Westelijke} $\Delta\lambda$ \taal{vers l'Ouest par rapport à}{uit ten opzichte van} $\lambda_{\mbox{\small{\taal{Bruxelles}{Brussel}}}}$, \taal{donc on obtient}{dus men bekomt} $\lambda_{4b}$ \taal{comme suit}{als volgt}~:
+
+\begin{center}
+\cbl{$\lambda_{\mbox{4b}} = \lambda_{\mbox{\small{\taal{Bruxelles}{Brussel}}}} - A_{\mbox{4b}}  = -\dmsprint{044}{04}{49.7} =\hdmsprint{W}{044}{04}{49.7}$}
+\end{center}
+
+\cgr{\taal{Remarque importante~: Par convention, on ne peut \textbf{jamais} noter des longitudes au-delà de l'intervalle}{Belangrijke opmerking~: Per conventie, mag men \textbf{nooit} lengteliggingen buiten het interval}\\ $[-\degprint{180} , +\degprint{180}]$ \taal{}{publiceren}~!}
+
+\taal{Les deux positions trouvées pour les points d’intersection sont représentées sur une carte sur la Figure}{De twee gevonden posities voor de snijpunten zijn op kaart voorgesteld op Figuur}~\ref{fig:googlemaps_3_2_crossing}. \taal{Au total, 5 positions sur l’orthodrome sont désormais connues, donc on voit sur la carte que le parcours de la navigation orthodrome commence à prendre forme}{In totaal zijn er nu 5 posities op de orthodroom gekend, dus we zien op de kaart het verloop van de orthodrome navigatie stilaan vorm krijgen}.
+
+\begin{figure}[!ht]
+    \begin{center}
+      \scalebox{1.0}{\input{./FIGS/googlemaps_3_2_crossing.pdf_t}}
+      \caption{\taal{les deux points d’intersection calculés sont représentés par des points bleu-foncé sur la projection directe de Mercator (le point le plus nordique $N$, trouvé précédemment, est toujours encore renseigné par un \emph{pindrop} rouge, comme référence)}{de twee berekende snijpunten zijn voorgesteld door donkerblauwe stippen op de  rechtstreekse Mercator-projectie (het voordien gevonden meest noordelijke punt $N$ is nog steeds aangeduid met een rode \emph{pindrop}, bij wijze van referentie)}}
+      \label{fig:googlemaps_3_2_crossing}
+    \end{center}
+  \end{figure}
+
+\cbl{\taal{Variante~: Egalement ici, vous pouvez refaire l’exercice, mais en effectuant le calcul du point de vue de}{Variante~: Ook hier kan u dezelfde oefening hermaken, maar mits nu de berekening te maken vanuit het standpunt van} \textsc{New York}. \taal{Le résultat final doit bien évidemment être identique à la solution trouvée ci-dessus}{Het uiteindelijk resultaat moet uiteraard identiek zijn aan bovenstaande oplossing}.}
+
+\begin{vertbar}
+\taal{L’utilisation de la fonction}{Het gebruik van de functie} \textbf{GeodSolve -i} (\taal{voir Figure}{zie Figuur}~\vref{fig:GeodSolve_3_2_vraag6a}) \taal{ne permet de nouveau pas de résoudre de façon immédiate le problème posé.\\ Mais vu qu’on a calculé ci-dessus les longitudes des points d’intersection de la navigation orthodrome avec}{laat opnieuw niet toe om rechtstreeks het gevraagde probleem op te lossen.\\ Aangezien we hierboven echter (voor de volmaakte bol) de lengteliggingen berekenden van de snijpunten van de orthodrome navigatie met} $\varphi=\degprint{52}$\taal{ (pour la sphère parfaite), on peut se servir de}{, kunnen we} \textbf{GeodSolve -i} \taal{pour confirmer que lors d’une navigation orthodrome du point de départ vers chacun des ces points d’intersection, on obtient bien un orthodrome avec le même azimut de départ que celui de l’orthodrome de \textsc{Bruxelles} vers}{gebruiken om te bevestigen dat we bij een orthodrome navigatie van het vertrekpunt uit naar elk van deze snijpunten, wel degelijk een orthodrome navigatie hebben met eenzelfde vertrekazimut als deze van de orthodroom van \textsc{Brussel} naar} \textsc{New York}, \taal{notamment}{namelijk} $\dmsprint{291}{23}{31.0}$ (\taal{voir \textit{Question 2}}{zie \textit{Vraag 2}}), \taal{ce qui confirme que l’on se trouve toujours bien sur le même orthodrome entre \textsc{Bruxelles} et}{hetgeen bevestigt dat we ons wel degelijk nog steeds op dezelfde orthodroom bevinden tussen \textsc{Brussel} en} \textsc{New York}.
+
+\begin{figure}[htbp]
+  \begin{center}
+    \includegraphics[width=.69\textwidth]{./FIGS/GeodSolve_3_2_vraag6a}
+\caption{\taal{Calcul de l’orthodrome entre \textsc{Bruxelles} et les deux points d’intersection avec}{Berekening van de orthodroom tussen \textsc{Brussel} en de twee snijpunten met} $\varphi=\degprint{52}$, \taal{sur la sphère parfaite}{op de volmaakte bol}}
+    \label{fig:GeodSolve_3_2_vraag6a}
+  \end{center}
+\end{figure}
+
+\taal{Cet output nous livre également les azimuts d’arrivée de (resp.)}{Deze output levert ons ook aankomstazimutten op van (resp.)} $\dmsprint{287}{28}{53.1}$ \taal{et}{en} $\dmsprint{252}{31}{06.8}$, \taal{qui correspondent tous les deux aux azimuts qu’on aurait trouvés à l’aide de}{die beiden overeenstemmen met de azimutten die we met} $C_{4a}$ \taal{et}{en} $C_{4b}$ (\taal{voir début de la \textit{Question 6a})}{zie begin van \textit{Vraag 6a}) zouden gevonden hebben}.
+
+\taal{On trouve dans l’output de cette commande également (pour les points d’intersection respectifs) les distances de}{We vinden in de output van dit commando eveneens (voor de respectievelijke snijpunten) de afstanden van} $\numprint{367.018369}\kilo\meter$ \taal{et}{en} $\numprint{3302.371369}\kilo\meter$ \taal{qui ont été parcourues le long de l’orthodrome pour atteindre ces points d’intersection à partir de \textsc{Bruxelles} (ceci est donc l’expression en distance de $a_{4a}$ et $a_{4b}$ (voir triangle sphérique dans Figure}{die langsheen de orthodroom werd afgelegd om vanuit \textsc{Brussel} deze snijpunten te bereiken (dit is dus de afstandsuitdrukking voor $a_{4a}$ en $a_{4b}$ (zie boldriehoek in Figuur}~\vref{fig:OefBxlNY6}), \taal{mais nous n’avons pas calculé ces côtés, vu qu’ils ne nous étaient pas nécessaires pour répondre aux questions posées). Ces distances vont toutefois nous aider pour trouver les réponses correspondantes pour les points d’intersection recherchés sur la surface de l’ellipsoïde}{maar die zijden hebben we hierboven niet berekend, omdat deze niet nodig waren om de gestelde vragen te beantwoorden). Deze afstanden gaan ons echter wel helpen om de overeenstemmende antwoorden te vinden voor de gezochte snijpunten op de oppervlakte van de ellipsoïde} \textsc{WGS84}.\\ \taal{On applique ici la même approche}{We passen hier dezelfde} \textit{trial and error} \taal{et d’interpolation que dans la \textit{Question 5}, avec les distances estimées du calcul avec la sphère parfaite (voir Figure}{en interpolatie-aanpak toe van \textit{Vraag 5}, met de geschatte afstanden uit de berekening met de volmaakte bol (zie Figuur}~\ref{fig:GeodSolve_3_2_vraag6b})~: \taal{une distance de}{een afstand van} $\numprint{366}\kilo\meter$ \taal{n’atteint pas encore}{bereikt nog geen} $\varphi=\degprint{52}$, \taal{parcontre la distance de}{de afstand van} $\numprint{367}\kilo\meter$ \taal{a bien déjà croisée le}{daarentegen heeft wel reeds de} $\varphi=\degprint{52}$\taal{. Après interpolation, on trouve la premier point d’intersection à une distance de}{ gekruist. Na interpolatie vinden we het eerste snijpunt op een afstand van} $\numprint{366.6191}\kilo\meter$ \taal{du point de départ \textsc{Bruxelles}}{van het vertrekpunt \textsc{Brussel}}.\\ \taal{Pour le second point d’intersection, des distances de}{Voor het tweede snijpunt zitten we op afstanden van} $\numprint{3302}\kilo\meter$ \taal{et}{en} $\numprint{3303}\kilo\meter$ \taal{nous mènent encore au nord de}{nog ten noorden van} $\varphi=\degprint{52}$, \taal{tandis qu’à}{terwijl we op} $\numprint{3322.392}\kilo\meter$ \taal{on est trop loin, vu qu’on a de nouveau croisé}{te ver zitten, want we hebben} $\varphi=\degprint{52}$\taal{. Une interpolation suivante nous livre un second point d’intersection à une distance de}{ opnieuw gekruist. Verdere interpolatie levert een tweede snijpunt op, op een afstand van} $\numprint{3322.2726}\kilo\meter$.
+
+\begin{figure}[htbp]
+  \begin{center}
+    \includegraphics[width=.91\textwidth]{./FIGS/GeodSolve_3_2_vraag6b}
+    \caption{\taal{Recherche des deux points d’intersection de l’orthodromie avec}{Zoektocht naar de twee snijpunten van de orthodromie met} $\varphi=\degprint{52}$ \taal{sur la surface de}{op het oppervlak van} \textsc{WGS84} (\taal{par}{met} \textit{trial and error} \taal{et des techniques d’interpolation}{en interpolatietechnieken})}
+    \label{fig:GeodSolve_3_2_vraag6b}
+  \end{center}
+\end{figure}
+\end{vertbar}
+
+
+\textbf{\cbl{\taal{Question 7~: [UNIQUEMENT POUR POLYTECHNIQUE] Calculez l'azimut et la distance d'une navigation loxodrome de \textsc{Bruxelles} vers}{Vraag 7~: [ENKEL VOOR POLYTECHNIEK] Bereken azimut en afstand van een loxodrome navigatie van \textsc{Brussel} naar} \textsc{New York}.}}
+
+\taal{Les deux équations de la loxodromie, sont}{De twee vergelijkingen van de loxodromie zijn}
+\begin{eqnarray}
+  \label{eq:loxo1}ln
+  \left[
+    \tan
+    \left(
+      \frac{\varphi}{2} + \frac{\pi}{4}
+    \right)
+  \right] &=& \frac{\lambda}{\tan A'} + \mbox{C}\\
+    s_{AB} &=& \frac{R_{\oplus}}{\cos A'}
+  \left|
+    \varphi_B - \varphi_A
+  \right|
+\end{eqnarray}
+
+\taal{L'équation}{De vergelijking}~\vref{eq:loxo1} \taal{est valable dans n'importe quel point de la navigation loxodrome, ce qui fait qu'on peut écrire}{geldt voor eender welk punt doorheen de loxodrome navigatie, hetgeen ons toelaat om te schrijven}
+\begin{eqnarray*}
+  ln
+  \left[
+    \tan
+    \left(
+      \frac{\varphi_{\mbox{\small{NY}}}}{2} + \frac{\pi}{4}
+    \right)
+  \right] &=& \frac{\lambda_{\mbox{\small{NY}}}}{\tan A'} + \mbox{C}\\
+    ln
+  \left[
+    \tan
+    \left(
+      \frac{\varphi_{\mbox{\small{Bxl}}}}{2} + \frac{\pi}{4}
+    \right)
+  \right] &=& \frac{\lambda_{\mbox{\small{Bxl}}}}{\tan A'} + \mbox{C}
+\end{eqnarray*}
+
+\taal{et si on soustrait la deuxième expression de la première, on obtient}{en als men de tweede uitdrukking aftrekt van de eerste, bekomt men}
+\begin{eqnarray*}
+  ln
+  \left[
+    \tan
+    \left(
+      \frac{\varphi_{\mbox{\small{NY}}}}{2} + \frac{\pi}{4}
+    \right)
+  \right] - ln
+  \left[
+    \tan
+    \left(
+      \frac{\varphi_{\mbox{\small{Bxl}}}}{2} + \frac{\pi}{4}
+    \right)
+  \right] &=& \frac{\lambda_{\mbox{\small{NY}}}}{\tan A'} - \frac{\lambda_{\mbox{\small{Bxl}}}}{\tan A'}\\
+     ln
+  \left[ \frac{\tan
+    \left(
+      \frac{\varphi_{\mbox{\small{NY}}}}{2} + \frac{\pi}{4}
+    \right)}{\tan
+    \left(
+      \frac{\varphi_{\mbox{\small{Bxl}}}}{2} + \frac{\pi}{4}
+    \right)}
+  \right]&=& \frac{\lambda_{\mbox{\small{NY}}}-\lambda_{\mbox{\small{Bxl}}}}{\tan A'} \\
+  \tan A' &=& \numprint{5.30033}
+%  A' &=& \degprint{79.3157} \mbox{\taal{ou }{of }} \degprint{259.3157}
+\end{eqnarray*}
+
+\taal{ce qui nous arrange bien, vu que cela fait disparaître la constante d'intégration (inconnue), et nous obtenons une équation qui permet d'isoler et de calculer}{hetgeen ons goed uitkomt, want dit doet de (onbekende) integratieconstante verdwijnen, en we bekomen zodoende een vergelijking die toelaat om} $\tan A'$\taal{.}{ te isoleren en te berekenen.} \taal{}{}$\tan A'$ \taal{ne détermine que l'azimut à}{bepaalt slechts de azimut op} $\degprint{180}$ \taal{près, mais cela ne pose pas de problème, vu que la courbe sur laquelle on navigue est unique\footnote{si on se limite au loxodrome le plus court, et non les variantes théoriques qui englobent en forme de spirale la sphère terrestre (et qui parcourent un chemin beaucoup plus long, voir théorie)} et que la solution à retenir ne dépend donc que du sens dans lequel la dite navigation loxodrome est parcourue}{na, maar dat stelt geen probleem, want de kromme langsheen dewelke we navigeren is uniek\footnote{als we ons beperken tot de kortste loxodroom, niet de theoretische varianten die in spiraalvorm de aardbol omvatten (en een veel langere weg afleggen, zie theorie)} en de oplossing hangt dus enkel af van de zin volgens dewelke de bedoelde loxodrome navigatie wordt gevolgd}.\\
+\taal{Ceci mène à}{Dit leidt tot}
+\begin{eqnarray*}
+ % \tan A' &=& \numprint{5.30033}\\
+  \cbl{A'} & \cbl{=} & \degprint{079.3157} \mbox{\taal{ou }{of }} \cbl{\degprint{259.3157}}
+\end{eqnarray*}
+
+\taal{Il est clair que pour une navigation de \textsc{Bruxelles} vers}{Het is duidelijk dat we voor een navigatie van \textsc{Brussel} naar} \textsc{New York}, \taal{c'est bien le deuxième azimut qu'il y a lieu de retenir}{wel degelijk de tweede azimut moeten weerhouden}.
+
+\taal{Remarque~: Comparez cet azimut (constant) avec l’azimut orthodrome qui de son côté évoluait graduelement de plus ou moins}{Opmerking~: Vergelijk deze (constante) azimut met de orthodrome azimut die op zijn beurt gradueel evolueerde van om en bij de} $\degprint{291}$ \taal{vers}{naar} $\degprint{231}$ (\taal{voir}{zie} \emph{\taal{Question}{Vraag} 2}).
+%\newpage 
+
+\taal{Pour ce qui est de la distance loxodrome entre les deux points, on trouve}{Voor de loxodrome afstand tussen beide punten, vinden we}
+\begin{center}
+\cbl{$s_{\mbox{\small{Bxl-NY}}}= \numprint{6147.45}\kilo\meter$}
+\end{center}
+
+\taal{ce qui est bien}{hetgeen wel degelijk} ($\numprint{265.95}\kilo\meter$) \taal{plus long que la distance orthodrome calculée dans la \emph{Question 1}}{langer is dan de in \emph{Vraag 1} berekende orthodrome afstand}.
+
+

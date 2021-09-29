@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <name>3.7 spherical triangle 1</name>
+    <description><![CDATA[navigation triangle Karachi-Perth]]></description>
+    <Style id="style1">
+      <IconStyle>
+        <Icon>
+          <href>//maps.google.com/mapfiles/ms/icons/blue-dot.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="style2">
+      <LineStyle>
+        <color>40000000</color>
+        <width>3</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>A600CC33</color>
+        <fill>0</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="style3">
+      <LineStyle>
+        <color>E60000FF</color>
+        <width>15</width>
+      </LineStyle>
+    </Style>
+    <Placemark>
+      <name>shperical triangle 1</name>
+      <description><![CDATA[spherical triangle 1]]></description>
+      <styleUrl>#style2</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <tessellate>1</tessellate>
+            <coordinates>
+              0,90,0
+              66.984722,24.790556,0.000000
+              115.733889,-32.054444,0.000000
+              0,90,0
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+  </Document>
+</kml>

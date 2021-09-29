@@ -1,0 +1,107 @@
+
+
+
+\begin{figure}[!ht]
+  \centering \scalebox{0.8}{\input{./ORBITMAN/FIGS/inclinatie3D.pdf_t}}
+  \caption{Transformation du $\Delta i$ souhaité vers un angle spatial
+    $\Delta i'$}
+  \label{fig:inclinatie3D}
+\end{figure}
+
+En se servant de l'indicatrice de direction vue dans \textit{AS005}, on peut
+aisément décrire la problème géométrique posé. On fixe pour ce problème-ci
+une indicatrice spécifique, composée de
+\begin{itemize}
+\item le noeud ascendant $N$ comme point et centre de référence
+\item la ligne des noeuds $NON'$ comme axe (à travers le point de référence
+  $N$), orienté positivement de $N$ vers $N'$
+\item le plan de référence primaire (par définition à travers le point de
+  référence $N$ et perpendiculaire à l'axe de référence $NN'$) est le plan
+  perpendiculaire sur le vecteur position du satellite quand celui-ci se
+  trouve au noeud ascendant $N$
+\item le demi-plan secondaire de référence (par définition délimité par l'axe
+  de référence $NN'$) est le demi-plan se trouvant dans le plan équatorial et
+  qui est orienté selon la direction de parcours du satellite par rapport au
+  noeud ascendant (ceci est le demi-plan à partir duquel on commence à
+  mesurer l'angle d'inclinaison $i$ du plan orbital)
+\item le sens de rotation (par rapport à l'axe de référence orienté $NON'$)
+  est indirect (en concordance avec la convention pour le sens de parcours de
+  $i$)
+\end{itemize}
+
+Dans la figure \ref{fig:inclinatieBDHintro} ci-dessous, les deux plans
+orbitaux sont représentés (en perspective) en deux couleurs différentes, pour
+ainsi dire orientés autour de la ligne des noeuds commune $NON'$ comme une
+\textit{charnière}. Dans chacun de ces plans orbitaux, l'orientation du
+vecteur vitesse est défini respectivement par $\alpha_1$ et $\alpha_2$, par
+rapport au vecteur position $\vec{r_N}$ du satellite dans le noeud
+(ascendant).
+
+\begin{figure}[!ht]
+  \centering \scalebox{0.7}{\input{./ORBITMAN/FIGS/inclinatieBDHintro.pdf_t}}
+  \caption{Géométrie relative des differents angles spatiaux}
+  \label{fig:inclinatieBDHintro}
+\end{figure}
+
+Quand on décrit la géométrie du problème d'une telle façon, on parvient assez
+facilement à en faire un triangle sphérique\footnote{voir pour ceci et pour
+  la formule en \textit{cos} utilisée plus loin le chapitre correspondant
+  dans le cours \textsc{AS005} de 3 Pol} qui fixe la description des
+différentes directions et de leur positions relatives.\\ Nous considérons
+pour ce faire la sphère (voir figure \ref{fig:inclinatieBDH}) centrée sur le
+noeud ascendant $N$, et ayant comme sommet du triangle sphérique la direction
+$\vec{NN'}$. Les deux autres sommets du triangle sphérique sont alors les
+directions $\vec{V_1}$ et $\vec{V_2}$.
+
+\begin{figure}[!ht]
+  \centering \scalebox{0.8}{\input{./ORBITMAN/FIGS/inclinatieBDH.pdf_t}}
+  \caption{Triangle sphérique pour la transformation du $\Delta i$ souhaité
+    vers l'angle spatial $\Delta i'$}
+  \label{fig:inclinatieBDH}
+\end{figure}
+
+Ceci nous mène vers une résolution facile, se servant de la formule
+
+\begin{displaymath}
+  \cos a = \cos b \cos c + \sin b \sin c \cos A
+\end{displaymath}
+
+ce qui donne pour le problème posé (nous avons déjà démontré qu' $\alpha$
+doit être conservé, donc $\alpha_1 = \alpha_2 = \alpha$ )~:
+
+\begin{equation}
+  \label{eq:34}
+  \cos \Delta i' = \cos^2 \alpha + \sin^2 \alpha . \cos \Delta i
+\end{equation}
+
+Après, la géométrie pour trouver $\Delta V$ peut être analysée endéans le
+plan dans lequel $\vec{V_1}$ et $\vec{V_2}$ se trouvent
+(Figure~\vref{fig:modifinclinatie}).
+
+
+\begin{figure}[!ht]
+  \centering \scalebox{0.8}{\input{./ORBITMAN/FIGS/modifinclinatie.pdf_t}}
+  \caption{Modification de l'inclinaison de l'orbite}
+  \label{fig:modifinclinatie}
+\end{figure}
+
+Le résolution géométrique donne
+
+\begin{equation}
+  \label{eq:32}
+  % \Delta V = \displaystyle 2 V \sin \left( \frac{i_2 - i_1}{2} \right)
+  \Delta V = \displaystyle 2 V \sin \frac{\Delta i'}{2}
+\end{equation}
+
+En combinant les équations \ref{eq:34} et \ref{eq:32}, on obtient
+
+\begin{displaymath}
+  \Delta V = 2.V.\sin \alpha . \sin \frac{\Delta i}{2} = 2.\frac{h}{r}. \sin \frac{\Delta i}{2} 
+\end{displaymath}
+
+Pour une variation $\Delta i$ donnée de l'inclinaison, l'impulsion de vitesse
+$\Delta V$ est minimale quand la manoeuvre a lieu aussi loin que possible de
+la masse attirante. La manoeuvre orbitale est donc effectuée de façon
+optimale dans le noeud qui est le plus rapproché de l'apogée.
+
+\end{vertbar}

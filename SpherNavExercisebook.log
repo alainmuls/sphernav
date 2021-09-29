@@ -1,0 +1,2269 @@
+This is pdfTeX, Version 3.14159265-2.6-1.40.17 (TeX Live 2016/Debian) (preloaded format=pdflatex 2016.9.7)  30 JUL 2021 18:21
+entering extended mode
+ restricted \write18 enabled.
+ %&-line parsing enabled.
+**/home/puf/Documents/CURSUSSEN/SPHERNAV/SpherNavExercisebook.tex
+(/home/puf/Documents/CURSUSSEN/SPHERNAV/SpherNavExercisebook.tex
+LaTeX2e <2016/03/31>
+Babel <3.9r> and hyphenation patterns for 83 language(s) loaded.
+(/usr/share/texlive/texmf-dist/tex/latex/base/book.cls
+Document Class: book 2014/09/29 v1.4h Standard LaTeX document class
+(/usr/share/texlive/texmf-dist/tex/latex/base/bk12.clo
+File: bk12.clo 2014/09/29 v1.4h Standard LaTeX file (size option)
+)
+\c@part=\count79
+\c@chapter=\count80
+\c@section=\count81
+\c@subsection=\count82
+\c@subsubsection=\count83
+\c@paragraph=\count84
+\c@subparagraph=\count85
+\c@figure=\count86
+\c@table=\count87
+\abovecaptionskip=\skip41
+\belowcaptionskip=\skip42
+\bibindent=\dimen102
+) (/usr/share/texlive/texmf-dist/tex/generic/babel/babel.sty
+Package: babel 2016/04/23 3.9r The Babel package
+(/usr/share/texlive/texmf-dist/tex/generic/babel-dutch/dutch.ldf
+Language: dutch 2005/03/30 v3.8i Dutch support from the babel system
+(/usr/share/texlive/texmf-dist/tex/generic/babel/babel.def
+File: babel.def 2016/04/23 3.9r Babel common definitions
+\babel@savecnt=\count88
+\U@D=\dimen103
+)
+Package babel Info: Making " an active character on input line 132.
+) (/usr/share/texlive/texmf-dist/tex/generic/babel-french/frenchb.ldf
+Language: frenchb 2016/05/14 v3.2c French support from the babel system
+\l@acadian = a dialect from \language\l@french 
+\l@canadien = a dialect from \language\l@french 
+\FB@nonchar=\count89
+\FBcolonskip=\skip43
+\FBthinskip=\skip44
+Package babel Info: Making : an active character on input line 365.
+Package babel Info: Making ; an active character on input line 366.
+Package babel Info: Making ! an active character on input line 367.
+Package babel Info: Making ? an active character on input line 368.
+\FBguillskip=\skip45
+\FBguill@level=\count90
+\FB@everypar=\toks14
+\FB@Mht=\dimen104
+\std@mcc=\count91
+\dec@mcc=\count92
+\listindentFB=\skip46
+\labelwidthFB=\skip47
+\leftmarginFB=\skip48
+\parindentFFN=\dimen105
+\FBfnindent=\skip49
+)) (/usr/share/texlive/texmf-dist/tex/latex/carlisle/scalefnt.sty) (/usr/share/
+texlive/texmf-dist/tex/latex/graphics/keyval.sty
+Package: keyval 2014/10/28 v1.15 key=value parser (DPC)
+\KV@toks@=\toks15
+) (/home/puf/texmf/tex/latex/rmasty/linguabe.sty
+
+LaTeX Warning: You have requested package `linguabe',
+               but the package provides `taal'.
+
+Package: taal 2005/08/05 v1.00 linguabe.sty package (jms)
+
+LaTeX Warning: You have requested package `linguabe',
+               but the package provides `frnlen'.
+
+Package: frnlen 2005/08/05 v1.00 linguabe.sty package (jms)
+) (/usr/share/texlive/texmf-dist/tex/latex/tools/varioref.sty
+Package: varioref 2016/02/16 v1.5c package for extended references (FMi)
+\c@vrcnt=\count93
+) (/home/puf/texmf/tex/latex/rmasty/kmspackage.sty
+Package: kmspackage 2005/08/23 v1.00 kmspackage.sty package (ASGE)
+(/usr/share/texlive/texmf-dist/tex/latex/base/fontenc.sty
+Package: fontenc 2005/09/27 v1.99g Standard LaTeX package
+(/usr/share/texlive/texmf-dist/tex/latex/base/ot1enc.def
+File: ot1enc.def 2005/09/27 v1.99g Standard LaTeX file
+LaTeX Font Info:    Redeclaring font encoding OT1 on input line 48.
+)) (/usr/share/texlive/texmf-dist/tex/latex/ae/ae.sty
+Package: ae 2001/02/12 1.3 Almost European Computer Modern
+(/usr/share/texlive/texmf-dist/tex/latex/base/fontenc.sty
+Package: fontenc 2005/09/27 v1.99g Standard LaTeX package
+(/usr/share/texlive/texmf-dist/tex/latex/base/t1enc.def
+File: t1enc.def 2005/09/27 v1.99g Standard LaTeX file
+LaTeX Font Info:    Redeclaring font encoding T1 on input line 48.
+)
+LaTeX Font Info:    Try loading font information for T1+aer on input line 105.
+(/usr/share/texlive/texmf-dist/tex/latex/ae/t1aer.fd
+File: t1aer.fd 1997/11/16 Font definitions for T1/aer.
+))) (/usr/share/texlive/texmf-dist/tex/latex/ae/aecompl.sty
+Package: aecompl 1998/07/23 0.9 T1 Complements for AE fonts (D. Roegel)
+) (/usr/share/texlive/texmf-dist/tex/latex/aeguill/aeguill.sty
+Package: aeguill 2003/08/02 1.02 AE fonts with french guillemets (D. Roegel)
+) (/usr/share/texlive/texmf-dist/tex/latex/pslatex/pslatex.sty
+Package: pslatex 1996/07/24 v1.2 pslatex emulation (DPC)
+LaTeX Font Info:    Redeclaring symbol font `operators' on input line 65.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  OT1/cmr/m/n --> OT1/ptmcm/m/n on input line 65.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  OT1/cmr/bx/n --> OT1/ptmcm/m/n on input line 65.
+LaTeX Font Info:    Redeclaring symbol font `letters' on input line 66.
+LaTeX Font Info:    Overwriting symbol font `letters' in version `normal'
+(Font)                  OML/cmm/m/it --> OML/ptmcm/m/it on input line 66.
+LaTeX Font Info:    Overwriting symbol font `letters' in version `bold'
+(Font)                  OML/cmm/b/it --> OML/ptmcm/m/it on input line 66.
+LaTeX Font Info:    Redeclaring symbol font `symbols' on input line 67.
+LaTeX Font Info:    Overwriting symbol font `symbols' in version `normal'
+(Font)                  OMS/cmsy/m/n --> OMS/pzccm/m/n on input line 67.
+LaTeX Font Info:    Overwriting symbol font `symbols' in version `bold'
+(Font)                  OMS/cmsy/b/n --> OMS/pzccm/m/n on input line 67.
+LaTeX Font Info:    Redeclaring symbol font `largesymbols' on input line 68.
+LaTeX Font Info:    Overwriting symbol font `largesymbols' in version `normal'
+(Font)                  OMX/cmex/m/n --> OMX/psycm/m/n on input line 68.
+LaTeX Font Info:    Overwriting symbol font `largesymbols' in version `bold'
+(Font)                  OMX/cmex/m/n --> OMX/psycm/m/n on input line 68.
+\symbold=\mathgroup4
+\symitalic=\mathgroup5
+LaTeX Font Info:    Redeclaring math alphabet \mathbf on input line 74.
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
+(Font)                  OT1/cmr/bx/n --> OT1/ptm/bx/n on input line 74.
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `bold'
+(Font)                  OT1/cmr/bx/n --> OT1/ptm/bx/n on input line 74.
+LaTeX Font Info:    Redeclaring math alphabet \mathit on input line 75.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
+(Font)                  OT1/cmr/m/it --> OT1/ptm/m/it on input line 75.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
+(Font)                  OT1/cmr/bx/it --> OT1/ptm/m/it on input line 75.
+) (/home/puf/texmf/tex/latex/rmasty/textcomp.sty
+Package: textcomp 2005/09/27 v1.99g Standard LaTeX package
+Package textcomp Info: Sub-encoding information:
+(textcomp)               5 = only ISO-Adobe without \textcurrency
+(textcomp)               4 = 5 + \texteuro
+(textcomp)               3 = 4 + \textohm
+(textcomp)               2 = 3 + \textestimated + \textcurrency
+(textcomp)               1 = TS1 - \textcircled - \t
+(textcomp)               0 = TS1 (full)
+(textcomp)             Font families with sub-encoding setting implement
+(textcomp)             only a restricted character set as indicated.
+(textcomp)             Family '?' is the default used for unknown fonts.
+(textcomp)             See the documentation for details.
+Package textcomp Info: Setting ? sub-encoding to TS1/1 on input line 71.
+(/usr/share/texlive/texmf-dist/tex/latex/base/ts1enc.def
+File: ts1enc.def 2001/06/05 v3.0e (jk/car/fm) Standard LaTeX file
+)
+LaTeX Info: Redefining \oldstylenums on input line 266.
+Package textcomp Info: Setting cmr sub-encoding to TS1/0 on input line 281.
+Package textcomp Info: Setting cmss sub-encoding to TS1/0 on input line 282.
+Package textcomp Info: Setting cmtt sub-encoding to TS1/0 on input line 283.
+Package textcomp Info: Setting cmvtt sub-encoding to TS1/0 on input line 284.
+Package textcomp Info: Setting cmbr sub-encoding to TS1/0 on input line 285.
+Package textcomp Info: Setting cmtl sub-encoding to TS1/0 on input line 286.
+Package textcomp Info: Setting ccr sub-encoding to TS1/0 on input line 287.
+Package textcomp Info: Setting ptm sub-encoding to TS1/4 on input line 288.
+Package textcomp Info: Setting pcr sub-encoding to TS1/4 on input line 289.
+Package textcomp Info: Setting phv sub-encoding to TS1/4 on input line 290.
+Package textcomp Info: Setting ppl sub-encoding to TS1/3 on input line 291.
+Package textcomp Info: Setting pag sub-encoding to TS1/4 on input line 292.
+Package textcomp Info: Setting pbk sub-encoding to TS1/4 on input line 293.
+Package textcomp Info: Setting pnc sub-encoding to TS1/4 on input line 294.
+Package textcomp Info: Setting pzc sub-encoding to TS1/4 on input line 295.
+Package textcomp Info: Setting bch sub-encoding to TS1/4 on input line 296.
+Package textcomp Info: Setting put sub-encoding to TS1/5 on input line 297.
+Package textcomp Info: Setting uag sub-encoding to TS1/5 on input line 298.
+Package textcomp Info: Setting ugq sub-encoding to TS1/5 on input line 299.
+Package textcomp Info: Setting ul8 sub-encoding to TS1/4 on input line 300.
+Package textcomp Info: Setting ul9 sub-encoding to TS1/4 on input line 301.
+Package textcomp Info: Setting augie sub-encoding to TS1/5 on input line 302.
+Package textcomp Info: Setting dayrom sub-encoding to TS1/3 on input line 303.
+Package textcomp Info: Setting dayroms sub-encoding to TS1/3 on input line 304.
+
+Package textcomp Info: Setting pxr sub-encoding to TS1/0 on input line 305.
+Package textcomp Info: Setting pxss sub-encoding to TS1/0 on input line 306.
+Package textcomp Info: Setting pxtt sub-encoding to TS1/0 on input line 307.
+Package textcomp Info: Setting txr sub-encoding to TS1/0 on input line 308.
+Package textcomp Info: Setting txss sub-encoding to TS1/0 on input line 309.
+Package textcomp Info: Setting txtt sub-encoding to TS1/0 on input line 310.
+Package textcomp Info: Setting futs sub-encoding to TS1/4 on input line 311.
+Package textcomp Info: Setting futx sub-encoding to TS1/4 on input line 312.
+Package textcomp Info: Setting futj sub-encoding to TS1/4 on input line 313.
+Package textcomp Info: Setting hlh sub-encoding to TS1/3 on input line 314.
+Package textcomp Info: Setting hls sub-encoding to TS1/3 on input line 315.
+Package textcomp Info: Setting hlst sub-encoding to TS1/3 on input line 316.
+Package textcomp Info: Setting hlct sub-encoding to TS1/5 on input line 317.
+Package textcomp Info: Setting hlx sub-encoding to TS1/5 on input line 318.
+Package textcomp Info: Setting hlce sub-encoding to TS1/5 on input line 319.
+Package textcomp Info: Setting hlcn sub-encoding to TS1/5 on input line 320.
+Package textcomp Info: Setting hlcw sub-encoding to TS1/5 on input line 321.
+Package textcomp Info: Setting hlcf sub-encoding to TS1/5 on input line 322.
+Package textcomp Info: Setting pplx sub-encoding to TS1/3 on input line 323.
+Package textcomp Info: Setting pplj sub-encoding to TS1/3 on input line 324.
+Package textcomp Info: Setting ptmx sub-encoding to TS1/4 on input line 325.
+Package textcomp Info: Setting ptmj sub-encoding to TS1/4 on input line 326.
+) (/usr/share/texlive/texmf-dist/tex/latex/paralist/paralist.sty
+Package: paralist 2015/12/30 v2.5 Extended list environments
+\pltopsep=\skip50
+\plpartopsep=\skip51
+\plitemsep=\skip52
+\plparsep=\skip53
+\pl@lab=\toks16
+) (/usr/share/texlive/texmf-dist/tex/latex/numprint/numprint.sty
+Package: numprint 2012/08/20 v1.39 Print numbers (HH)
+(/usr/share/texlive/texmf-dist/tex/latex/tools/array.sty
+Package: array 2014/10/28 v2.4c Tabular extension package (FMi)
+\col@sep=\dimen106
+\extrarowheight=\dimen107
+\NC@list=\toks17
+\extratabsurround=\skip54
+\backup@length=\skip55
+)
+\c@nprt@mantissa@digitsbefore=\count94
+\c@nprt@mantissa@digitsafter=\count95
+\c@nprt@exponent@digitsbefore=\count96
+\c@nprt@exponent@digitsafter=\count97
+\nprt@digitwidth=\skip56
+\nprt@sepwidth=\skip57
+\nprt@decimalwidth=\skip58
+\nprt@blockwidth=\skip59
+\nprt@digittoks=\toks18
+\nprt@pretoks=\toks19
+\nprt@posttoks=\toks20
+\nprt@thisdigit=\count98
+\nprt@curpos=\count99
+\nprt@rndpos=\count100
+\c@nprt@digitsfirstblock=\count101
+\c@nprt@blockcnt=\count102
+\c@nprt@cntprint=\count103
+No configuration file `numprint.cfg' found.) (/usr/share/texlive/texmf-dist/tex
+/latex/amsfonts/amssymb.sty
+Package: amssymb 2013/01/14 v3.01 AMS font symbols
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/amsfonts.sty
+Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
+\@emptytoks=\toks21
+\symAMSa=\mathgroup6
+\symAMSb=\mathgroup7
+LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
+(Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
+)) (/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsmath.sty
+Package: amsmath 2016/03/10 v2.15b AMS math features
+\@mathmargin=\skip60
+For additional information on amsmath, use the `?' option.
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amstext.sty
+Package: amstext 2000/06/29 v2.01 AMS text
+(/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsgen.sty
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks22
+\ex@=\dimen108
+)) (/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsbsy.sty
+Package: amsbsy 1999/11/29 v1.2d Bold Symbols
+\pmbraise@=\dimen109
+) (/usr/share/texlive/texmf-dist/tex/latex/amsmath/amsopn.sty
+Package: amsopn 2016/03/08 v2.02 operator names
+)
+\inf@bad=\count104
+LaTeX Info: Redefining \frac on input line 199.
+\uproot@=\count105
+\leftroot@=\count106
+LaTeX Info: Redefining \overline on input line 297.
+\classnum@=\count107
+\DOTSCASE@=\count108
+LaTeX Info: Redefining \ldots on input line 394.
+LaTeX Info: Redefining \dots on input line 397.
+LaTeX Info: Redefining \cdots on input line 518.
+\Mathstrutbox@=\box26
+\strutbox@=\box27
+\big@size=\dimen110
+LaTeX Font Info:    Redeclaring font encoding OML on input line 634.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 635.
+\macc@depth=\count109
+\c@MaxMatrixCols=\count110
+\dotsspace@=\muskip10
+\c@parentequation=\count111
+\dspbrk@lvl=\count112
+\tag@help=\toks23
+\row@=\count113
+\column@=\count114
+\maxfields@=\count115
+\andhelp@=\toks24
+\eqnshift@=\dimen111
+\alignsep@=\dimen112
+\tagshift@=\dimen113
+\tagwidth@=\dimen114
+\totwidth@=\dimen115
+\lineht@=\dimen116
+\@envbody=\toks25
+\multlinegap=\skip61
+\multlinetaggap=\skip62
+\mathdisplay@stack=\toks26
+LaTeX Info: Redefining \[ on input line 2739.
+LaTeX Info: Redefining \] on input line 2740.
+) (/usr/share/texlive/texmf-dist/tex/latex/wasysym/wasysym.sty
+Package: wasysym 2003/10/30 v2.0 Wasy-2 symbol support package
+\symwasy=\mathgroup8
+LaTeX Font Info:    Overwriting symbol font `wasy' in version `bold'
+(Font)                  U/wasy/m/n --> U/wasy/b/n on input line 90.
+) (/usr/share/texlive/texmf-dist/tex/latex/mathcomp/mathcomp.sty
+Package: mathcomp 2001/01/07 v0.1f (TBo)
+\symTC=\mathgroup9
+LaTeX Font Info:    Overwriting symbol font `TC' in version `bold'
+(Font)                  TS1/cmr/m/n --> TS1/cmr/bx/n on input line 25.
+LaTeX Font Info:    Redeclaring math symbol \dagger on input line 47.
+LaTeX Font Info:    Redeclaring math symbol \ddagger on input line 48.
+) (/usr/share/texlive/texmf-dist/tex/latex/SIunits/SIunits.sty
+Package: SIunits 2007/12/02 v1.36 Support for the International System of units
+ (MH)
+
+\@qskwidth=\skip63
+LaTeX Font Info:    Redeclaring font encoding TS1 on input line 46.
+\symgreek=\mathgroup10
+(/usr/share/texlive/texmf-dist/tex/latex/SIunits/SIunits.cfg)
+LaTeX Info: Redefining \usk on input line 576.
+Option `cdot' provided!
+Option `amssymb' provided!
+) (/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
+Package: graphicx 2014/10/28 v1.0g Enhanced LaTeX Graphics (DPC,SPQR)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
+Package: graphics 2016/05/09 v1.0r Standard LaTeX Graphics (DPC,SPQR)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty
+Package: trig 2016/01/03 v1.10 sin cos tan (DPC)
+) (/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg
+File: graphics.cfg 2016/01/02 v1.10 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 96.
+(/usr/share/texlive/texmf-dist/tex/latex/pdftex-def/pdftex.def
+File: pdftex.def 2011/05/27 v0.06d Graphics/color for pdfTeX
+(/usr/share/texlive/texmf-dist/tex/generic/oberdiek/infwarerr.sty
+Package: infwarerr 2016/05/16 v1.4 Providing info/warning/error messages (HO)
+) (/usr/share/texlive/texmf-dist/tex/generic/oberdiek/ltxcmds.sty
+Package: ltxcmds 2016/05/16 v1.23 LaTeX kernel commands for general use (HO)
+)
+\Gread@gobject=\count116
+))
+\Gin@req@height=\dimen117
+\Gin@req@width=\dimen118
+) (/usr/share/texlive/texmf-dist/tex/latex/oberdiek/bmpsize.sty
+Package: bmpsize 2016/05/16 v1.7 Extract size/resolution from bitmap files (HO)
+
+(/usr/share/texlive/texmf-dist/tex/generic/oberdiek/ifpdf.sty
+Package: ifpdf 2016/05/14 v3.1 Provides the ifpdf switch
+)
+Package bmpsize Info: Superseded by pdfTeX in PDF mode on input line 41.
+) (/usr/share/texlive/texmf-dist/tex/latex/graphics/epsfig.sty
+Package: epsfig 1999/02/16 v1.7a (e)psfig emulation (SPQR)
+\epsfxsize=\dimen119
+\epsfysize=\dimen120
+) (/usr/share/texlive/texmf-dist/tex/latex/subfigure/subfigure.sty
+Package: subfigure 2002/03/15 v2.1.5 subfigure package
+\subfigtopskip=\skip64
+\subfigcapskip=\skip65
+\subfigcaptopadj=\dimen121
+\subfigbottomskip=\skip66
+\subfigcapmargin=\dimen122
+\subfiglabelskip=\skip67
+\c@subfigure=\count117
+\c@lofdepth=\count118
+\c@subtable=\count119
+\c@lotdepth=\count120
+****************************************
+* Local config file subfigure.cfg used *
+****************************************
+(/usr/share/texlive/texmf-dist/tex/latex/subfigure/subfigure.cfg)
+\subfig@top=\skip68
+\subfig@bottom=\skip69
+) (/usr/share/texlive/texmf-dist/tex/latex/tools/afterpage.sty
+Package: afterpage 2014/10/28 v1.08 After-Page Package (DPC)
+\AP@output=\toks27
+\AP@partial=\box28
+\AP@footins=\box29
+) (/usr/share/texlive/texmf-dist/tex/latex/colortbl/colortbl.sty
+Package: colortbl 2012/02/13 v1.0a Color table columns (DPC)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/color.sty
+Package: color 2016/05/09 v1.1c Standard LaTeX Color (DPC)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package color Info: Driver file: pdftex.def on input line 144.
+)
+\everycr=\toks28
+\minrowclearance=\skip70
+) (/usr/share/texlive/texmf-dist/tex/latex/a4wide/a4wide.sty
+Package: a4wide 1994/08/30
+(/usr/share/texlive/texmf-dist/tex/latex/ntgclass/a4.sty
+Package: a4 2004/04/15 v1.2g A4 based page layout
+)) (/usr/share/texlive/texmf-dist/tex/latex/tools/xspace.sty
+Package: xspace 2014/10/28 v1.13 Space after command names (DPC,MH)
+) (/usr/share/texlive/texmf-dist/tex/latex/tools/enumerate.sty
+Package: enumerate 2015/07/23 v3.00 enumerate extensions (DPC)
+\@enLab=\toks29
+) (/usr/share/texlive/texmf-dist/tex/latex/tools/indentfirst.sty
+Package: indentfirst 1995/11/23 v1.03 Indent first paragraph (DPC)
+) (/usr/share/texlive/texmf-dist/tex/latex/tools/longtable.sty
+Package: longtable 2014/10/28 v4.11 Multi-page Table package (DPC)
+\LTleft=\skip71
+\LTright=\skip72
+\LTpre=\skip73
+\LTpost=\skip74
+\LTchunksize=\count121
+\LTcapwidth=\dimen123
+\LT@head=\box30
+\LT@firsthead=\box31
+\LT@foot=\box32
+\LT@lastfoot=\box33
+\LT@cols=\count122
+\LT@rows=\count123
+\c@LT@tables=\count124
+\c@LT@chunks=\count125
+\LT@p@ftn=\toks30
+) (/usr/share/texlive/texmf-dist/tex/latex/tools/tabularx.sty
+Package: tabularx 2016/02/03 v2.11 `tabularx' package (DPC)
+\TX@col@width=\dimen124
+\TX@old@table=\dimen125
+\TX@old@col=\dimen126
+\TX@target=\dimen127
+\TX@delta=\dimen128
+\TX@cols=\count126
+\TX@ftn=\toks31
+) (/usr/share/texlive/texmf-dist/tex/latex/tools/multicol.sty
+Package: multicol 2016/04/07 v1.8p multicolumn formatting (FMi)
+\c@tracingmulticols=\count127
+\mult@box=\box34
+\multicol@leftmargin=\dimen129
+\c@unbalance=\count128
+\c@collectmore=\count129
+\doublecol@number=\count130
+\multicoltolerance=\count131
+\multicolpretolerance=\count132
+\full@width=\dimen130
+\page@free=\dimen131
+\premulticols=\dimen132
+\postmulticols=\dimen133
+\multicolsep=\skip75
+\multicolbaselineskip=\skip76
+\partial@page=\box35
+\last@line=\box36
+\maxbalancingoverflow=\dimen134
+\mult@rightbox=\box37
+\mult@grightbox=\box38
+\mult@gfirstbox=\box39
+\mult@firstbox=\box40
+\@tempa=\box41
+\@tempa=\box42
+\@tempa=\box43
+\@tempa=\box44
+\@tempa=\box45
+\@tempa=\box46
+\@tempa=\box47
+\@tempa=\box48
+\@tempa=\box49
+\@tempa=\box50
+\@tempa=\box51
+\@tempa=\box52
+\@tempa=\box53
+\@tempa=\box54
+\@tempa=\box55
+\@tempa=\box56
+\@tempa=\box57
+\c@columnbadness=\count133
+\c@finalcolumnbadness=\count134
+\last@try=\dimen135
+\multicolovershoot=\dimen136
+\multicolundershoot=\dimen137
+\mult@nat@firstbox=\box58
+\colbreak@box=\box59
+\mc@col@check@num=\count135
+) (/usr/share/texlive/texmf-dist/tex/latex/multirow/multirow.sty
+\bigstrutjot=\dimen138
+) (/usr/share/texlive/texmf-dist/tex/latex/fancyhdr/fancyhdr.sty
+\fancy@headwidth=\skip77
+\f@ncyO@elh=\skip78
+\f@ncyO@erh=\skip79
+\f@ncyO@olh=\skip80
+\f@ncyO@orh=\skip81
+\f@ncyO@elf=\skip82
+\f@ncyO@erf=\skip83
+\f@ncyO@olf=\skip84
+\f@ncyO@orf=\skip85
+) (/usr/share/texlive/texmf-dist/tex/latex/srcltx/srcltx.sty
+Package: srcltx 2006/11/12 v1.6 Source specials for inverse search in DVI files
+
+(/usr/share/texlive/texmf-dist/tex/latex/base/ifthen.sty
+Package: ifthen 2014/09/29 v1.1c Standard LaTeX ifthen package (DPC)
+)
+\src@lastline=\count136
+\src@new@everypar=\toks32
+\src@new@output=\toks33
+) (/usr/share/texlive/texmf-dist/tex/latex/caption/caption.sty
+Package: caption 2016/02/21 v3.3-144 Customizing captions (AR)
+(/usr/share/texlive/texmf-dist/tex/latex/caption/caption3.sty
+Package: caption3 2016/02/04 v1.7-139 caption3 kernel (AR)
+Package caption3 Info: TeX engine: e-TeX on input line 67.
+\captionmargin=\dimen139
+\captionmargin@=\dimen140
+\captionwidth=\dimen141
+\caption@tempdima=\dimen142
+\caption@indent=\dimen143
+\caption@parindent=\dimen144
+\caption@hangindent=\dimen145
+)
+\c@ContinuedFloat=\count137
+Package caption Info: longtable package is loaded.
+(/usr/share/texlive/texmf-dist/tex/latex/caption/ltcaption.sty
+Package: ltcaption 2013/06/09 v1.4-94 longtable captions (AR)
+)
+Package caption Info: subfigure package is loaded.
+) (/usr/share/texlive/texmf-dist/tex/latex/answers/answers.sty
+Package: answers 2014/08/24 v2.16 Production of solution sheets in LaTeX2e
+(/usr/share/texlive/texmf-dist/tex/latex/tools/verbatim.sty
+Package: verbatim 2014/10/28 v1.5q LaTeX2e package for verbatim enhancements
+\every@verbatim=\toks34
+\verbatim@line=\toks35
+\verbatim@in@stream=\read1
+)) (/usr/share/texlive/texmf-dist/tex/latex/amscls/amsthm.sty
+Package: amsthm 2015/03/04 v2.20.2
+\thm@style=\toks36
+\thm@bodyfont=\toks37
+\thm@headfont=\toks38
+\thm@notefont=\toks39
+\thm@headpunct=\toks40
+\thm@preskip=\skip86
+\thm@postskip=\skip87
+\thm@headsep=\skip88
+\dth@everypar=\toks41
+) (/usr/share/texlive/texmf-dist/tex/latex/listings/listings.sty
+\lst@mode=\count138
+\lst@gtempboxa=\box60
+\lst@token=\toks42
+\lst@length=\count139
+\lst@currlwidth=\dimen146
+\lst@column=\count140
+\lst@pos=\count141
+\lst@lostspace=\dimen147
+\lst@width=\dimen148
+\lst@newlines=\count142
+\lst@lineno=\count143
+\lst@maxwidth=\dimen149
+(/usr/share/texlive/texmf-dist/tex/latex/listings/lstmisc.sty
+File: lstmisc.sty 2015/06/04 1.6 (Carsten Heinz)
+\c@lstnumber=\count144
+\lst@skipnumbers=\count145
+\lst@framebox=\box61
+) (/usr/share/texlive/texmf-dist/tex/latex/listings/listings.cfg
+File: listings.cfg 2015/06/04 1.6 listings configuration
+))
+Package: listings 2015/06/04 1.6 (Carsten Heinz)
+(/usr/share/texlive/texmf-dist/tex/latex/rotating/rotating.sty
+Package: rotating 2009/03/28 v2.16a rotated objects in LaTeX
+\c@r@tfl@t=\count146
+\rotFPtop=\skip89
+\rotFPbot=\skip90
+\rot@float@box=\box62
+\rot@mess@toks=\toks43
+) (/usr/share/texlive/texmf-dist/tex/latex/changebar/changebar.sty
+Package: changebar 2005/09/18 v3.5c Indicate changes with marginal bars
+\cb@nextpoint=\count147
+\cb@topleft=\count148
+\cb@topright=\count149
+\cb@botleft=\count150
+\cb@botright=\count151
+\cb@cnta=\count152
+\cb@cntb=\count153
+\cb@dima=\dimen150
+\cb@curbarwd=\dimen151
+\cb@page=\count154
+\cb@pagecount=\count155
+\cb@odd@left=\dimen152
+\cb@odd@right=\dimen153
+\cb@even@left=\dimen154
+\cb@even@right=\dimen155
+\cb@writexy=\write3
+\cb@readxy=\read2
+\openout3 = `SpherNavExercisebook.cb2'.
+
+\changebarwidth=\skip91
+\deletebarwidth=\skip92
+\changebarsep=\skip93
+\c@changebargrey=\count156
+\cb@write=\write4
+\cb@read=\read3
+\openout4 = `SpherNavExercisebook.cb'.
+
+) (/usr/share/texlive/texmf-dist/tex/latex/hyperref/hyperref.sty
+Package: hyperref 2016/05/05 v6.83n Hypertext links for LaTeX
+(/usr/share/texlive/texmf-dist/tex/generic/oberdiek/hobsub-hyperref.sty
+Package: hobsub-hyperref 2016/05/16 v1.14 Bundle oberdiek, subset hyperref (HO)
+
+(/usr/share/texlive/texmf-dist/tex/generic/oberdiek/hobsub-generic.sty
+Package: hobsub-generic 2016/05/16 v1.14 Bundle oberdiek, subset generic (HO)
+Package: hobsub 2016/05/16 v1.14 Construct package bundles (HO)
+Package hobsub Info: Skipping package `infwarerr' (already loaded).
+Package hobsub Info: Skipping package `ltxcmds' (already loaded).
+Package: ifluatex 2016/05/16 v1.4 Provides the ifluatex switch (HO)
+Package ifluatex Info: LuaTeX not detected.
+Package: ifvtex 2016/05/16 v1.6 Detect VTeX and its facilities (HO)
+Package ifvtex Info: VTeX not detected.
+Package: intcalc 2016/05/16 v1.2 Expandable calculations with integers (HO)
+Package hobsub Info: Skipping package `ifpdf' (already loaded).
+Package: etexcmds 2016/05/16 v1.6 Avoid name clashes with e-TeX commands (HO)
+Package etexcmds Info: Could not find \expanded.
+(etexcmds)             That can mean that you are not using pdfTeX 1.50 or
+(etexcmds)             that some package has redefined \expanded.
+(etexcmds)             In the latter case, load this package earlier.
+Package: kvsetkeys 2016/05/16 v1.17 Key value parser (HO)
+Package: kvdefinekeys 2016/05/16 v1.4 Define keys (HO)
+Package: pdftexcmds 2016/05/10 v0.21 Utility functions of pdfTeX for LuaTeX (HO
+)
+Package pdftexcmds Info: LuaTeX not detected.
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode found.
+Package: pdfescape 2016/05/16 v1.14 Implements pdfTeX's escape features (HO)
+Package: bigintcalc 2016/05/16 v1.4 Expandable calculations on big integers (HO
+)
+Package: bitset 2016/05/16 v1.2 Handle bit-vector datatype (HO)
+Package: uniquecounter 2016/05/16 v1.3 Provide unlimited unique counter (HO)
+)
+Package hobsub Info: Skipping package `hobsub' (already loaded).
+Package: letltxmacro 2016/05/16 v1.5 Let assignment for LaTeX macros (HO)
+Package: hopatch 2016/05/16 v1.3 Wrapper for package hooks (HO)
+Package: xcolor-patch 2016/05/16 xcolor patch
+Package: atveryend 2016/05/16 v1.9 Hooks at the very end of document (HO)
+Package atveryend Info: \AP@enddocument detected (standard20110627).
+Package: atbegshi 2016/05/16 v1.17 At begin shipout hook (HO)
+Package: refcount 2016/05/16 v3.5 Data extraction from label references (HO)
+Package: hycolor 2016/05/16 v1.8 Color options for hyperref/bookmark (HO)
+) (/usr/share/texlive/texmf-dist/tex/generic/ifxetex/ifxetex.sty
+Package: ifxetex 2010/09/12 v0.6 Provides ifxetex conditional
+) (/usr/share/texlive/texmf-dist/tex/latex/oberdiek/auxhook.sty
+Package: auxhook 2016/05/16 v1.4 Hooks for auxiliary files (HO)
+) (/usr/share/texlive/texmf-dist/tex/latex/oberdiek/kvoptions.sty
+Package: kvoptions 2016/05/16 v3.12 Key value format for package options (HO)
+)
+\@linkdim=\dimen156
+\Hy@linkcounter=\count157
+\Hy@pagecounter=\count158
+Package srcltx Info: Expanded filename `pd1enc.def' to `pd1enc.def.tex' on inpu
+t line 850.
+:<+ pd1enc.def.tex
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/pd1enc.def
+File: pd1enc.def 2016/05/05 v6.83n Hyperref: PDFDocEncoding definition (HO)
+)
+:<-
+\Hy@SavedSpaceFactor=\count159
+(/usr/share/texlive/texmf-dist/tex/latex/latexconfig/hyperref.cfg
+File: hyperref.cfg 2002/06/06 v1.2 hyperref configuration of TeXLive
+)
+Package hyperref Info: Hyper figures OFF on input line 4446.
+Package hyperref Info: Link nesting OFF on input line 4451.
+Package hyperref Info: Hyper index ON on input line 4454.
+Package hyperref Info: Plain pages OFF on input line 4461.
+Package hyperref Info: Backreferencing OFF on input line 4466.
+Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
+Package hyperref Info: Bookmarks ON on input line 4691.
+\c@Hy@tempcnt=\count160
+(/usr/share/texlive/texmf-dist/tex/latex/url/url.sty
+\Urlmuskip=\muskip11
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)
+LaTeX Info: Redefining \url on input line 5044.
+\XeTeXLinkMargin=\dimen157
+\Fld@menulength=\count161
+\Field@Width=\dimen158
+\Fld@charsize=\dimen159
+Package hyperref Info: Hyper figures OFF on input line 6298.
+Package hyperref Info: Link nesting OFF on input line 6303.
+Package hyperref Info: Hyper index ON on input line 6306.
+Package hyperref Info: backreferencing OFF on input line 6313.
+Package hyperref Info: Link coloring OFF on input line 6318.
+Package hyperref Info: Link coloring with OCG OFF on input line 6323.
+Package hyperref Info: PDF/A mode OFF on input line 6328.
+LaTeX Info: Redefining \ref on input line 6368.
+LaTeX Info: Redefining \pageref on input line 6372.
+\Hy@abspage=\count162
+\c@Item=\count163
+\c@Hfootnote=\count164
+)
+
+Package hyperref Message: Driver (autodetected): hpdftex.
+
+Package srcltx Info: Expanded filename `hpdftex.def' to `hpdftex.def.tex' on in
+put line 52.
+:<+ hpdftex.def.tex
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/hpdftex.def
+File: hpdftex.def 2016/05/05 v6.83n Hyperref driver for pdfTeX
+\Fld@listcount=\count165
+\c@bookmark@seq@number=\count166
+(/usr/share/texlive/texmf-dist/tex/latex/oberdiek/rerunfilecheck.sty
+Package: rerunfilecheck 2016/05/16 v1.8 Rerun checks for auxiliary files (HO)
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
+82.
+)
+\Hy@SectionHShift=\skip94
+)
+:<-
+(/usr/share/texlive/texmf-dist/tex/latex/vertbars/vertbars.sty
+Package: vertbars 2010/11/27 v1.0b vertical bars in the margin
+(/usr/share/texlive/texmf-dist/tex/latex/lineno/lineno.sty
+Package: lineno 2005/11/02 line numbers on paragraphs v4.41
+\linenopenalty=\count167
+\output=\toks44
+\linenoprevgraf=\count168
+\linenumbersep=\dimen160
+\linenumberwidth=\dimen161
+\c@linenumber=\count169
+\c@pagewiselinenumber=\count170
+\c@LN@truepage=\count171
+\c@internallinenumber=\count172
+\c@internallinenumbers=\count173
+\quotelinenumbersep=\dimen162
+\bframerule=\dimen163
+\bframesep=\dimen164
+\bframebox=\box63
+LaTeX Info: Redefining \\ on input line 3056.
+)
+\pwvbbl=\skip95
+\barwidth=\skip96
+\barspace=\skip97
+) (/home/puf/texmf/tex/latex/rmasty/texcmds.sty
+Package: texcmds 2005/08/23 v1.00 texcmds.sty package (ASGE)
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/pifont.sty
+Package: pifont 2005/04/12 PSNFSS-v9.2a Pi font support (SPQR) 
+LaTeX Font Info:    Try loading font information for U+pzd on input line 63.
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/upzd.fd
+File: upzd.fd 2001/06/04 font definitions for U/pzd.
+)
+LaTeX Font Info:    Try loading font information for U+psy on input line 64.
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/upsy.fd
+File: upsy.fd 2001/06/04 font definitions for U/psy.
+)) (/usr/share/texlive/texmf-dist/tex/latex/breakurl/breakurl.sty
+Package: breakurl 2013/04/10 v1.40 Breakable hyperref URLs
+(/usr/share/texlive/texmf-dist/tex/latex/xkeyval/xkeyval.sty
+Package: xkeyval 2014/12/03 v2.7a package option processing (HA)
+(/usr/share/texlive/texmf-dist/tex/generic/xkeyval/xkeyval.tex (/usr/share/texl
+ive/texmf-dist/tex/generic/xkeyval/xkvutils.tex
+\XKV@toks=\toks45
+\XKV@tempa@toks=\toks46
+)
+\XKV@depth=\count174
+File: xkeyval.tex 2014/12/03 v2.7a key=value parser (HA)
+))
+
+Package breakurl Warning: You are using breakurl while processing via pdflatex.
+
+(breakurl)                \burl will be just a synonym of \url.
+(breakurl)                 on input line 48.
+
+)
+Package color Info: Redefining color white on input line 14.
+Package color Info: Redefining color black on input line 15.
+\c@thm=\count175
+)) (/home/puf/texmf/tex/latex/rmasty/hyphenationnl.sty
+Package: hyphenationnl 2005/08/23 v1.00 texcmds.sty package (ASGE)
+) (/home/puf/texmf/tex/latex/rmasty/course.sty
+Package: course 2005/08/05 v1.00 course.sty package (jms)
+) (/usr/share/texlive/texmf-dist/tex/latex/minitoc/minitoc.sty
+Package: minitoc 2015/07/13 v61 Package minitoc
+(/usr/share/texlive/texmf-dist/tex/latex/minitoc/mtcmess.sty
+Package: mtcmess 2006/03/14
+)
+Package minitoc Info: I0001
+(minitoc)             *** minitoc package, version 61 ***.
+\tf@mtc=\write5
+\mtcindent=\skip98
+\mtcskipamount=\skip99
+Package minitoc Info: I0005
+(minitoc)             compatible with hyperref.
+Package minitoc Info: I0023
+(minitoc)             part level macros available.
+Package minitoc Info: I0003
+(minitoc)             chapter level macros available.
+\mtc@toks=\toks47
+\mtc@strutbox=\box64
+\mtc@hstrutbox=\box65
+Package minitoc Info: I0002
+(minitoc)             Autoconfiguration of extensions.
+\openout5 = `SpherNavExercisebook.mtc0'.
+
+\openout5 = `SpherNavExercisebook.mtc'.
+
+Package srcltx Info: Expanded filename `SpherNavExercisebook.mtc0' to `SpherNav
+Exercisebook.mtc0.tex' on input line 403.
+:<+ SpherNavExercisebook.mtc0.tex
+(/home/puf/Documents/CURSUSSEN/SPHERNAV/SpherNavExercisebook.mtc0)
+:<-
+Package minitoc Info: I0012
+(minitoc)             Long extensions (Unix-like) will be used.
+Package minitoc Info: I0031
+(minitoc)             ==> this version is configured for UNIX-like 
+(minitoc)                 (long extensions) file names.
+\openout5 = `SpherNavExercisebook.mtc'.
+
+\openout5 = `SpherNavExercisebook.mtc0'.
+
+\c@mtc=\count176
+\c@minitocdepth=\count177
+\c@ptc=\count178
+\c@parttocdepth=\count179
+\ptcindent=\skip100
+Package minitoc Info: I0010
+(minitoc)             The english language is selected.
+(minitoc)              on input line 4909.
+(/usr/share/texlive/texmf-dist/tex/latex/minitoc/english.mld
+File: english.mld 2006/01/13
+) (/usr/share/texlive/texmf-dist/tex/latex/minitoc/english.mld
+File: english.mld 2006/01/13
+)
+Package minitoc Info: I0010
+(minitoc)             The dutch language is selected.
+(minitoc)              on input line 4910.
+(/usr/share/texlive/texmf-dist/tex/latex/minitoc/dutch.mld
+File: dutch.mld 2007/12/18
+)) (/usr/share/texlive/texmf-dist/tex/latex/base/inputenc.sty
+Package: inputenc 2015/03/17 v1.2c Input encoding file
+\inpenc@prehook=\toks48
+\inpenc@posthook=\toks49
+Package srcltx Info: Expanded filename `utf8.def' to `utf8.def.tex' on input li
+ne 158.
+:<+ utf8.def.tex
+(/usr/share/texlive/texmf-dist/tex/latex/base/utf8.def
+File: utf8.def 2016/02/28 v1.1s UTF-8 support for inputenc
+Now handling font encoding OML ...
+... no UTF-8 mapping file for font encoding OML
+Now handling font encoding T1 ...
+... processing UTF-8 mapping file for font encoding T1
+(/usr/share/texlive/texmf-dist/tex/latex/base/t1enc.dfu
+File: t1enc.dfu 2016/02/28 v1.1s UTF-8 support for inputenc
+   defining Unicode char U+00A0 (decimal 160)
+   defining Unicode char U+00A1 (decimal 161)
+   defining Unicode char U+00A3 (decimal 163)
+   defining Unicode char U+00AB (decimal 171)
+   defining Unicode char U+00AD (decimal 173)
+   defining Unicode char U+00BB (decimal 187)
+   defining Unicode char U+00BF (decimal 191)
+   defining Unicode char U+00C0 (decimal 192)
+   defining Unicode char U+00C1 (decimal 193)
+   defining Unicode char U+00C2 (decimal 194)
+   defining Unicode char U+00C3 (decimal 195)
+   defining Unicode char U+00C4 (decimal 196)
+   defining Unicode char U+00C5 (decimal 197)
+   defining Unicode char U+00C6 (decimal 198)
+   defining Unicode char U+00C7 (decimal 199)
+   defining Unicode char U+00C8 (decimal 200)
+   defining Unicode char U+00C9 (decimal 201)
+   defining Unicode char U+00CA (decimal 202)
+   defining Unicode char U+00CB (decimal 203)
+   defining Unicode char U+00CC (decimal 204)
+   defining Unicode char U+00CD (decimal 205)
+   defining Unicode char U+00CE (decimal 206)
+   defining Unicode char U+00CF (decimal 207)
+   defining Unicode char U+00D0 (decimal 208)
+   defining Unicode char U+00D1 (decimal 209)
+   defining Unicode char U+00D2 (decimal 210)
+   defining Unicode char U+00D3 (decimal 211)
+   defining Unicode char U+00D4 (decimal 212)
+   defining Unicode char U+00D5 (decimal 213)
+   defining Unicode char U+00D6 (decimal 214)
+   defining Unicode char U+00D8 (decimal 216)
+   defining Unicode char U+00D9 (decimal 217)
+   defining Unicode char U+00DA (decimal 218)
+   defining Unicode char U+00DB (decimal 219)
+   defining Unicode char U+00DC (decimal 220)
+   defining Unicode char U+00DD (decimal 221)
+   defining Unicode char U+00DE (decimal 222)
+   defining Unicode char U+00DF (decimal 223)
+   defining Unicode char U+00E0 (decimal 224)
+   defining Unicode char U+00E1 (decimal 225)
+   defining Unicode char U+00E2 (decimal 226)
+   defining Unicode char U+00E3 (decimal 227)
+   defining Unicode char U+00E4 (decimal 228)
+   defining Unicode char U+00E5 (decimal 229)
+   defining Unicode char U+00E6 (decimal 230)
+   defining Unicode char U+00E7 (decimal 231)
+   defining Unicode char U+00E8 (decimal 232)
+   defining Unicode char U+00E9 (decimal 233)
+   defining Unicode char U+00EA (decimal 234)
+   defining Unicode char U+00EB (decimal 235)
+   defining Unicode char U+00EC (decimal 236)
+   defining Unicode char U+00ED (decimal 237)
+   defining Unicode char U+00EE (decimal 238)
+   defining Unicode char U+00EF (decimal 239)
+   defining Unicode char U+00F0 (decimal 240)
+   defining Unicode char U+00F1 (decimal 241)
+   defining Unicode char U+00F2 (decimal 242)
+   defining Unicode char U+00F3 (decimal 243)
+   defining Unicode char U+00F4 (decimal 244)
+   defining Unicode char U+00F5 (decimal 245)
+   defining Unicode char U+00F6 (decimal 246)
+   defining Unicode char U+00F8 (decimal 248)
+   defining Unicode char U+00F9 (decimal 249)
+   defining Unicode char U+00FA (decimal 250)
+   defining Unicode char U+00FB (decimal 251)
+   defining Unicode char U+00FC (decimal 252)
+   defining Unicode char U+00FD (decimal 253)
+   defining Unicode char U+00FE (decimal 254)
+   defining Unicode char U+00FF (decimal 255)
+   defining Unicode char U+0100 (decimal 256)
+   defining Unicode char U+0101 (decimal 257)
+   defining Unicode char U+0102 (decimal 258)
+   defining Unicode char U+0103 (decimal 259)
+   defining Unicode char U+0104 (decimal 260)
+   defining Unicode char U+0105 (decimal 261)
+   defining Unicode char U+0106 (decimal 262)
+   defining Unicode char U+0107 (decimal 263)
+   defining Unicode char U+0108 (decimal 264)
+   defining Unicode char U+0109 (decimal 265)
+   defining Unicode char U+010A (decimal 266)
+   defining Unicode char U+010B (decimal 267)
+   defining Unicode char U+010C (decimal 268)
+   defining Unicode char U+010D (decimal 269)
+   defining Unicode char U+010E (decimal 270)
+   defining Unicode char U+010F (decimal 271)
+   defining Unicode char U+0110 (decimal 272)
+   defining Unicode char U+0111 (decimal 273)
+   defining Unicode char U+0112 (decimal 274)
+   defining Unicode char U+0113 (decimal 275)
+   defining Unicode char U+0114 (decimal 276)
+   defining Unicode char U+0115 (decimal 277)
+   defining Unicode char U+0116 (decimal 278)
+   defining Unicode char U+0117 (decimal 279)
+   defining Unicode char U+0118 (decimal 280)
+   defining Unicode char U+0119 (decimal 281)
+   defining Unicode char U+011A (decimal 282)
+   defining Unicode char U+011B (decimal 283)
+   defining Unicode char U+011C (decimal 284)
+   defining Unicode char U+011D (decimal 285)
+   defining Unicode char U+011E (decimal 286)
+   defining Unicode char U+011F (decimal 287)
+   defining Unicode char U+0120 (decimal 288)
+   defining Unicode char U+0121 (decimal 289)
+   defining Unicode char U+0122 (decimal 290)
+   defining Unicode char U+0123 (decimal 291)
+   defining Unicode char U+0124 (decimal 292)
+   defining Unicode char U+0125 (decimal 293)
+   defining Unicode char U+0128 (decimal 296)
+   defining Unicode char U+0129 (decimal 297)
+   defining Unicode char U+012A (decimal 298)
+   defining Unicode char U+012B (decimal 299)
+   defining Unicode char U+012C (decimal 300)
+   defining Unicode char U+012D (decimal 301)
+   defining Unicode char U+012E (decimal 302)
+   defining Unicode char U+012F (decimal 303)
+   defining Unicode char U+0130 (decimal 304)
+   defining Unicode char U+0131 (decimal 305)
+   defining Unicode char U+0132 (decimal 306)
+   defining Unicode char U+0133 (decimal 307)
+   defining Unicode char U+0134 (decimal 308)
+   defining Unicode char U+0135 (decimal 309)
+   defining Unicode char U+0136 (decimal 310)
+   defining Unicode char U+0137 (decimal 311)
+   defining Unicode char U+0139 (decimal 313)
+   defining Unicode char U+013A (decimal 314)
+   defining Unicode char U+013B (decimal 315)
+   defining Unicode char U+013C (decimal 316)
+   defining Unicode char U+013D (decimal 317)
+   defining Unicode char U+013E (decimal 318)
+   defining Unicode char U+0141 (decimal 321)
+   defining Unicode char U+0142 (decimal 322)
+   defining Unicode char U+0143 (decimal 323)
+   defining Unicode char U+0144 (decimal 324)
+   defining Unicode char U+0145 (decimal 325)
+   defining Unicode char U+0146 (decimal 326)
+   defining Unicode char U+0147 (decimal 327)
+   defining Unicode char U+0148 (decimal 328)
+   defining Unicode char U+014A (decimal 330)
+   defining Unicode char U+014B (decimal 331)
+   defining Unicode char U+014C (decimal 332)
+   defining Unicode char U+014D (decimal 333)
+   defining Unicode char U+014E (decimal 334)
+   defining Unicode char U+014F (decimal 335)
+   defining Unicode char U+0150 (decimal 336)
+   defining Unicode char U+0151 (decimal 337)
+   defining Unicode char U+0152 (decimal 338)
+   defining Unicode char U+0153 (decimal 339)
+   defining Unicode char U+0154 (decimal 340)
+   defining Unicode char U+0155 (decimal 341)
+   defining Unicode char U+0156 (decimal 342)
+   defining Unicode char U+0157 (decimal 343)
+   defining Unicode char U+0158 (decimal 344)
+   defining Unicode char U+0159 (decimal 345)
+   defining Unicode char U+015A (decimal 346)
+   defining Unicode char U+015B (decimal 347)
+   defining Unicode char U+015C (decimal 348)
+   defining Unicode char U+015D (decimal 349)
+   defining Unicode char U+015E (decimal 350)
+   defining Unicode char U+015F (decimal 351)
+   defining Unicode char U+0160 (decimal 352)
+   defining Unicode char U+0161 (decimal 353)
+   defining Unicode char U+0162 (decimal 354)
+   defining Unicode char U+0163 (decimal 355)
+   defining Unicode char U+0164 (decimal 356)
+   defining Unicode char U+0165 (decimal 357)
+   defining Unicode char U+0168 (decimal 360)
+   defining Unicode char U+0169 (decimal 361)
+   defining Unicode char U+016A (decimal 362)
+   defining Unicode char U+016B (decimal 363)
+   defining Unicode char U+016C (decimal 364)
+   defining Unicode char U+016D (decimal 365)
+   defining Unicode char U+016E (decimal 366)
+   defining Unicode char U+016F (decimal 367)
+   defining Unicode char U+0170 (decimal 368)
+   defining Unicode char U+0171 (decimal 369)
+   defining Unicode char U+0172 (decimal 370)
+   defining Unicode char U+0173 (decimal 371)
+   defining Unicode char U+0174 (decimal 372)
+   defining Unicode char U+0175 (decimal 373)
+   defining Unicode char U+0176 (decimal 374)
+   defining Unicode char U+0177 (decimal 375)
+   defining Unicode char U+0178 (decimal 376)
+   defining Unicode char U+0179 (decimal 377)
+   defining Unicode char U+017A (decimal 378)
+   defining Unicode char U+017B (decimal 379)
+   defining Unicode char U+017C (decimal 380)
+   defining Unicode char U+017D (decimal 381)
+   defining Unicode char U+017E (decimal 382)
+   defining Unicode char U+01CD (decimal 461)
+   defining Unicode char U+01CE (decimal 462)
+   defining Unicode char U+01CF (decimal 463)
+   defining Unicode char U+01D0 (decimal 464)
+   defining Unicode char U+01D1 (decimal 465)
+   defining Unicode char U+01D2 (decimal 466)
+   defining Unicode char U+01D3 (decimal 467)
+   defining Unicode char U+01D4 (decimal 468)
+   defining Unicode char U+01E2 (decimal 482)
+   defining Unicode char U+01E3 (decimal 483)
+   defining Unicode char U+01E6 (decimal 486)
+   defining Unicode char U+01E7 (decimal 487)
+   defining Unicode char U+01E8 (decimal 488)
+   defining Unicode char U+01E9 (decimal 489)
+   defining Unicode char U+01EA (decimal 490)
+   defining Unicode char U+01EB (decimal 491)
+   defining Unicode char U+01F0 (decimal 496)
+   defining Unicode char U+01F4 (decimal 500)
+   defining Unicode char U+01F5 (decimal 501)
+   defining Unicode char U+0218 (decimal 536)
+   defining Unicode char U+0219 (decimal 537)
+   defining Unicode char U+021A (decimal 538)
+   defining Unicode char U+021B (decimal 539)
+   defining Unicode char U+1E02 (decimal 7682)
+   defining Unicode char U+1E03 (decimal 7683)
+   defining Unicode char U+200C (decimal 8204)
+   defining Unicode char U+2010 (decimal 8208)
+   defining Unicode char U+2011 (decimal 8209)
+   defining Unicode char U+2012 (decimal 8210)
+   defining Unicode char U+2013 (decimal 8211)
+   defining Unicode char U+2014 (decimal 8212)
+   defining Unicode char U+2015 (decimal 8213)
+   defining Unicode char U+2018 (decimal 8216)
+   defining Unicode char U+2019 (decimal 8217)
+   defining Unicode char U+201A (decimal 8218)
+   defining Unicode char U+201C (decimal 8220)
+   defining Unicode char U+201D (decimal 8221)
+   defining Unicode char U+201E (decimal 8222)
+   defining Unicode char U+2030 (decimal 8240)
+   defining Unicode char U+2031 (decimal 8241)
+   defining Unicode char U+2039 (decimal 8249)
+   defining Unicode char U+203A (decimal 8250)
+   defining Unicode char U+2423 (decimal 9251)
+)
+Now handling font encoding OT1 ...
+... processing UTF-8 mapping file for font encoding OT1
+(/usr/share/texlive/texmf-dist/tex/latex/base/ot1enc.dfu
+File: ot1enc.dfu 2016/02/28 v1.1s UTF-8 support for inputenc
+   defining Unicode char U+00A0 (decimal 160)
+   defining Unicode char U+00A1 (decimal 161)
+   defining Unicode char U+00A3 (decimal 163)
+   defining Unicode char U+00AD (decimal 173)
+   defining Unicode char U+00B8 (decimal 184)
+   defining Unicode char U+00BF (decimal 191)
+   defining Unicode char U+00C5 (decimal 197)
+   defining Unicode char U+00C6 (decimal 198)
+   defining Unicode char U+00D8 (decimal 216)
+   defining Unicode char U+00DF (decimal 223)
+   defining Unicode char U+00E6 (decimal 230)
+   defining Unicode char U+00EC (decimal 236)
+   defining Unicode char U+00ED (decimal 237)
+   defining Unicode char U+00EE (decimal 238)
+   defining Unicode char U+00EF (decimal 239)
+   defining Unicode char U+00F8 (decimal 248)
+   defining Unicode char U+0131 (decimal 305)
+   defining Unicode char U+0141 (decimal 321)
+   defining Unicode char U+0142 (decimal 322)
+   defining Unicode char U+0152 (decimal 338)
+   defining Unicode char U+0153 (decimal 339)
+   defining Unicode char U+0174 (decimal 372)
+   defining Unicode char U+0175 (decimal 373)
+   defining Unicode char U+0176 (decimal 374)
+   defining Unicode char U+0177 (decimal 375)
+   defining Unicode char U+0218 (decimal 536)
+   defining Unicode char U+0219 (decimal 537)
+   defining Unicode char U+021A (decimal 538)
+   defining Unicode char U+021B (decimal 539)
+   defining Unicode char U+2013 (decimal 8211)
+   defining Unicode char U+2014 (decimal 8212)
+   defining Unicode char U+2018 (decimal 8216)
+   defining Unicode char U+2019 (decimal 8217)
+   defining Unicode char U+201C (decimal 8220)
+   defining Unicode char U+201D (decimal 8221)
+)
+Now handling font encoding OMS ...
+... processing UTF-8 mapping file for font encoding OMS
+(/usr/share/texlive/texmf-dist/tex/latex/base/omsenc.dfu
+File: omsenc.dfu 2016/02/28 v1.1s UTF-8 support for inputenc
+   defining Unicode char U+00A7 (decimal 167)
+   defining Unicode char U+00B6 (decimal 182)
+   defining Unicode char U+00B7 (decimal 183)
+   defining Unicode char U+2020 (decimal 8224)
+   defining Unicode char U+2021 (decimal 8225)
+   defining Unicode char U+2022 (decimal 8226)
+)
+Now handling font encoding OMX ...
+... no UTF-8 mapping file for font encoding OMX
+Now handling font encoding U ...
+... no UTF-8 mapping file for font encoding U
+Now handling font encoding TS1 ...
+... processing UTF-8 mapping file for font encoding TS1
+(/usr/share/texlive/texmf-dist/tex/latex/base/ts1enc.dfu
+File: ts1enc.dfu 2016/02/28 v1.1s UTF-8 support for inputenc
+   defining Unicode char U+00A2 (decimal 162)
+   defining Unicode char U+00A3 (decimal 163)
+   defining Unicode char U+00A4 (decimal 164)
+   defining Unicode char U+00A5 (decimal 165)
+   defining Unicode char U+00A6 (decimal 166)
+   defining Unicode char U+00A7 (decimal 167)
+   defining Unicode char U+00A8 (decimal 168)
+   defining Unicode char U+00A9 (decimal 169)
+   defining Unicode char U+00AA (decimal 170)
+   defining Unicode char U+00AC (decimal 172)
+   defining Unicode char U+00AE (decimal 174)
+   defining Unicode char U+00AF (decimal 175)
+   defining Unicode char U+00B0 (decimal 176)
+   defining Unicode char U+00B1 (decimal 177)
+   defining Unicode char U+00B2 (decimal 178)
+   defining Unicode char U+00B3 (decimal 179)
+   defining Unicode char U+00B4 (decimal 180)
+   defining Unicode char U+00B5 (decimal 181)
+   defining Unicode char U+00B6 (decimal 182)
+   defining Unicode char U+00B7 (decimal 183)
+   defining Unicode char U+00B9 (decimal 185)
+   defining Unicode char U+00BA (decimal 186)
+   defining Unicode char U+00BC (decimal 188)
+   defining Unicode char U+00BD (decimal 189)
+   defining Unicode char U+00BE (decimal 190)
+   defining Unicode char U+00D7 (decimal 215)
+   defining Unicode char U+00F7 (decimal 247)
+   defining Unicode char U+0192 (decimal 402)
+   defining Unicode char U+02C7 (decimal 711)
+   defining Unicode char U+02D8 (decimal 728)
+   defining Unicode char U+02DD (decimal 733)
+   defining Unicode char U+0E3F (decimal 3647)
+   defining Unicode char U+2016 (decimal 8214)
+   defining Unicode char U+2020 (decimal 8224)
+   defining Unicode char U+2021 (decimal 8225)
+   defining Unicode char U+2022 (decimal 8226)
+   defining Unicode char U+2030 (decimal 8240)
+   defining Unicode char U+2031 (decimal 8241)
+   defining Unicode char U+203B (decimal 8251)
+   defining Unicode char U+203D (decimal 8253)
+   defining Unicode char U+2044 (decimal 8260)
+   defining Unicode char U+204E (decimal 8270)
+   defining Unicode char U+2052 (decimal 8274)
+   defining Unicode char U+20A1 (decimal 8353)
+   defining Unicode char U+20A4 (decimal 8356)
+   defining Unicode char U+20A6 (decimal 8358)
+   defining Unicode char U+20A9 (decimal 8361)
+   defining Unicode char U+20AB (decimal 8363)
+   defining Unicode char U+20AC (decimal 8364)
+   defining Unicode char U+20B1 (decimal 8369)
+   defining Unicode char U+2103 (decimal 8451)
+   defining Unicode char U+2116 (decimal 8470)
+   defining Unicode char U+2117 (decimal 8471)
+   defining Unicode char U+211E (decimal 8478)
+   defining Unicode char U+2120 (decimal 8480)
+   defining Unicode char U+2122 (decimal 8482)
+   defining Unicode char U+2126 (decimal 8486)
+   defining Unicode char U+2127 (decimal 8487)
+   defining Unicode char U+212E (decimal 8494)
+   defining Unicode char U+2190 (decimal 8592)
+   defining Unicode char U+2191 (decimal 8593)
+   defining Unicode char U+2192 (decimal 8594)
+   defining Unicode char U+2193 (decimal 8595)
+   defining Unicode char U+2329 (decimal 9001)
+   defining Unicode char U+232A (decimal 9002)
+   defining Unicode char U+2422 (decimal 9250)
+   defining Unicode char U+25E6 (decimal 9702)
+   defining Unicode char U+25EF (decimal 9711)
+   defining Unicode char U+266A (decimal 9834)
+)
+Now handling font encoding PD1 ...
+... no UTF-8 mapping file for font encoding PD1
+   defining Unicode char U+00A9 (decimal 169)
+   defining Unicode char U+00AA (decimal 170)
+   defining Unicode char U+00AE (decimal 174)
+   defining Unicode char U+00BA (decimal 186)
+   defining Unicode char U+02C6 (decimal 710)
+   defining Unicode char U+02DC (decimal 732)
+   defining Unicode char U+200C (decimal 8204)
+   defining Unicode char U+2026 (decimal 8230)
+   defining Unicode char U+2122 (decimal 8482)
+   defining Unicode char U+2423 (decimal 9251)
+)
+:<-
+) (/usr/share/texlive/texmf-dist/tex/latex/parskip/parskip.sty
+Package: parskip 2001/04/09 non-zero parskip adjustments
+) (/usr/share/texlive/texmf-dist/tex/latex/oberdiek/bookmark.sty
+Package: bookmark 2016/05/16 v1.25 PDF bookmarks (HO)
+(/usr/share/texlive/texmf-dist/tex/latex/oberdiek/bkm-pdftex.def
+File: bkm-pdftex.def 2016/05/16 v1.25 bookmark driver for pdfTeX (HO)
+\BKM@id=\count180
+)) (/usr/share/texlive/texmf-dist/tex/latex/verbatimbox/verbatimbox.sty
+Package: verbatimbox 2014/03/12 v3.13 Routines for placing verbatim text into b
+oxes, useful in places where the verbatim environment is inaccessible. Secondar
+ily, for adding vertical buffer around an object.
+(/usr/share/texlive/texmf-dist/tex/latex/readarray/readarray.sty
+Package: readarray 2013/05/09 v1.2 Routines for inputting array data and recall
+ing it on an element-by-element basis. Currently supports 2-D and 3-D array
+(/usr/share/texlive/texmf-dist/tex/latex/ifnextok/ifnextok.sty
+Package: ifnextok 2011/06/27 v0.3 test next token (UL)
+)
+\c@@index=\count181
+\c@@plane=\count182
+\c@@row=\count183
+\c@@col=\count184
+\c@use@args=\count185
+\c@@record=\count186
+\c@arg@index=\count187
+\c@break@count=\count188
+)
+\savedverbbox=\box66
+\c@VerbboxLineNo=\count189
+\boxtopsep=\dimen165
+\boxbottomsep=\dimen166
+\ps@tempdima=\dimen167
+\ps@tempboxa=\box67
+\boxtop@sep=\skip101
+\boxbottom@sep=\skip102
+) (/usr/share/texlive/texmf-dist/tex/latex/fancyvrb/fancyvrb.sty
+Package: fancyvrb 2008/02/07
+
+Style option: `fancyvrb' v2.7a, with DG/SPQR fixes, and firstline=lastline fix 
+<2008/02/07> (tvz)
+\FV@CodeLineNo=\count190
+\FV@InFile=\read4
+\FV@TabBox=\box68
+\c@FancyVerbLine=\count191
+\FV@StepNumber=\count192
+\FV@OutFile=\write6
+) (/usr/share/texlive/texmf-dist/tex/latex/xcolor/xcolor.sty
+Package: xcolor 2016/05/11 v2.12 LaTeX color extensions (UK)
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Package option `usenames' ignored on input line 216.
+Package xcolor Info: Driver file: pdftex.def on input line 225.
+LaTeX Info: Redefining \color on input line 709.
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1348.
+Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1352.
+Package xcolor Info: Model `RGB' extended on input line 1364.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1366.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1367.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1368.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1369.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1370.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1371.
+Package srcltx Info: Expanded filename `dvipsnam.def' to `dvipsnam.def.tex' on 
+input line 1452.
+:<+ dvipsnam.def.tex
+(/usr/share/texlive/texmf-dist/tex/latex/graphics/dvipsnam.def
+File: dvipsnam.def 2015/12/30 v3.0k Driver-dependent file (DPC,SPQR)
+)
+:<-
+)
+Package hyperref Info: Option `colorlinks' set `true' on input line 47.
+(/home/puf/Documents/CURSUSSEN/SPHERNAV/SpherNavExercisebook.aux (/home/puf/Doc
+uments/CURSUSSEN/SPHERNAV/./tablemaster.aux))
+\openout1 = `SpherNavExercisebook.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 49.
+LaTeX Font Info:    ... okay on input line 49.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 49.
+LaTeX Font Info:    ... okay on input line 49.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 49.
+LaTeX Font Info:    ... okay on input line 49.
+LaTeX Font Info:    Checking defaults for OMS/pzccm/m/n on input line 49.
+LaTeX Font Info:    Try loading font information for OMS+pzccm on input line 49
+.
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/omspzccm.fd
+File: omspzccm.fd 2000/01/03 Fontinst v1.801 font definitions for OMS/pzccm.
+)
+LaTeX Font Info:    ... okay on input line 49.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 49.
+LaTeX Font Info:    ... okay on input line 49.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 49.
+LaTeX Font Info:    ... okay on input line 49.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 49.
+LaTeX Font Info:    Try loading font information for TS1+cmr on input line 49.
+(/usr/share/texlive/texmf-dist/tex/latex/base/ts1cmr.fd
+File: ts1cmr.fd 2014/09/29 v2.5h Standard LaTeX font definitions
+)
+LaTeX Font Info:    ... okay on input line 49.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 49.
+LaTeX Font Info:    ... okay on input line 49.
+LaTeX Info: Redefining \degres on input line 49.
+LaTeX Info: Redefining \dots on input line 49.
+Package frenchb.ldf Info: Setting StandardItemizeEnv=true for
+(frenchb.ldf)             compatibility with paralist package,
+(frenchb.ldf)              on input line 49.
+Package frenchb.ldf Info: Setting StandardEnumerateEnv=true for
+(frenchb.ldf)             compatibility with paralist package,
+(frenchb.ldf)              on input line 49.
+LaTeX Info: Redefining \up on input line 49.
+Option `amssymb' provided! 
+ Command \square redefined by SIunits package!
+
+(/usr/share/texlive/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count193
+\scratchdimen=\dimen168
+\scratchbox=\box69
+\nofMPsegments=\count194
+\nofMParguments=\count195
+\everyMPshowfont=\toks50
+\MPscratchCnt=\count196
+\MPscratchDim=\dimen169
+\MPnumerator=\count197
+\makeMPintoPDFobject=\count198
+\everyMPtoPDFconversion=\toks51
+) (/usr/share/texlive/texmf-dist/tex/latex/oberdiek/epstopdf-base.sty
+Package: epstopdf-base 2016/05/15 v2.6 Base part for package epstopdf
+(/usr/share/texlive/texmf-dist/tex/latex/oberdiek/grfext.sty
+Package: grfext 2016/05/16 v1.2 Manage graphics extensions (HO)
+)
+Package grfext Info: Graphics extension search list:
+(grfext)             [.pdf,.png,.jpg,.gif,.eps]
+(grfext)             \AppendGraphicsExtensions on input line 456.
+(/usr/share/texlive/texmf-dist/tex/latex/latexconfig/epstopdf-sys.cfg
+File: epstopdf-sys.cfg 2010/07/13 v1.3 Configuration of (r)epstopdf for TeX Liv
+e
+))
+Package caption Info: Begin \AtBeginDocument code.
+Package caption Info: hyperref package is loaded.
+Package caption Info: listings package is loaded.
+Package caption Info: rotating package is loaded.
+Package caption Info: End \AtBeginDocument code.
+\c@lstlisting=\count199
+\AtBeginShipoutBox=\box70
+Package hyperref Info: Link coloring ON on input line 49.
+(/usr/share/texlive/texmf-dist/tex/latex/hyperref/nameref.sty
+Package: nameref 2012/10/27 v2.43 Cross-referencing by name of section
+(/usr/share/texlive/texmf-dist/tex/generic/oberdiek/gettitlestring.sty
+Package: gettitlestring 2016/05/16 v1.5 Cleanup title references (HO)
+)
+\c@section@level=\count266
+LaTeX Info: Redefining \Ref on input line 513.
+)
+LaTeX Info: Redefining \ref on input line 49.
+LaTeX Info: Redefining \pageref on input line 49.
+LaTeX Info: Redefining \nameref on input line 49.
+LaTeX Info: Redefining \Ref on input line 49.
+\c@minilofdepth=\count267
+\c@minilotdepth=\count268
+\c@partlofdepth=\count269
+\c@partlotdepth=\count270
+\c@sectlofdepth=\count271
+\c@sectlotdepth=\count272
+Package minitoc(hints) Info: I0049
+(minitoc(hints))             ==> You requested the hints option. 
+(minitoc(hints))             Some hints are eventually given below.
+
+Package minitoc(hints) Warning: W0030
+(minitoc(hints))                --- The \part command is altered 
+(minitoc(hints))                after minitoc.
+
+
+Package minitoc(hints) Warning: W0023
+(minitoc(hints))                --- It may be the consequence 
+(minitoc(hints))                of loading the ``hyperref'' package.
+
+
+Package minitoc(hints) Warning: W0028
+(minitoc(hints))                --- The \chapter command is altered 
+(minitoc(hints))                after minitoc.
+
+
+Package minitoc(hints) Warning: W0023
+(minitoc(hints))                --- It may be the consequence 
+(minitoc(hints))                of loading the ``hyperref'' package.
+
+:<+ ./tablemaster.tex
+\openout2 = `./tablemaster.aux'.
+
+(/home/puf/Documents/CURSUSSEN/SPHERNAV/./tablemaster.tex
+LaTeX Font Info:    Font shape `T1/ptm/bx/n' in size <24.88> not available
+(Font)              Font shape `T1/ptm/b/n' tried instead on input line 9.
+LaTeX Font Info:    Try loading font information for OT1+ptmcm on input line 9.
+
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/ot1ptmcm.fd
+File: ot1ptmcm.fd 2000/01/03 Fontinst v1.801 font definitions for OT1/ptmcm.
+)
+LaTeX Font Info:    Try loading font information for OML+ptmcm on input line 9.
+
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/omlptmcm.fd
+File: omlptmcm.fd 2000/01/03 Fontinst v1.801 font definitions for OML/ptmcm.
+)
+LaTeX Font Info:    Try loading font information for OMX+psycm on input line 9.
+
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/omxpsycm.fd
+File: omxpsycm.fd 2000/01/03 Fontinst v1.801 font definitions for OMX/psycm.
+)
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <14.4> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 9.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <10.95> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 9.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <8> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 9.
+LaTeX Font Info:    Try loading font information for U+msa on input line 9.
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+)
+LaTeX Font Info:    Try loading font information for U+msb on input line 9.
+(/usr/share/texlive/texmf-dist/tex/latex/amsfonts/umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+)
+LaTeX Font Info:    Try loading font information for U+wasy on input line 9.
+(/usr/share/texlive/texmf-dist/tex/latex/wasysym/uwasy.fd
+File: uwasy.fd 2003/10/30 v2.0 Wasy-2 symbol font definitions
+)
+LaTeX Font Info:    Font shape `T1/ptm/bx/n' in size <14.4> not available
+(Font)              Font shape `T1/ptm/b/n' tried instead on input line 9.
+[1
+
+
+
+
+
+{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}]
+LaTeX Font Info:    Font shape `T1/ptm/bx/n' in size <12> not available
+(Font)              Font shape `T1/ptm/b/n' tried instead on input line 13.
+LaTeX Font Info:    Font shape `T1/ptm/bx/n' in size <10> not available
+(Font)              Font shape `T1/ptm/b/n' tried instead on input line 13.
+[2
+
+] (/home/puf/Documents/CURSUSSEN/SPHERNAV/SpherNavExercisebook.toc
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <12> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 3.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <9> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 3.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <7> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 3.
+)
+\tf@toc=\write7
+\openout7 = `SpherNavExercisebook.toc'.
+
+)pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has
+ been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.55 \include{./tablemaster}
+                             [1]
+:<-
+
+Package xcolor Warning: Incompatible color definition on input line 65.
+
+
+LaTeX Warning: Reference `sec:NoodLanding' on page 2 undefined on input line 85
+.
+
+pdfTeX warning (ext4): destination with the same identifier (name{page.2}) has 
+been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.86   \item \ref
+                 {section:DagLengte}~: [2
+
+]
+
+LaTeX Warning: Reference `section:DagLengte' on page 3 undefined on input line 
+86.
+
+
+LaTeX Warning: Reference `sec:parallax' on page 3 undefined on input line 91.
+
+
+LaTeX Warning: Reference `sec:MagDeclinatie' on page 3 undefined on input line 
+101.
+
+
+LaTeX Warning: Reference `section:CrossOrthos' on page 3 undefined on input lin
+e 102.
+
+
+LaTeX Warning: Reference `section:Singular' on page 3 undefined on input line 1
+03.
+
+
+LaTeX Warning: Reference `section:polaris' on page 3 undefined on input line 10
+4.
+
+
+LaTeX Warning: Reference `SouthernCross' on page 3 undefined on input line 104.
+
+
+
+LaTeX Warning: Reference `sec:FotoVolt' on page 3 undefined on input line 107.
+
+
+LaTeX Warning: Reference `section:Singular' on page 3 undefined on input line 1
+07.
+
+
+LaTeX Warning: Reference `sec:NoodLanding' on page 3 undefined on input line 10
+9.
+
+
+LaTeX Warning: Reference `section:DagLengte' on page 3 undefined on input line 
+109.
+
+
+LaTeX Warning: Reference `sec:FotoVolt' on page 3 undefined on input line 109.
+
+
+LaTeX Warning: Reference `SouthernCross' on page 3 undefined on input line 109.
+
+
+
+LaTeX Warning: Reference `section:polaris' on page 3 undefined on input line 11
+1.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 114--115
+
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 114--115
+
+ []
+
+[3] [4]
+Chapitre 1.
+Package srcltx Info: Expanded filename `./OEFENINGEN/oefHoekConversie' to `./OE
+FENINGEN/oefHoekConversie.tex' on input line 134.
+:<+ ./OEFENINGEN/oefHoekConversie.tex
+(./OEFENINGEN/oefHoekConversie.tex
+LaTeX Font Info:    Font shape `T1/ptm/bx/n' in size <17.28> not available
+(Font)              Font shape `T1/ptm/b/n' tried instead on input line 3.
+
+Package xcolor Warning: Incompatible color definition on input line 21.
+
+[5
+
+]
+
+Package xcolor Warning: Incompatible color definition on input line 23.
+
+
+Package xcolor Warning: Incompatible color definition on input line 25.
+
+
+Overfull \hbox (31.80869pt too wide) in paragraph at lines 43--44
+[][]\T1/ptm/m/n/12 Dans une cir-con-fé-rence de 360$[]$$[]$ vont $\OT1/ptmcm/m/
+n/12 2\OML/ptmcm/m/it/12 :^^Y$ \T1/ptm/b/n/12 ra-dians\T1/ptm/m/n/12 , donc $\O
+T1/ptmcm/m/n/12 134[]147[][] = 134[]147[][]\OML/ptmcm/m/it/12 :[] \OT1/ptmcm/m/
+n/12 = 134[]147[][]\OML/ptmcm/m/it/12 :[] \OT1/ptmcm/m/n/12 =$ 
+ []
+
+LaTeX Font Info:    Try loading font information for TS1+ptm on input line 45.
+(/usr/share/texlive/texmf-dist/tex/latex/psnfss/ts1ptm.fd
+File: ts1ptm.fd 2001/06/04 font definitions for TS1/ptm.
+) [6]
+Overfull \hbox (37.19879pt too wide) in paragraph at lines 65--66
+[][]\T1/ptm/m/n/12 et la trans-for-ma-tion vers une no-ta-tion sexa-gé-si-mal :
+ $\OT1/ptmcm/m/n/12 0[]943[]13[][]\OML/ptmcm/m/it/12 :[] \OT1/ptmcm/m/n/12 = 56
+\OML/ptmcm/m/it/12 :\OT1/ptmcm/m/n/12 588[]$ \T1/ptm/m/n/12 et en-suite $\OT1/p
+tmcm/m/n/12 0\OML/ptmcm/m/it/12 :\OT1/ptmcm/m/n/12 588[]\OML/ptmcm/m/it/12 :[] 
+\OT1/ptmcm/m/n/12 =
+ []
+
+
+Package xcolor Warning: Incompatible color definition on input line 69.
+
+
+LaTeX Warning: Reference `section:DagLengte' on page 7 undefined on input line 
+69.
+
+
+Package xcolor Warning: Incompatible color definition on input line 71.
+
+
+LaTeX Warning: Command \textquoteright invalid in math mode on input line 71.
+
+[7])
+:<-
+[8]
+Chapitre 2.
+LaTeX Font Info:    Font shape `T1/ptm/bx/it' in size <17.28> not available
+(Font)              Font shape `T1/ptm/b/it' tried instead on input line 143.
+
+Package xcolor Warning: Incompatible color definition on input line 146.
+
+Package srcltx Info: Expanded filename `./FIGS/afstand2D.pdf_t' to `./FIGS/afst
+and2D.pdf_t.tex' on input line 155.
+:<+ ./FIGS/afstand2D.pdf_t.tex
+(/home/puf/Documents/CURSUSSEN/SPHERNAV/./FIGS/afstand2D.pdf_t
+
+pdfTeX warning: pdflatex (file ./FIGS/afstand2D.pdf): PDF inclusion: found PDF 
+version <1.7>, but at most version <1.5> allowed
+<./FIGS/afstand2D.pdf, id=84, 283.0575pt x 354.32375pt>
+File: ./FIGS/afstand2D.pdf Graphic file (type pdf)
+<use ./FIGS/afstand2D.pdf>
+Package pdftex.def Info: ./FIGS/afstand2D.pdf used on input line 2.
+(pdftex.def)             Requested size: 283.0568pt x 354.32288pt.
+)
+:<-
+LaTeX Font Info:    Font shape `T1/ptm/bx/n' in size <10.95> not available
+(Font)              Font shape `T1/ptm/b/n' tried instead on input line 156.
+LaTeX Font Info:    Font shape `T1/ptm/bx/sc' in size <10.95> not available
+(Font)              Font shape `T1/ptm/b/sc' tried instead on input line 156.
+
+Package xcolor Warning: Incompatible color definition on input line 156.
+
+
+Package xcolor Warning: Incompatible color definition on input line 156.
+
+
+Package xcolor Warning: Incompatible color definition on input line 156.
+
+
+Package xcolor Warning: Incompatible color definition on input line 156.
+
+[9
+
+] [10 <./FIGS/afstand2D.pdf>]
+LaTeX Font Info:    Font shape `T1/ptm/bx/it' in size <14.4> not available
+(Font)              Font shape `T1/ptm/b/it' tried instead on input line 183.
+[11] [12]
+Overfull \hbox (6.82347pt too wide) in alignment at lines 272--278
+ [][][] []
+ []
+
+[13]
+Overfull \hbox (9.48744pt too wide) in alignment at lines 284--290
+ [][][] []
+ []
+
+
+Package xcolor Warning: Incompatible color definition on input line 339.
+
+[14]
+Package srcltx Info: Expanded filename `./OEFENINGEN/oefBDHbasis' to `./OEFENIN
+GEN/oefBDHbasis.tex' on input line 344.
+:<+ ./OEFENINGEN/oefBDHbasis.tex
+(./OEFENINGEN/oefBDHbasis.tex
+Package srcltx Info: Expanded filename `./FIGS/OefBDHbasis.pdf_t' to `./FIGS/Oe
+fBDHbasis.pdf_t.tex' on input line 19.
+:<+ ./FIGS/OefBDHbasis.pdf_t.tex
+(/home/puf/Documents/CURSUSSEN/SPHERNAV/./FIGS/OefBDHbasis.pdf_t <./FIGS/OefBDH
+basis.pdf, id=120, 119.44624pt x 152.57pt>
+File: ./FIGS/OefBDHbasis.pdf Graphic file (type pdf)
+<use ./FIGS/OefBDHbasis.pdf>
+Package pdftex.def Info: ./FIGS/OefBDHbasis.pdf used on input line 2.
+(pdftex.def)             Requested size: 119.44594pt x 152.56963pt.
+)
+:<-
+[15 <./FIGS/OefBDHbasis.pdf>] [16]
+
+Package xcolor Warning: Incompatible color definition on input line 104.
+
+)
+:<-
+Package srcltx Info: Expanded filename `./OEFENINGEN/oefBDHkwadrant' to `./OEFE
+NINGEN/oefBDHkwadrant.tex' on input line 345.
+:<+ ./OEFENINGEN/oefBDHkwadrant.tex
+(./OEFENINGEN/oefBDHkwadrant.tex [17]
+Package srcltx Info: Expanded filename `./FIGS/OefBDHkwadrant.pdf_t' to `./FIGS
+/OefBDHkwadrant.pdf_t.tex' on input line 21.
+:<+ ./FIGS/OefBDHkwadrant.pdf_t.tex
+(/home/puf/Documents/CURSUSSEN/SPHERNAV/./FIGS/OefBDHkwadrant.pdf_t <./FIGS/Oef
+BDHkwadrant.pdf, id=137, 198.7425pt x 227.85126pt>
+File: ./FIGS/OefBDHkwadrant.pdf Graphic file (type pdf)
+<use ./FIGS/OefBDHkwadrant.pdf>
+Package pdftex.def Info: ./FIGS/OefBDHkwadrant.pdf used on input line 2.
+(pdftex.def)             Requested size: 198.742pt x 227.8507pt.
+)
+:<-
+[18 <./FIGS/OefBDHkwadrant.pdf>]
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <10> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 46.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <7.4> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 46.
+LaTeX Font Info:    Font shape `OT1/ptm/bx/n' in size <6> not available
+(Font)              Font shape `OT1/ptm/b/n' tried instead on input line 46.
+
+Package xcolor Warning: Incompatible color definition on input line 71.
+
+
+Overfull \hbox (22.35811pt too wide) in paragraph at lines 70--72
+[]\T1/ptm/m/n/12 On peut éga-le-ment en dé-duire qu'il est pré-fé-rable d'uti-l
+i-ser une for-mule qui dé-ter-mine \T1/ptm/b/n/12 la (co)tangente
+ []
+
+[19])
+:<-
+[20]
+Chapitre 3.
+
+Package xcolor Warning: Incompatible color definition on input line 355.
+
+
+Package xcolor Warning: Incompatible color definition on input line 357.
+
+
+Package xcolor Warning: Incompatible color definition on input line 358.
+
+
+Package xcolor Warning: Incompatible color definition on input line 360.
+
+
+Package xcolor Warning: Incompatible color definition on input line 360.
+
+
+Package xcolor Warning: Incompatible color definition on input line 360.
+
+
+Package xcolor Warning: Incompatible color definition on input line 362.
+
+
+Package xcolor Warning: Incompatible color definition on input line 362.
+
+
+Package xcolor Warning: Incompatible color definition on input line 363.
+
+
+Package xcolor Warning: Incompatible color definition on input line 368.
+
+[21
+
+]
+LaTeX Font Info:    Font shape `T1/phv/m/n' will be
+(Font)              scaled to size 5.39996pt on input line 379.
+<./FIGS/GeodSolve_website.png, id=166, 910.40125pt x 594.22pt>
+File: ./FIGS/GeodSolve_website.png Graphic file (type png)
+<use ./FIGS/GeodSolve_website.png>
+Package pdftex.def Info: ./FIGS/GeodSolve_website.png used on input line 382.
+(pdftex.def)             Requested size: 414.6463pt x 270.64253pt.
+<./FIGS/GeodSolve_website_e.png, id=168, 908.39375pt x 95.35625pt>
+File: ./FIGS/GeodSolve_website_e.png Graphic file (type png)
+<use ./FIGS/GeodSolve_website_e.png>
+Package pdftex.def Info: ./FIGS/GeodSolve_website_e.png used on input line 392.
+
+(pdftex.def)             Requested size: 414.6463pt x 43.52682pt.
+Package srcltx Info: Expanded filename `./OEFENINGEN/oefPoolkap' to `./OEFENING
+EN/oefPoolkap.tex' on input line 399.
+:<+ ./OEFENINGEN/oefPoolkap.tex
+(./OEFENINGEN/oefPoolkap.tex [22]
+Underfull \hbox (badness 10000) in paragraph at lines 12--13
+
+ []
+
+Package srcltx Info: Expanded filename `./FIGS/OefBolkap1.pdf_t' to `./FIGS/Oef
+Bolkap1.pdf_t.tex' on input line 18.
+:<+ ./FIGS/OefBolkap1.pdf_t.tex
+(/home/puf/Documents/CURSUSSEN/SPHERNAV/./FIGS/OefBolkap1.pdf_t <./FIGS/OefBolk
+ap1.pdf, id=175, 337.26pt x 369.38pt>
+File: ./FIGS/OefBolkap1.pdf Graphic file (type pdf)
+<use ./FIGS/OefBolkap1.pdf>
+Package pdftex.def Info: ./FIGS/OefBolkap1.pdf used on input line 2.
+(pdftex.def)             Requested size: 337.25917pt x 369.37909pt.
+)
+:<-
+[23 <./FIGS/GeodSolve_website.png> <./FIGS/GeodSolve_website_e.png>]
+Package srcltx Info: Expanded filename `./FIGS/OefBolkap2.pdf_t' to `./FIGS/Oef
+Bolkap2.pdf_t.tex' on input line 36.
+:<+ ./FIGS/OefBolkap2.pdf_t.tex
+(/home/puf/Documents/CURSUSSEN/SPHERNAV/./FIGS/OefBolkap2.pdf_t <./FIGS/OefBolk
+ap2.pdf, id=181, 337.26pt x 369.38pt>
+File: ./FIGS/OefBolkap2.pdf Graphic file (type pdf)
+<use ./FIGS/OefBolkap2.pdf>
+Package pdftex.def Info: ./FIGS/OefBolkap2.pdf used on input line 2.
+(pdftex.def)             Requested size: 337.25917pt x 369.37909pt.
+)
+:<-
+Package srcltx Info: Expanded filename `./FIGS/OefBolkap2wrong.pdf_t' to `./FIG
+S/OefBolkap2wrong.pdf_t.tex' on input line 37.
+:<+ ./FIGS/OefBolkap2wrong.pdf_t.tex
+(/home/puf/Documents/CURSUSSEN/SPHERNAV/./FIGS/OefBolkap2wrong.pdf_t <./FIGS/Oe
+fBolkap2wrong.pdf, id=182, 337.26pt x 369.38pt>
+File: ./FIGS/OefBolkap2wrong.pdf Graphic file (type pdf)
+<use ./FIGS/OefBolkap2wrong.pdf>
+Package pdftex.def Info: ./FIGS/OefBolkap2wrong.pdf used on input line 2.
+(pdftex.def)             Requested size: 337.25917pt x 369.37909pt.
+)
+:<-
+[24 <./FIGS/OefBolkap1.pdf> <./FIGS/OefBolkap2.pdf> <./FIGS/OefBolkap2wrong.pdf
+>]
+Package srcltx Info: Expanded filename `./FIGS/OefBolkap2withcircle.pdf_t' to `
+./FIGS/OefBolkap2withcircle.pdf_t.tex' on input line 51.
+:<+ ./FIGS/OefBolkap2withcircle.pdf_t.tex
+(/home/puf/Documents/CURSUSSEN/SPHERNAV/./FIGS/OefBolkap2withcircle.pdf_t <./FI
+GS/OefBolkap2withcircle.pdf, id=208, 340.27126pt x 369.38pt>
+File: ./FIGS/OefBolkap2withcircle.pdf Graphic file (type pdf)
+<use ./FIGS/OefBolkap2withcircle.pdf>
+Package pdftex.def Info: ./FIGS/OefBolkap2withcircle.pdf used on input line 2.
+(pdftex.def)             Requested size: 340.27042pt x 369.37909pt.
+)
+:<-
+[25 <./FIGS/OefBolkap2withcircle.pdf>]
+Package srcltx Info: Expanded filename `./FIGS/OefBolkap2posntriangle.pdf_t' to
+ `./FIGS/OefBolkap2posntriangle.pdf_t.tex' on input line 94.
+:<+ ./FIGS/OefBolkap2posntriangle.pdf_t.tex
+(/home/puf/Documents/CURSUSSEN/SPHERNAV/./FIGS/OefBolkap2posntriangle.pdf_t
+
+pdfTeX warning: pdflatex (file ./FIGS/OefBolkap2posntriangle.pdf): PDF inclusio
+n: found PDF version <1.7>, but at most version <1.5> allowed
+<./FIGS/OefBolkap2posntriangle.pdf, id=224, 337.26pt x 369.38pt>
+File: ./FIGS/OefBolkap2posntriangle.pdf Graphic file (type pdf)
+<use ./FIGS/OefBolkap2posntriangle.pdf>
+Package pdftex.def Info: ./FIGS/OefBolkap2posntriangle.pdf used on input line 2
+.
+(pdftex.def)             Requested size: 337.25917pt x 369.37909pt.
+)
+:<-
+Package srcltx Info: Expanded filename `./FIGS/OefBolkap3.pdf_t' to `./FIGS/Oef
+Bolkap3.pdf_t.tex' on input line 95.
+:<+ ./FIGS/OefBolkap3.pdf_t.tex
+(/home/puf/Documents/CURSUSSEN/SPHERNAV/./FIGS/OefBolkap3.pdf_t <./FIGS/OefBolk
+ap3.pdf, id=225, 177.66376pt x 168.63pt>
+File: ./FIGS/OefBolkap3.pdf Graphic file (type pdf)
+<use ./FIGS/OefBolkap3.pdf>
+Package pdftex.def Info: ./FIGS/OefBolkap3.pdf used on input line 2.
+(pdftex.def)             Requested size: 177.66331pt x 168.62958pt.
+)
+:<-
+[26 <./FIGS/OefBolkap2posntriangle.pdf> <./FIGS/OefBolkap3.pdf>]
+Package srcltx Info: Expanded filename `./FIGS/OefBolkap2deltalambda.pdf_t' to 
+`./FIGS/OefBolkap2deltalambda.pdf_t.tex' on input line 115.
+:<+ ./FIGS/OefBolkap2deltalambda.pdf_t.tex
+(/home/puf/Documents/CURSUSSEN/SPHERNAV/./FIGS/OefBolkap2deltalambda.pdf_t <./F
+IGS/OefBolkap2deltalambda.pdf, id=244, 343.2825pt x 525.965pt>
+File: ./FIGS/OefBolkap2deltalambda.pdf Graphic file (type pdf)
+<use ./FIGS/OefBolkap2deltalambda.pdf>
+Package pdftex.def Info: ./FIGS/OefBolkap2deltalambda.pdf used on input line 2.
+
+(pdftex.def)             Requested size: 343.28165pt x 525.9637pt.
+)
+:<-
+[27 <./FIGS/OefBolkap2deltalambda.pdf>] [28] [29]
+
+Package xcolor Warning: Incompatible color definition on input line 210.
+
+Package srcltx Info: Expanded filename `./FIGS/OefBolkap3AtoB.pdf_t' to `./FIGS
+/OefBolkap3AtoB.pdf_t.tex' on input line 216.
+:<+ ./FIGS/OefBolkap3AtoB.pdf_t.tex
+(/home/puf/Documents/CURSUSSEN/SPHERNAV/./FIGS/OefBolkap3AtoB.pdf_t <./FIGS/Oef
+Bolkap3AtoB.pdf, id=276, 160.6pt x 155.58125pt>
+File: ./FIGS/OefBolkap3AtoB.pdf Graphic file (type pdf)
+<use ./FIGS/OefBolkap3AtoB.pdf>
+Package pdftex.def Info: ./FIGS/OefBolkap3AtoB.pdf used on input line 2.
+(pdftex.def)             Requested size: 160.5996pt x 155.58086pt.
+)
+:<-
+[30 <./FIGS/OefBolkap3AtoB.pdf>] <./FIGS/GeodSolve_3_1_vraag4en5.png, id=290, 5
+42.025pt x 256.96pt>
+File: ./FIGS/GeodSolve_3_1_vraag4en5.png Graphic file (type png)
+<use ./FIGS/GeodSolve_3_1_vraag4en5.png>
+Package pdftex.def Info: ./FIGS/GeodSolve_3_1_vraag4en5.png used on input line 
+244.
+(pdftex.def)             Requested size: 276.43555pt x 131.0557pt.
+Package srcltx Info: Expanded filename `./FIGS/OefBolkap3BtoA.pdf_t' to `./FIGS
+/OefBolkap3BtoA.pdf_t.tex' on input line 260.
+:<+ ./FIGS/OefBolkap3BtoA.pdf_t.tex
+(/home/puf/Documents/CURSUSSEN/SPHERNAV/./FIGS/OefBolkap3BtoA.pdf_t <./FIGS/Oef
+Bolkap3BtoA.pdf, id=294, 201.75375pt x 182.6825pt>
+File: ./FIGS/OefBolkap3BtoA.pdf Graphic file (type pdf)
+<use ./FIGS/OefBolkap3BtoA.pdf>
+Package pdftex.def Info: ./FIGS/OefBolkap3BtoA.pdf used on input line 2.
+(pdftex.def)             Requested size: 201.75325pt x 182.68204pt.
+)
+:<-
+[31 <./FIGS/GeodSolve_3_1_vraag4en5.png>]
+
+Package xcolor Warning: Incompatible color definition on input line 280.
+
+
+Package xcolor Warning: Incompatible color definition on input line 284.
+
+[32 <./FIGS/OefBolkap3BtoA.pdf>] <./FIGS/GeodSolve_3_1_vraag6.png, id=312, 546.
+04pt x 255.95625pt>
+File: ./FIGS/GeodSolve_3_1_vraag6.png Graphic file (type png)
+<use ./FIGS/GeodSolve_3_1_vraag6.png>
+Package pdftex.def Info: ./FIGS/GeodSolve_3_1_vraag6.png used on input line 288
+.
+(pdftex.def)             Requested size: 276.43555pt x 129.57909pt.
+Package srcltx Info: Expanded filename `./FIGS/OefBolkap3AtoN.pdf_t' to `./FIGS
+/OefBolkap3AtoN.pdf_t.tex' on input line 306.
+:<+ ./FIGS/OefBolkap3AtoN.pdf_t.tex
+(/home/puf/Documents/CURSUSSEN/SPHERNAV/./FIGS/OefBolkap3AtoN.pdf_t <./FIGS/Oef
+Bolkap3AtoN.pdf, id=315, 163.61125pt x 155.58125pt>
+File: ./FIGS/OefBolkap3AtoN.pdf Graphic file (type pdf)
+<use ./FIGS/OefBolkap3AtoN.pdf>
+Package pdftex.def Info: ./FIGS/OefBolkap3AtoN.pdf used on input line 2.
+(pdftex.def)             Requested size: 163.61084pt x 155.58086pt.
+)
+:<-
+Package srcltx Info: Expanded filename `./FIGS/OefBolkap3AtoN2.pdf_t' to `./FIG
+S/OefBolkap3AtoN2.pdf_t.tex' on input line 316.
+:<+ ./FIGS/OefBolkap3AtoN2.pdf_t.tex
+(/home/puf/Documents/CURSUSSEN/SPHERNAV/./FIGS/OefBolkap3AtoN2.pdf_t
+
+pdfTeX warning: pdflatex (file ./FIGS/OefBolkap3AtoN2.pdf): PDF inclusion: foun
+d PDF version <1.7>, but at most version <1.5> allowed
+<./FIGS/OefBolkap3AtoN2.pdf, id=316, 150.5625pt x 155.58125pt>
+File: ./FIGS/OefBolkap3AtoN2.pdf Graphic file (type pdf)
+<use ./FIGS/OefBolkap3AtoN2.pdf>
+Package pdftex.def Info: ./FIGS/OefBolkap3AtoN2.pdf used on input line 2.
+(pdftex.def)             Requested size: 150.56212pt x 155.58086pt.
+)
+:<-
+[33 <./FIGS/GeodSolve_3_1_vraag6.png>] [34 <./FIGS/OefBolkap3AtoN.pdf> <./FIGS/
+OefBolkap3AtoN2.pdf>] [35] <./FIGS/googlemaps_3_1_N.png, id=348, 692.5875pt x 4
+07.5225pt>
+File: ./FIGS/googlemaps_3_1_N.png Graphic file (type png)
+<use ./FIGS/googlemaps_3_1_N.png>
+Package pdftex.def Info: ./FIGS/googlemaps_3_1_N.png used on input line 401.
+(pdftex.def)             Requested size: 230.36061pt x 135.54616pt.
+[36] <./FIGS/GeodSolve_3_1_vraag7.png, id=355, 715.67375pt x 255.95625pt>
+File: ./FIGS/GeodSolve_3_1_vraag7.png Graphic file (type png)
+<use ./FIGS/GeodSolve_3_1_vraag7.png>
+Package pdftex.def Info: ./FIGS/GeodSolve_3_1_vraag7.png used on input line 415
+.
+(pdftex.def)             Requested size: 359.362pt x 128.52458pt.
+<./FIGS/GeodSolve_3_1_vraag7b.png, id=357, 601.24625pt x 254.9525pt>
+File: ./FIGS/GeodSolve_3_1_vraag7b.png Graphic file (type png)
+<use ./FIGS/GeodSolve_3_1_vraag7b.png>
+Package pdftex.def Info: ./FIGS/GeodSolve_3_1_vraag7b.png used on input line 42
+5.
+(pdftex.def)             Requested size: 304.0777pt x 128.94644pt.
+[37 <./FIGS/googlemaps_3_1_N.png>]
+Package srcltx Info: Expanded filename `./FIGS/OefBolkap4vlak.pdf_t' to `./FIGS
+/OefBolkap4vlak.pdf_t.tex' on input line 441.
+:<+ ./FIGS/OefBolkap4vlak.pdf_t.tex
+(/home/puf/Documents/CURSUSSEN/SPHERNAV/./FIGS/OefBolkap4vlak.pdf_t <./FIGS/Oef
+Bolkap4vlak.pdf, id=366, 338.26375pt x 369.38pt>
+File: ./FIGS/OefBolkap4vlak.pdf Graphic file (type pdf)
+<use ./FIGS/OefBolkap4vlak.pdf>
+Package pdftex.def Info: ./FIGS/OefBolkap4vlak.pdf used on input line 2.
+(pdftex.def)             Requested size: 338.26291pt x 369.37909pt.
+)
+:<-
+[38 <./FIGS/GeodSolve_3_1_vraag7.png> <./FIGS/GeodSolve_3_1_vraag7b.png>]
+
+Package xcolor Warning: Incompatible color definition on input line 467.
+
+[39 <./FIGS/OefBolkap4vlak.pdf>]
+
+Package xcolor Warning: Incompatible color definition on input line 469.
+
+
+Package xcolor Warning: Incompatible color definition on input line 481.
+
+
+Package xcolor Warning: Incompatible color definition on input line 481.
+
+
+Package xcolor Warning: Incompatible color definition on input line 481.
+
+
+Package xcolor Warning: Incompatible color definition on input line 482.
+
+
+Package xcolor Warning: Incompatible color definition on input line 482.
+
+
+Package xcolor Warning: Incompatible color definition on input line 485.
+
+
+Package xcolor Warning: Incompatible color definition on input line 488.
+
+
+LaTeX Warning: Command \textquoteright invalid in math mode on input line 488.
+
+
+Package xcolor Warning: Incompatible color definition on input line 490.
+
+
+Package xcolor Warning: Incompatible color definition on input line 493.
+
+
+LaTeX Warning: Command \textquoteright invalid in math mode on input line 493.
+
+
+Package xcolor Warning: Incompatible color definition on input line 497.
+
+
+LaTeX Warning: Command \textquoteright invalid in math mode on input line 497.
+
+<./FIGS/RhumbSolve_website.png, id=388, 912.40875pt x 741.77126pt>
+File: ./FIGS/RhumbSolve_website.png Graphic file (type png)
+<use ./FIGS/RhumbSolve_website.png>
+Package pdftex.def Info: ./FIGS/RhumbSolve_website.png used on input line 503.
+(pdftex.def)             Requested size: 414.6463pt x 337.09898pt.
+<./FIGS/RhumbSolve_3_1_vraag8.png, id=389, 595.22375pt x 120.45pt>
+File: ./FIGS/RhumbSolve_3_1_vraag8.png Graphic file (type png)
+<use ./FIGS/RhumbSolve_3_1_vraag8.png>
+Package pdftex.def Info: ./FIGS/RhumbSolve_3_1_vraag8.png used on input line 51
+0.
+(pdftex.def)             Requested size: 308.68237pt x 62.46526pt.
+[40] [41 <./FIGS/RhumbSolve_website.png> <./FIGS/RhumbSolve_3_1_vraag8.png>])
+:<-
+Package srcltx Info: Expanded filename `./OEFENINGEN/oefBxlNY' to `./OEFENINGEN
+/oefBxlNY.tex' on input line 400.
+:<+ ./OEFENINGEN/oefBxlNY.tex
+(./OEFENINGEN/oefBxlNY.tex [42]
+LaTeX Font Info:    Font shape `T1/ptm/bx/sc' in size <12> not available
+(Font)              Font shape `T1/ptm/b/sc' tried instead on input line 18.
+Package srcltx Info: Expanded filename `./FIGS/OefBxlNY1.pdf_t' to `./FIGS/OefB
+xlNY1.pdf_t.tex' on input line 33.
+:<+ ./FIGS/OefBxlNY1.pdf_t.tex
+(/home/puf/Documents/CURSUSSEN/SPHERNAV/./FIGS/OefBxlNY1.pdf_t <./FIGS/OefBxlNY
+1.pdf, id=410, 211.79124pt x 202.7575pt>
+File: ./FIGS/OefBxlNY1.pdf Graphic file (type pdf)
+<use ./FIGS/OefBxlNY1.pdf>
+Package pdftex.def Info: ./FIGS/OefBxlNY1.pdf used on input line 2.
+(pdftex.def)             Requested size: 211.79073pt x 202.757pt.
+)
+:<-
+[43 <./FIGS/OefBxlNY1.pdf>]
+
+Package xcolor Warning: Incompatible color definition on input line 60.
+
+
+Package xcolor Warning: Incompatible color definition on input line 62.
+
+
+Package xcolor Warning: Incompatible color definition on input line 64.
+
+Package srcltx Info: Expanded filename `./FIGS/OefBxlNY2.pdf_t' to `./FIGS/OefB
+xlNY2.pdf_t.tex' on input line 85.
+:<+ ./FIGS/OefBxlNY2.pdf_t.tex
+(/home/puf/Documents/CURSUSSEN/SPHERNAV/./FIGS/OefBxlNY2.pdf_t <./FIGS/OefBxlNY
+2.pdf, id=426, 222.8325pt x 202.7575pt>
+File: ./FIGS/OefBxlNY2.pdf Graphic file (type pdf)
+<use ./FIGS/OefBxlNY2.pdf>
+Package pdftex.def Info: ./FIGS/OefBxlNY2.pdf used on input line 2.
+(pdftex.def)             Requested size: 222.83195pt x 202.757pt.
+)
+:<-
+[44] [45 <./FIGS/OefBxlNY2.pdf>] <./FIGS/GeodSolve_3_2_vraag1en2.png, id=445, 6
+10.28pt x 120.45pt>
+File: ./FIGS/GeodSolve_3_2_vraag1en2.png Graphic file (type png)
+<use ./FIGS/GeodSolve_3_2_vraag1en2.png>
+Package pdftex.def Info: ./FIGS/GeodSolve_3_2_vraag1en2.png used on input line 
+126.
+(pdftex.def)             Requested size: 322.50345pt x 63.65439pt.
+
+Package xcolor Warning: Incompatible color definition on input line 148.
+
+
+Package xcolor Warning: Incompatible color definition on input line 150.
+
+
+LaTeX Warning: Reference `section:DagLengte' on page 46 undefined on input line
+ 150.
+
+[46 <./FIGS/GeodSolve_3_2_vraag1en2.png>]
+
+Package xcolor Warning: Incompatible color definition on input line 153.
+
+
+Package xcolor Warning: Incompatible color definition on input line 155.
+
+
+
+pdfTeX warning: pdflatex (file ./FIGS/Tijdsverloop.pdf): PDF inclusion: found P
+DF version <1.7>, but at most version <1.5> allowed
+<./FIGS/Tijdsverloop.pdf, id=456, 179.67125pt x 179.67125pt>
+File: ./FIGS/Tijdsverloop.pdf Graphic file (type pdf)
+<use ./FIGS/Tijdsverloop.pdf>
+Package pdftex.def Info: ./FIGS/Tijdsverloop.pdf used on input line 159.
+(pdftex.def)             Requested size: 138.21777pt x 138.22664pt.
+
+LaTeX Warning: Reference `section:DagLengte' on page 47 undefined on input line
+ 171.
+
+[47 <./FIGS/Tijdsverloop.pdf>]
+Package srcltx Info: Expanded filename `./FIGS/OefBxlNY3a.pdf_t' to `./FIGS/Oef
+BxlNY3a.pdf_t.tex' on input line 181.
+:<+ ./FIGS/OefBxlNY3a.pdf_t.tex
+(/home/puf/Documents/CURSUSSEN/SPHERNAV/./FIGS/OefBxlNY3a.pdf_t <./FIGS/OefBxlN
+Y3a.pdf, id=471, 211.79124pt x 181.67876pt>
+File: ./FIGS/OefBxlNY3a.pdf Graphic file (type pdf)
+<use ./FIGS/OefBxlNY3a.pdf>
+Package pdftex.def Info: ./FIGS/OefBxlNY3a.pdf used on input line 2.
+(pdftex.def)             Requested size: 211.79073pt x 181.6783pt.
+)
+:<-
+Package srcltx Info: Expanded filename `./FIGS/OefBxlNY3b.pdf_t' to `./FIGS/Oef
+BxlNY3b.pdf_t.tex' on input line 182.
+:<+ ./FIGS/OefBxlNY3b.pdf_t.tex
+(/home/puf/Documents/CURSUSSEN/SPHERNAV/./FIGS/OefBxlNY3b.pdf_t <./FIGS/OefBxlN
+Y3b.pdf, id=472, 211.79124pt x 181.67876pt>
+File: ./FIGS/OefBxlNY3b.pdf Graphic file (type pdf)
+<use ./FIGS/OefBxlNY3b.pdf>
+Package pdftex.def Info: ./FIGS/OefBxlNY3b.pdf used on input line 2.
+(pdftex.def)             Requested size: 211.79073pt x 181.6783pt.
+)
+:<-
+[48 <./FIGS/OefBxlNY3a.pdf> <./FIGS/OefBxlNY3b.pdf>] <./FIGS/GeodSolve_3_2_vraa
+g4.png, id=491, 846.16125pt x 121.45375pt>
+File: ./FIGS/GeodSolve_3_2_vraag4.png Graphic file (type png)
+<use ./FIGS/GeodSolve_3_2_vraag4.png>
+Package pdftex.def Info: ./FIGS/GeodSolve_3_2_vraag4.png used on input line 247
+.
+(pdftex.def)             Requested size: 433.07909pt x 62.1611pt.
+[49 <./FIGS/GeodSolve_3_2_vraag4.png>]
+Package srcltx Info: Expanded filename `./FIGS/OefBxlNY4.pdf_t' to `./FIGS/OefB
+xlNY4.pdf_t.tex' on input line 262.
+:<+ ./FIGS/OefBxlNY4.pdf_t.tex
+(/home/puf/Documents/CURSUSSEN/SPHERNAV/./FIGS/OefBxlNY4.pdf_t <./FIGS/OefBxlNY
+4.pdf, id=497, 230.8625pt x 181.67876pt>
+File: ./FIGS/OefBxlNY4.pdf Graphic file (type pdf)
+<use ./FIGS/OefBxlNY4.pdf>
+Package pdftex.def Info: ./FIGS/OefBxlNY4.pdf used on input line 2.
+(pdftex.def)             Requested size: 230.86192pt x 181.6783pt.
+)
+:<-
+[50 <./FIGS/OefBxlNY4.pdf>]
+Package srcltx Info: Expanded filename `./FIGS/googlemaps_3_2_N.pdf_t' to `./FI
+GS/googlemaps_3_2_N.pdf_t.tex' on input line 347.
+:<+ ./FIGS/googlemaps_3_2_N.pdf_t.tex
+(/home/puf/Documents/CURSUSSEN/SPHERNAV/./FIGS/googlemaps_3_2_N.pdf_t
+
+pdfTeX warning: pdflatex (file ./FIGS/googlemaps_3_2_N.pdf): PDF inclusion: fou
+nd PDF version <1.7>, but at most version <1.5> allowed
+<./FIGS/googlemaps_3_2_N.pdf, id=512, 356.33125pt x 168.63pt>
+File: ./FIGS/googlemaps_3_2_N.pdf Graphic file (type pdf)
+<use ./FIGS/googlemaps_3_2_N.pdf>
+Package pdftex.def Info: ./FIGS/googlemaps_3_2_N.pdf used on input line 2.
+(pdftex.def)             Requested size: 356.33037pt x 168.62958pt.
+)
+:<-
+[51]
+Overfull \hbox (1.40657pt too wide) in paragraph at lines 356--357
+\T1/ptm/m/n/12 par-cou-rue le long de l'or-tho-drome pour at-teindre ce point l
+e plus nor-dique à par-tir de \T1/ptm/m/sc/12 Bruxelles
+ []
+
+<./FIGS/GeodSolve_3_2_vraag5.png, id=523, 751.80875pt x 292.09125pt>
+File: ./FIGS/GeodSolve_3_2_vraag5.png Graphic file (type png)
+<use ./FIGS/GeodSolve_3_2_vraag5.png>
+Package pdftex.def Info: ./FIGS/GeodSolve_3_2_vraag5.png used on input line 360
+.
+(pdftex.def)             Requested size: 387.00415pt x 150.35957pt.
+[52 <./FIGS/googlemaps_3_2_N.pdf>]
+Package srcltx Info: Expanded filename `./FIGS/OefBxlNY5.pdf_t' to `./FIGS/OefB
+xlNY5.pdf_t.tex' on input line 376.
+:<+ ./FIGS/OefBxlNY5.pdf_t.tex
+(/home/puf/Documents/CURSUSSEN/SPHERNAV/./FIGS/OefBxlNY5.pdf_t
+
+pdfTeX warning: pdflatex (file ./FIGS/OefBxlNY5.pdf): PDF inclusion: found PDF 
+version <1.7>, but at most version <1.5> allowed
+<./FIGS/OefBxlNY5.pdf, id=536, 192.72pt x 178.6675pt>
+File: ./FIGS/OefBxlNY5.pdf Graphic file (type pdf)
+<use ./FIGS/OefBxlNY5.pdf>
+Package pdftex.def Info: ./FIGS/OefBxlNY5.pdf used on input line 2.
+(pdftex.def)             Requested size: 192.71951pt x 178.66705pt.
+)
+:<-
+[53 <./FIGS/GeodSolve_3_2_vraag5.png>]
+Package srcltx Info: Expanded filename `./FIGS/OefBxlNY6.pdf_t' to `./FIGS/OefB
+xlNY6.pdf_t.tex' on input line 418.
+:<+ ./FIGS/OefBxlNY6.pdf_t.tex
+(/home/puf/Documents/CURSUSSEN/SPHERNAV/./FIGS/OefBxlNY6.pdf_t
+
+pdfTeX warning: pdflatex (file ./FIGS/OefBxlNY6.pdf): PDF inclusion: found PDF 
+version <1.7>, but at most version <1.5> allowed
+<./FIGS/OefBxlNY6.pdf, id=546, 192.72pt x 178.6675pt>
+File: ./FIGS/OefBxlNY6.pdf Graphic file (type pdf)
+<use ./FIGS/OefBxlNY6.pdf>
+Package pdftex.def Info: ./FIGS/OefBxlNY6.pdf used on input line 2.
+(pdftex.def)             Requested size: 192.71951pt x 178.66705pt.
+)
+:<-
+
+Package xcolor Warning: Incompatible color definition on input line 424.
+
+[54 <./FIGS/OefBxlNY5.pdf>] [55 <./FIGS/OefBxlNY6.pdf>] [56]
+
+Package xcolor Warning: Incompatible color definition on input line 499.
+
+Package srcltx Info: Expanded filename `./FIGS/googlemaps_3_2_crossing.pdf_t' t
+o `./FIGS/googlemaps_3_2_crossing.pdf_t.tex' on input line 505.
+:<+ ./FIGS/googlemaps_3_2_crossing.pdf_t.tex
+(/home/puf/Documents/CURSUSSEN/SPHERNAV/./FIGS/googlemaps_3_2_crossing.pdf_t
+
+pdfTeX warning: pdflatex (file ./FIGS/googlemaps_3_2_crossing.pdf): PDF inclusi
+on: found PDF version <1.7>, but at most version <1.5> allowed
+<./FIGS/googlemaps_3_2_crossing.pdf, id=576, 356.33125pt x 168.63pt>
+File: ./FIGS/googlemaps_3_2_crossing.pdf Graphic file (type pdf)
+<use ./FIGS/googlemaps_3_2_crossing.pdf>
+Package pdftex.def Info: ./FIGS/googlemaps_3_2_crossing.pdf used on input line 
+2.
+(pdftex.def)             Requested size: 356.33037pt x 168.62958pt.
+)
+:<-
+<./FIGS/GeodSolve_3_2_vraag6a.png, id=578, 612.2875pt x 87.32625pt>
+File: ./FIGS/GeodSolve_3_2_vraag6a.png Graphic file (type png)
+<use ./FIGS/GeodSolve_3_2_vraag6a.png>
+Package pdftex.def Info: ./FIGS/GeodSolve_3_2_vraag6a.png used on input line 51
+8.
+(pdftex.def)             Requested size: 317.89877pt x 45.33928pt.
+[57 <./FIGS/googlemaps_3_2_crossing.pdf>] <./FIGS/GeodSolve_3_2_vraag6b.png, id
+=590, 817.0525pt x 530.98375pt>
+File: ./FIGS/GeodSolve_3_2_vraag6b.png Graphic file (type png)
+<use ./FIGS/GeodSolve_3_2_vraag6b.png>
+Package pdftex.def Info: ./FIGS/GeodSolve_3_2_vraag6b.png used on input line 53
+0.
+(pdftex.def)             Requested size: 419.25801pt x 272.46716pt.
+[58 <./FIGS/GeodSolve_3_2_vraag6a.png>] [59 <./FIGS/GeodSolve_3_2_vraag6b.png>]
+)
+:<-
+[60]
+Package minitoc Info: I0009
+(minitoc)             Listing minitoc auxiliary files. 
+(minitoc)             Creating the SpherNavExercisebook.maf file.
+\openout5 = `SpherNavExercisebook.maf'.
+
+
+Package minitoc(hints) Warning: W0024
+(minitoc(hints))                Some hints have been written 
+(minitoc(hints))                in the SpherNavExercisebook.log file.
+
+Package atveryend Info: Empty hook `BeforeClearDocument' on input line 401.
+Package atveryend Info: Empty hook `AfterLastShipout' on input line 401.
+(/home/puf/Documents/CURSUSSEN/SPHERNAV/SpherNavExercisebook.aux (/home/puf/Doc
+uments/CURSUSSEN/SPHERNAV/./tablemaster.aux))
+Package atveryend Info: Executing hook `AtVeryEndDocument' on input line 401.
+Package atveryend Info: Empty hook `AtEndAfterFileList' on input line 401.
+
+LaTeX Warning: There were undefined references.
+
+Package atveryend Info: Empty hook `AtVeryVeryEnd' on input line 401.
+ ) 
+Here is how much of TeX's memory you used:
+ 17472 strings out of 493014
+ 253293 string characters out of 6135691
+ 395099 words of memory out of 5000000
+ 19976 multiletter control sequences out of 15000+600000
+ 138774 words of font info for 197 fonts, out of 8000000 for 9000
+ 1278 hyphenation exceptions out of 8191
+ 43i,18n,79p,3653b,553s stack positions out of 5000i,500n,10000p,200000b,80000s
+{/usr/share/texlive/texmf-dist/fonts/enc/dvips/base/8r.enc}</usr/share/texliv
+e/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb></usr/share/texlive/texm
+f-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/share/texlive/texmf-dist
+/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/share/texlive/texmf-dist/fonts/
+type1/public/amsfonts/cm/cmsy10.pfb></usr/share/texlive/texmf-dist/fonts/type1/
+urw/symbol/usyr.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/times/utmb8a
+.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/times/utmbi8a.pfb></usr/sha
+re/texlive/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/share/texlive/texm
+f-dist/fonts/type1/urw/times/utmri8a.pfb>
+Output written on /home/puf/Documents/CURSUSSEN/SPHERNAV/SpherNavExercisebook.p
+df (62 pages, 1019099 bytes).
+PDF statistics:
+ 706 PDF objects out of 1000 (max. 8388607)
+ 566 compressed objects within 6 object streams
+ 137 named destinations out of 1000 (max. 500000)
+ 284 words of extra memory for PDF output out of 10000 (max. 10000000)
+

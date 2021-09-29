@@ -1,0 +1,102 @@
+% -*- root: ../SpherNavExercisebook.tex -*-
+
+\taal{}{\newpage}
+\section{\taal{Calcul de la déclinaison magnétique (théorique) pour un point sur Terre}{Berekening van de (theoretische) magnetische declinatie van een punt op Aarde}}
+\label{sec:MagDeclinatie}
+
+\taal{Les}{De} \emph{Special Forces} \taal{partent pour une campagne d'entraînement au}{vertrekken voor een trainingscampagne in} \textsc{Groenland}, \taal{notamment à}{namelijk op}
+\begin{center}
+N $\dmprint{73}{28.901}$, W $\dmprint{024}{27.316}$
+\end{center}
+\taal{durant laquelle ils valideront du matériel en conditions arctiques, c'est à dire le}{gedurende dewelke ze materiaal zullen valideren in arctische omstandigheden, het is te zeggen de} \textsc{FRISC (Fast Raiding Interception and Special Forces Craft)}. 
+
+\begin{figure}[htbp]
+  \begin{center}
+    \includegraphics[width=.5\textwidth]{./FIGS/FRISC}
+    \caption{\taal{le}{de} \textsc{FRISC}} 
+%    \label{fig:FRISC}
+  \end{center}
+\end{figure}
+
+%\newpage
+\taal{Vu le type d'opération et le climat hostile sur place, le S3 de l'unité veut se faire une idée des conditions d'utilisation de la boussole pour éviter des problèmes de navigation. Pour ce faire, il s'informe de la position actuelle du pôle nord magnétique, qui s'avère se trouver (2017) à}{Gezien het type operaties en het extreme klimaat, wil de S3 van de eenheid zich een idee vormen van de gebruiksvoorwaarden van een kompas, en dit om navigatieproblemen te vermijden. Daarom informeert hij zich over de huidige positie van de magnetische noordpool, die zich blijkt te bevinden (2017) op}
+\begin{center}
+N $\degprint{86.5}$, W $\degprint{172.6}$\footnote{\taal{Remarquez que le pôle nord magnétique se situe le long d’un grand cercle à tout de même une distance de}{Merk dus op dat de magnetische noordpool langsheen een grootcirkel toch zo een} $\degprint{3.5}=210’=210$ \textsc{NM} $=\numprint{388.9}\kilo\meter$ \taal{du pôle nord géographique, ce qui n’est donc pas négligeable}{verwijderd is van de geografische noordpool, niet meteen verwaarloosbaar}}
+\end{center}
+
+\taal{Il est clair que le nord qui intéresse l'utilisateur pour exploitation est le vrai nord}{Het is duidelijk dat het noorden dat de gebruiker wenst uit te baten, het échte noorden} (\emph{True North})\taal{, c'est à dire celui qui est aligné avec le méridien de l'observateur, tandis qu'on peut considérer que le nord indiqué par la flèche de la boussole est aligné avec l'arc orthodrome\footnote{ceci approchera de façon générale la réalité physique du phénomène, mais le champs magnétique autour de la Terre est loin d'être homogène et peut localement se comporter très différement par rapport à la simplification qui est présentée dans cet exercice} reliant l'observateur avec la position du pôle nord magnétique}{ is, het is te zeggen het noorden dat opgelijnd is met de meridiaan van de waarnemer, terwijl er kan beschouwd worden dat het door de pijl van het kompas aangeduide noorden opgelijnd is met de orthodrome boog\footnote{dit zal op een algemene manier de natuurkundige realiteit van het fenomeen benaderen, maar het magnetisch veld rond de Aarde is verre van homogeen en kan zich lokaal heel verschillend gedragen ten opzichte van de in deze oefening voorgestelde vereenvoudiging} die de waarnemer verbindt met de positie van de magnetische noordpool}.
+
+
+\textbf{\cbl{\taal{\newpage Question 1~: Basez-vous sur la définition du Mille Nautique pour déterminer à quelle précision près la position au}{Vraag 1~: Baseer u op de definitie van de Zeemijl om te bepalen op welke nauwkeurigheid na de positie in} \textsc{Groenland} \taal{et celle du pôle nord magnétique vous sont données (deux réponses différentes)}{en van de magnetische noordpool u zijn gegeven (twee verschillende antwoorden)}~? \taal{Exprimez vos réponses tant en NM qu'en}{Druk uw antwoorden zowel in NM als in} $\kilo\meter$ \taal{.}{uit.}}}
+
+\taal{Le \emph{Mille nautique} correspond à la distance d'un arc de grand cercle d'une minute (d'un degré, au niveau de la mer). Vu que la position au}{De \emph{Zeemijl} stemt overeen met de afstand van een grootcirkelboog van één minuut (van een graad, op zeeniveau). Aangezien de positie in} \textsc{Groenland} \taal{est renseignée à}{wordt gegeven op} $\numprint{0.001}'$ \taal{près, et que le mille nautique correspond à}{na, en dat de zeemijk overeenstemt met} \numprint{1.852}\kilo\meter, \taal{on peut conclure que la précision de la position au}{kan men besluiten dat de nauwkeurigheid van de positie in} \textsc{Groenland} \taal{est de}{} $\numprint{0.001}$ NM \taal{ou de}{bedraagt, ofwel} $\numprint{1.852}\meter$.
+
+\taal{Pour ce qui est de la position renseignée du pôle nord magnétique, la précision est de}{Voor wat betreft de vermelde positie voor de magnetische noordpool, bedraagt de nauwkeurigheid} $\degprint{0.1} = \numprint{6}'= \numprint{6}$ NM $= \numprint{11.112}\kilo\meter$.
+
+%\newpage 
+\textbf{\cbl{\taal{Question 2~: Calculez à quelle distance (en Mille Nautique, au niveau de la mer) la position au}{Vraag 2~: Bereken op welke afstand (in Zeemijl, op zeeniveau) de positie in} \textsc{Groenland} \taal{se trouve du pôle nord magnétique}{zich bevindt van de magnetische noordpool}~?}}
+
+\begin{figure}[!ht]
+    \begin{center}
+      \scalebox{1.0}{\input{./FIGS/OefMagDecl1.pdf_t}}
+      \caption{\taal{position du pôle nord magnétique}{positie van de magnetische noordpool} (MNP) \taal{et de la position au}{en van de positie in} \textsc{Groenland}}
+      \label{fig:OefMagDecl1}
+    \end{center}
+  \end{figure}
+
+\taal{Application de la règle des cosinus}{Toepassing van de cosinus-regel}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+            \cos a & = & \cos b \cos c + \sin b \sin c \cos A = \numprint{0.942198} \\ \\
+\cbl{a} & = & \degprint{19.5761} = \dmprint{19}{34.564} = \numprint{1174.6}' \cbl{= \numprint{1174.6}\mbox{NM}}\\
+      \begin{array}[!ht]{lcl}
+\mbox{\taal{ou}{of}}\\
+      \end{array}
+&=& \degprint{340.4239} = \dmprint{340}{25.436}
+      \end{array}
+  \end{eqnarray*}
+\taal{(que nous ne devons pas retenir, vu qu'il ne satisfait pas aux propriétés définissantes d'un triangle sphérique)}{(die we niet hoeven te weerhouden, want voldoet niet aan de definiërende eigenschappen van een boldriehoek)}\footnote{\taal{la solution non-retenue correspond de nouveau à la longueur d’une navigation hypothétique le long du sens le plus long, en suivant le grand cercle}{de niet-weerhouden oplossing stemt opnieuw overeen met de lengte van een hypothetische navigatie langsheen de langste zin, mits de grootcirkel te volgen}}.
+
+
+\textbf{\cbl{\taal{Question 3~: Calculez la déclinaison magnétique pour la position au}{\newpage Vraag 3~: Bereken de magnetische declinatie voor de positie in} \textsc{Groenland} \taal{(c'est à dire, l'angle entre le vrai nord et le nord magnétique (flèche de la boussole))}{(het is te zeggen, de hoek tussen het échte noorden en het magnetische noorden (de pijl van het kompas))}~?}}
+
+\taal{Application de la règle des cosinus (afin d'éviter une ambiguïté au niveau du choix des quadrants)}{Toepassing van de cosinus-regel (teneinde dubbelzinnigheid mbt de kwadrantkeuze te vermijden)}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+            \cos b & = & \cos a \cos c + \sin a \sin c \cos B = \numprint{0.942198} \\ \\
+            \cos B & = & \displaystyle\frac{\cos b - \cos a \cos c}{\sin a \sin c} = \numprint{0.995366} \\ \\
+\cbl{B} & \cbl{=} & \cbl{\degprint{5.5182} = \dmprint{5}{31.093}=\dmsprint{5}{31}{05.581}}\\
+      \begin{array}[!ht]{lcl}
+\mbox{\taal{ou}{of}}\\
+      \end{array}
+&=& \degprint{354.4818} = \dmprint{354}{28.907}=\dmsprint{354}{28}{54.419}
+      \end{array}
+  \end{eqnarray*}
+\taal{(que nous ne devons pas retenir, vu qu'il ne satisfait pas aux propriétés définissantes d'un triangle sphérique)}{(die we niet hoeven te weerhouden, want voldoet niet aan de definiërende eigenschappen van een boldriehoek)}.
+
+\begin{vertbar}
+\taal{L’utilisation de la fonction}{Het gebruik van de functie} \textbf{GeodSolve -i} (\taal{voir Figure}{zie Figuur}~\vref{fig:GeodSolve_3_6_vraag2en3}) \taal{donne de nouveau les résultats pour la navigation orthodrome sur la sphère parfaite et sur la surface de}{geeft opnieuw de resultaten voor een orthodrome navigatie op de volmaakte bol en op het oppervlak van} \textsc{WGS84}. \taal{On voit en effet que la navigation fictive à partir du}{We zien inderdaad dat de denkbeeldige navigatie vanuit} \textsc{Groenland} \taal{vers le pole magnétique (sur la sphère parfaite) demanderait un azimut de départ de}{naar de magnetische noordpool (op de volmaakte bol) een vertrekazimut zou vergen van} $\dmsprint{354}{28}{54.419}$ \taal{ce qui confirme en effet que le pole nord magnétique se trouve bien à un angle de}{hetgeen inderdaad bevestigt dat de magnetische noordpool zich wel degelijk op een hoek van} $\degprint{360}-\dmsprint{354}{28}{54.419}=\dmsprint{5}{31}{05.581}$ \taal{à l’ouest du \emph{vrai nord}}{ten westen van het \emph{ware noorden} bevindt}.
+
+\taal{La faute angulaire causée par l’application du modèle de la sphère parfaite pour l’azimut n’est que d’une fraction d’un degré}{De hoekfout veroorzaakt door de toepassing van het vereenvoudigd model van de volmaakte bol op de azimut bedraagt slechts een fractie van een graad}.
+
+\begin{figure}[htbp]
+  \begin{center}
+    \includegraphics[width=.76\textwidth]{./FIGS/GeodSolve_3_6_vraag2en3}
+    \caption{\taal{Calcul de l’orthodromie du \textsc{Groenland} vers le pole nord magnetique (respectivement) sur la surface de la sphère parfaite et sur la surface de}{Berekening van de orthodromie van \textsc{Groenland} naar de magnetische noordpool (respectievelijk) op het oppervlak van de volmaakte bol en op het oppervlak van} \textsc{WGS84} (\taal{en \textit{degrés-minutes-secondes}, par l’option}{in \textit{graden-minuten-seconden}, via de optie} \textit{-d})}
+    \label{fig:GeodSolve_3_6_vraag2en3}
+  \end{center}
+\end{figure}
+\end{vertbar}
+
+
+\textbf{\cbl{\taal{Question 4~: Faut-il soustraire ou ajouter cette correction à l'azimut magnétique pour en faire un vrai azimut~? Justifiez votre réponse à l'aide de votre triangle sphérique}{Vraag 4~: Moeten we deze correctie aftrekken van of toevoegen aan de magnetische azimut om er een échte azimut van te maken~? Rechtvaardig uw antwoord met uw boldriehoek}.}}
+
+\begin{figure}[!ht]
+    \begin{center}
+      \scalebox{1.0}{\input{./FIGS/OefMagDecl2.pdf_t}}
+      \caption{\taal{les deux sortes de azimut}{de twee soorten azimut}}
+      \label{fig:OefMagDecl2}
+    \end{center}
+  \end{figure}
+
+  \taal{On voit clairement dans la Figure}{Men ziet duidelijk in de Figuur}~\vref{fig:OefMagDecl2} \taal{que l'agencement des points fait que dans cette situation-ci \cbl{la déclinaison magnétique doit bien être soustraite} de l'azimut magnétique (en \crd{rouge} sur la figure), pour aboutir à l'azimut vrai (en \cgr{vert} sur la figure)}{dat de schikking van de posities maakt dat in dit geval \cbl{de magnetische declinatie wel degelijk moet worden afgetrokken} van de magnetische azimut (in het \crd{rood} op de figuur), om een ware azimut te bekomen (in het \cgr{groen} op de figuur)}.

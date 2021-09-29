@@ -1,0 +1,33 @@
+\begin{picture}(0,0)%
+\includegraphics{OefParallax3.pdf}%
+\end{picture}%
+\setlength{\unitlength}{4144sp}%
+%
+\begingroup\makeatletter\ifx\SetFigFont\undefined%
+\gdef\SetFigFont#1#2#3#4#5{%
+  \reset@font\fontsize{#1}{#2pt}%
+  \fontfamily{#3}\fontseries{#4}\fontshape{#5}%
+  \selectfont}%
+\fi\endgroup%
+\begin{picture}(1290,2515)(6241,-3901)
+\put(7156,-1591){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}$\text{LHA}=\degprint{353.7614}$}%
+}}}}
+\put(7021,-2041){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}$A_2=\degprint{360}-\text{LHA}$}%
+}}}}
+\put(7156,-2671){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}$c_2=\degprint{90}-\delta_{\text{ISS}}$}%
+}}}}
+\put(7111,-3886){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}ISS}%
+}}}}
+\put(6796,-3526){\makebox(0,0)[rb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,1}$a_2=z_{\text{ISS}}$}%
+}}}}
+\put(6301,-3301){\makebox(0,0)[rb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}\taal{ERM}{KMS}}%
+}}}}
+\put(6346,-2941){\makebox(0,0)[rb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,1}$C_2=\text{A'}_{\text{ISS}}$}%
+}}}}
+\put(6346,-2536){\makebox(0,0)[rb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}$=\dmsprint{39}{09}{22.1}$}%
+}}}}
+\put(6256,-2266){\makebox(0,0)[rb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}$b_2=\degprint{90}-\varphi$}%
+}}}}
+\put(7516,-2941){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}$=\degprint{55.6634}$}%
+}}}}
+\end{picture}%

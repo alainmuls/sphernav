@@ -1,0 +1,234 @@
+
+\section{\taal{Observation vers un objet céleste proche de la Terre}{Waarneming naar een nabij de Aarde gelegen hemelobject}}
+
+\taal{L'}{Het} \textsc{ISS} (\textsc{International Space Station}) \taal{se trouve dans une trajectoire (supposée) circulaire autour de la Terre, à une altitude de}
+{bevindt zich in een cirkelvormig (veronderstelde) baan om de Aarde, op een hoogte van} $\numprint{405}\kilo\meter$ \taal{au dessus de la surface terrestre. Le plan orbital contient le centre de la Terre, et forme un angle de}
+{boven het aardoppervlak. Het orbietvlak bevat het middelpunt van de Aarde, en maakt met het evenaarsvlak een hoek\footnote{in de orbietleer wordt deze hoek de \emph{inclinatie} van het orbiet genoemd} van} $\degprint{51.64}$ \taal{avec le plan équatorial\footnote{dans la théorie des orbites cet angle est appelé l'\emph{inclinaison} de l'orbite}. Le corps en orbite intersecte le plan équatorial à deux reprises par orbite, une première fois lors du passage de l'hémisphère sud vers l'hémisphère nord, et une seconde fois lors du passage de l'hémisphère nord vers l'hémisphère sud, ce qui sera appelé respectivement le \emph{noeud ascendant} et \emph{descendant} de l'orbite (en anglais}
+{. Het orbiterende lichaam snijdt het evenaarsvlak twee maal per orbiet, eenmaal bij de overgang van het zuidelijk naar noordelijk halfrond, en eenmaal bij de overgang van noordelijk naar zuidelijk halfrond, hetgeen we respectievelijk de \emph{stijgende} en de \emph{dalende knoop} van het orbiet noemen (in het Engels}~: $AN$ (\emph{ascending node}) \taal{et}{en} $DN$ (\emph{descending node})).\\
+\taal{L'inclinaison du plan orbital est de telle sorte que le corps se déplace vers l'Est le long de son orbite dans l'espace inertiel, donc dans le même sens de rotation que celui de la Terre autour de son axe de rotation (voir figure}
+{De inclinatie van het orbietvlak is zodanig dat het lichaam zich in de inertiële ruimte Oostwaarts beweegt langsheen zijn orbiet, dus in dezelfde draaizin als de Aarde zelf rond zijn rotatie-as (zie figuur}~\ref{fig:OefParallax1}).
+
+\begin{figure}[!ht]
+    \begin{center}
+      \scalebox{0.8}{\input{./FIGS/OefParallax1.pdf_t}}
+      \caption{\taal{aspect de l'orbite de l'}{aspect van het orbiet van de} \textsc{ISS}}
+      \label{fig:OefParallax1}
+    \end{center}
+  \end{figure}
+
+\taal{Le temps actuel est}{Het huidig tijdstip is} GST=$\hmsprint{23}{48}{34}$ \taal{et on désire savoir comment on doit ériger un téléscope sur la plateforme d'observation sur le toît du bloc H de l'ERM}
+{en we wensen te weten hoe we vanop het observatieplatform op het dak van blok H in de KMS} ($\varphi=+\dmsprint{50}{50}{37.9}$, $\lambda=+\dmsprint{004}{23}{34.2}$, \taal{et on considère qu'on se trouve au niveau de la mer) pour observer l'}{en we veronderstellen dat we ons op zeeniveau bevinden) een telescoop moeten opstellen om het} \textsc{ISS}\taal{. On veut donc obtenir un azimut d'observation ainsi qu'une hauteur au dessus de l'horizon pour le corps}
+{ waar te nemen. We wensen dus observatie-azimut alsook hoogte boven de horizon te kennen van het lichaam}.
+
+\taal{[Donnée pour la question UNIQUEMENT POUR POLYTECHNIQUE] On sait que le noeud ascendant de l'orbite a une ascension droite de}
+{[Gegeven voor de vraag ENKEL VOOR POLYTECHNIEK] We weten dat de stijgende knoop van het orbiet een rechte klimming} $\alpha_{\mbox{AN}}=\hrprint{14.7}$\taal{, et que le corps se situe actuellement à un angle}
+{ heeft, en dat het lichaam zich nu op een hoek} $\degprint{134}$ \taal{plus loin que le noeud ascendant \textbf{dans le plan orbital}}{voorbij de stijgende knoop bevindt \textbf{binnen het orbietvlak}}.
+
+\cbl{\taal{Les non-polytechniciens peuvent reprendre les}
+{Niet-polytechniekers mogen de in \emph{vraag 1} gevonden} ($\alpha_{\text{ISS}}$,$\delta_{\text{ISS}}$) \taal{trouvés dans la \emph{question 1} et commencer à la \emph{question 2}}{overnemen en aan \emph{vraag 2} beginnen}.}
+
+
+\textbf{\cbl{\taal{Question 1~: [UNIQUEMENT POUR POLYTECHNIQUE] Déterminez le}{Vraag 1~: [ENKEL VOOR POLYTECHNIEK] Bepaal de huidige} ($\alpha$,$\delta$) \taal{actuel de l'}{van het} \textsc{ISS}.}}
+
+\taal{Le problème se traduit spatialement comme représenté sur la figure}
+{De vraagstelling vertaalt zich ruimtelijk zoals voorgesteld in figuur}~\ref{fig:OefParallax2}. \taal{L'angle de l'}
+{De hoek van de positie van het }\textsc{ISS} \taal{à partir du noeud ascendant est connu (en \cgr{vert} sur la figure), et pour chaque position possible du corps on peut constater que l'angle d'inclinaison de l'orbite exprime la relation entre cet angle \cgr{vert} sur l'orbite et la déclinaison}
+{vanaf de stijgende knoop is gekend (in het {\cgr{groen}} in de figuur), en voor elke mogelijke positie van het lichaam kan men zien dat de inclinatiehoek van het orbiet het verband uitdrukt tussen deze \cgr{groene} hoek op het orbiet en de daaruit volgende declinatie} $\delta$ \taal{qui en découle (en \cbl{bleu} sur la figure) et le déplacement en ascension droite}
+{(in het \cbl{blauw} op de figuur) en verplaatsing in rechte klimming} $\Delta\alpha$ \taal{par rapport au noeud ascendant (en \crd{rouge} sur la figure). En plus de cela, le $\delta$ est mesuré sur un cercle horaire, qui est par définition perpendiculaire sur l'équateur, donc on obtient un angle droit dans le triangle sphérique qui en résulte}
+{ten opzichte van de stijgende knoop (in het \crd{rood} op de figuur). Daarbij komt dat $\delta$ wordt gemeten op een uurcikel, die per definitie loodrecht staat op de evenaar, dus we bekomen een rechte hoek in de resulterende boldriehoek}.
+\begin{figure}[!ht]
+    \begin{center}
+      \scalebox{0.8}{\input{./FIGS/OefParallax2.pdf_t}}
+      \caption{\taal{traduction spatiale du problème posé}{ruimtelijke vertaling van de vraagstelling}}
+      \label{fig:OefParallax2}
+    \end{center}
+  \end{figure}
+
+\taal{Application de la règle des sinus}{Toepassing van de sinus-regel}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+ \sin a_1 &=& \displaystyle\frac{\sin b_1 \sin A_1}{\sin B_1}\\\\
+  \sin \delta_\text{ISS} &=& \displaystyle\frac{\sin \degprint{134} \sin i}{\sin \degprint{90}}=\sin \degprint{134} \sin \degprint{51.64}=\numprint{0.56405}\\\\
+  \cbl{\delta_\text{ISS}}&\cbl{=}&\cbl{\degprint{34.3366}}\\
+      \end{array}
+  \end{eqnarray*}
+\taal{et application de la règle des cosinus}{en toepassing van de cosinus-regel}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+\cos b_1 &=& \cos a_1 \cos c_1 + \sin a_1 \sin c_1 \cos B_1 \\\\
+\cos \degprint{134} &=& \cos \delta_{\text{ISS}} \cos \Delta\alpha + \sin \delta_{\text{ISS}} \sin \Delta\alpha \cos \degprint{90}= \cos \delta_{\text{ISS}} \cos \Delta\alpha \\\\
+\cos \Delta\alpha &=& \displaystyle\frac{\cos \degprint{134}}{\cos \delta_{\text{ISS}}}=\numprint{-0.84126}\\\\
+\Delta\alpha &=& \degprint{147.2731}\\\\
+  \cbl{\alpha_{\text{ISS}}}&\cbl{=}&=\alpha_{\mbox{AN}}+\Delta\alpha=\degprint{367.7731}=\cbl{\degprint{7.7731}}\\
+      \end{array}
+  \end{eqnarray*}
+
+
+\textbf{\cbl{\taal{Question 2~: Déterminez azimut d'observation et hauteur au dessus de l'horizon afin d'observer l'}{Vraag 2~: Bepaal observatie-azimut en hoogte boven de horizon om vanaf de opgegeven locatie het} \textsc{ISS} \taal{à partir de l'endroit donné}{waar te nemen}.}}
+
+\taal{On dispose d'un triangle de position pour résoudre ce problème, dans lequel on ne dispose uniquement de}
+{We beschikken over een positiedriehoek om dit probleem op te lossen, waar we momenteel enkel} $\varphi$ \taal{et}{en} $\delta_{\text{ISS}}$ \taal{. On peut cependant déterminer LHA grâce à la relation}
+{van kennen. We kunnen echter LHA bepalen dankzij het verband} $\alpha + \mbox{LHA} = \mbox{GST}+\lambda$ (\taal{voir cours}{zie cursus})~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+%\alpha_{\text{ISS}} + \mbox{LHA} &=& \mbox{GST}+\lambda\\\\
+\mbox{LHA} &=& \mbox{GST}+\lambda-\alpha_{\text{ISS}}=\degprint{-6.2386}\\
+      \end{array}
+  \end{eqnarray*}
+  \taal{Ceci nous permet de dessiner et d'exploiter \textbf{correctement}\footnote{un LHA dans le quadrant \emph{IV} nous dit que le cercle horaire de l'\textsc{ISS} se situe à l'Est du méridien de l'observateur} le triangle de position (figure}
+  {Dit laat ons toe om de positiedriehoek \textbf{correct}\footnote{een LHA in kwadrant \emph{IV} vertelt ons dat de uurcirkel van het \textsc{ISS} ten Oosten ligt van de meridiaan van de waarnemer} te tekenen en te exploiteren (figuur}~\ref{fig:OefParallax3}).
+\begin{figure}[!ht]
+    \begin{center}
+      \scalebox{1.1}{\input{./FIGS/OefParallax3.pdf_t}}
+      \caption{\taal{triangle de position pour l'observation de l'}{positiedriehoek voor de waarneming van het} \textsc{ISS}}
+      \label{fig:OefParallax3}
+    \end{center}
+  \end{figure}
+
+\taal{Application de la règle des cosinus}{Toepassing van de cosinus-regel}~:
+\begin{eqnarray*}
+\cos a_2 &=& \cos b_2 \cos c_2 + \sin b_2 \sin c_2 \cos A_2 \\\\
+\cos z_{\text{ISS}} &=& \sin \varphi \sin \delta_{\text{ISS}} + \cos \varphi \cos \delta_{\text{ISS}} \cos (\degprint{360}-\mbox{LHA})=\numprint{0.95570} \\\\
+z_{\text{ISS}} &=& \degprint{17.1189}\\\\
+\cbl{h_{\text{ISS}}} &\cbl{=}& \degprint{90}-z_{\text{ISS}}=\cbl{\degprint{72.8811}}\\
+  \end{eqnarray*}
+
+\taal{Application de la règle des cosinus}{Toepassing van de cosinus-regel}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+\cos c_2 &=& \cos a_2 \cos b_2 + \sin a_2 \sin b_2 \cos C_2 \\\\
+\cos C_2 &=& \displaystyle\frac{\cos c_2 - \cos a_2 \cos b_2}{\sin a_2 \sin b_2}\\\\
+\cos \mbox{A'}_{\text{ISS}}&=&\displaystyle\frac{\sin \delta_{\text{ISS}} - \cos z_{\text{ISS}} \sin \varphi}{\sin z_{\text{ISS}} \cos \varphi}=\numprint{-0.95240}\\\\
+\cbl{\mbox{A'}_{\text{ISS}}}&\cbl{=}&\cbl{\degprint{162.2512}}\\
+      \end{array}
+  \end{eqnarray*}
+
+\taal{Dans la plupart des cas ce}
+{In de meeste gevallen zou deze} ($\mbox{A'}_{\text{ISS}}$,$h_{\text{ISS}}$) \taal{consisterait la réponse finale pour la question, mais cette solution est valable pour des coordonnées horizontales d'un point de vue \textbf{géocentrique}. Dans la cas où on pointe vers des corps célestes naturels, l'erreur angulaire commise en travaillant de façon topo- ou géocentrique est négligeable, mais dans le problème posé ici on observe un objet se trouvant à à peine}
+{het eindantwoord zijn voor de vraag, maar deze oplossing is geldig voor horizontale coördinaten vanuit een \textbf{geocentrisch} perspectief. In het geval men naar natuurlijke hemellichamen mikt, is de hoekfout die wordt begaan om topo- of geocentrisch te werken verwaarloosbaar, maar in dit vraagstuk observeren we een voorwerp dat zich slechts} $\numprint{405}\kilo\meter$ \taal{de la surface terrestre (comparé à un rayon terrestre de pour ainsi dire}
+{van het aardoppervlak bevindt (vergeleken met een Aardstraal die om en bij de} $\numprint{6366}\kilo\meter$ \taal{)}{bedraagt)}.\\
+\taal{Le plan vertical dans lequel se trouvent l'observateur et l'objet qu'on pointe, contient également le géocentre, donc ce plan reste le même indépendamment du fait si on considère la position de l'observateur ou le géocentre. Le plan vertical est caractérisé par son azimut par rapport au Nord, donc il n'y a pas la moindre raison pour douter de la valeur trouvée pour A'. C'est plutôt pour le $h$ que la correction s'avère être nécessaire, et bien comme indiqué sur la figure}
+{Het vertikaalvlak waar de waarnemer en het te viseren object zich bevinden, bevat eveneens het geocentrum, dus dit vlak blijft hetzelfde of men nu de positie van de waarnemer of het geocentrum beschouwt. Het vertikaal vlak wordt gekenmerkt door zijn azimut ten opzichte van het Noorden, dus is er geen enkele reden om de gevonden A'-waarde in twijfel te trekken. De correctie dient eerder bij de $h$ te gebeuren, en wel zoals aangeduid op figuur}~\ref{fig:OefParallax4}, \taal{où on doit déterminer}{waarbij we} z$_{c,\text{ISS}}$ \taal{par rapport au}{dienen te bepalen ten opzichte van de reeds gevonden} z$_{\text{ISS}}$ \taal{qu'on a déjà trouvé.}{.}
+
+\taal{Ceci revient à résoudre le triangle (plan) rouge dans la figure}{Dit komt neer op het oplossen van de rode (vlakke) driehoek in de figuur}~\ref{fig:OefParallax4}.
+
+\begin{figure}[!ht]
+    \begin{center}
+      \scalebox{1.1}{\input{./FIGS/OefParallax4.pdf_t}}
+      \caption{\taal{correction nécessaire pour coordonnées horizontales dû à la proximité de}{noodzakelijke correctie voor horizontale coördinaat omwille van nabijheid van} \textsc{ISS}}
+      \label{fig:OefParallax4}
+    \end{center}
+  \end{figure}
+
+\taal{Quelle que soit la méthode qui est choisie pour déterminer}{Welke de methode ook is die wordt gekozen om}  z$_{c,\text{ISS}}$\taal{, on devra calculer le troisième côté}
+{ te bepalen, men zal als tussenstap de derde zijde} $K$ \taal{comme étape intermédiaire. Une fois $K$ déterminé, on pourrait opter pour la règle des sinus pour calculer}
+{moeten berekenen. Eens $K$ gekend is, zou men voor de sinus-regel kunnen kiezen om} $\epsilon$\taal{, mais pour éviter le doute quant au quadrant à choisir pour la solution, on choisit pour l'application de la règle des cosinus}
+{ te bepalen, maar om geen twijfel te hebben over het te weerhouden kwadrant van de oplossing, wordt er gekozen voor toepassing van de cosinus-regel}.
+
+\taal{Application (deux fois) de la règle des cosinus\footnote{on considère un observateur au niveau de la mer (voir énoncé), raison pour laquelle la distance de l'observateur à G$_\oplus$ est simplement prise comme R$_\oplus$, sans correction}, et déterminaison de}
+{Toepassing (twee keer) van de cosinus-regel\footnote{we veronderstelden onze waarnemer op zeeniveau (zie opgave), vandaar dat de afstand van de waarnemer tot G$_\oplus$ gewoon als R$_\oplus$ wordt genomen, zonder correctie}, en bepalen van} z$_{c,\text{ISS}}$
+~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+K^2 &=& R^2+(R+H)^2-2R(R+H)\cos \mbox{z}_{\text{ISS}} \\
+(R+H)^2&=&R^2+K^2-2KR\cos \epsilon \\
+\mbox{z}_{c,\text{ISS}}&=&\degprint{180}-\epsilon \\
+      \end{array}
+  \end{eqnarray*}
+\taal{ce qui peut être élaboré comme suit}{hetgeen wat kan uitgewerkt worden op volgende manier}~:
+\begin{eqnarray*}
+\cbl{K} &\cbl{=}& \cbl{+\sqrt{R^2+(R+H)^2-2R(R+H)\cos \mbox{z}_{\text{ISS}}}} \\\\
+\cos \mbox{z}_{c,\text{ISS}}&=&\cos (\degprint{180}-\epsilon)=-\cos \epsilon=-\displaystyle\frac{R^2+K^2-(R+H)^2}{2KR}\\\\
+&=&\displaystyle\frac{(R+H)^2-R^2-K^2}{2KR}=\frac{(R+H)^2-R^2-(R^2+(R+H)^2-2R(R+H)\cos \mbox{z}_{\text{ISS}})}{2KR}\\\\
+&=&\displaystyle\frac{(R+H)^2-R^2-R^2-(R+H)^2+2R(R+H)\cos \mbox{z}_{\text{ISS}}}{2KR}\\\\
+&=&\displaystyle\frac{-R^2-R^2+2R(R+H)\cos \mbox{z}_{\text{ISS}}}{2KR}\\\\
+\cbl{\cos \mbox{z}_{c,\text{ISS}}}&\cbl{=}& \cbl{\displaystyle\frac{(R+H)\cos \mbox{z}_{\text{ISS}}-R}{K}}\\
+  \end{eqnarray*}
+
+\taal{Pour notre problème spécifique, nous obtenons}{Voor ons specifiek vraagstuk bekomen we}
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+K &=& +\sqrt{(\numprint{6366.7}\kilo\meter)^2+(\numprint{6771.7}\kilo\meter)^2-2(\numprint{6366.7}\kilo\meter)(\numprint{6771.7}\kilo\meter)\cos \degprint{17.1189}} \\\\
+&=& \numprint{1996.1}\kilo\meter \\\\
+\cos \mbox{z}_{c,\text{ISS}}&=& \displaystyle\frac{(\numprint{6771.7}\kilo\meter)\cos \degprint{17.1189}-\numprint{6366.7}\kilo\meter}{\numprint{1996.1}\kilo\meter}=\numprint{0.0526}\\\\
+\mbox{z}_{c,\text{ISS}}&=&\degprint{86.9850}\\\\
+\cbl{h_{c,\text{ISS}}}&\cbl{=}&\degprint{90}-\mbox{z}_{c,\text{ISS}}=\cbl{\degprint{3.0150}}\\
+      \end{array}
+  \end{eqnarray*}
+\taal{Si on compare le résultat obtenu d'origine de}{Als we het oorpsronkelijk resultaat van} $h_{\text{ISS}}=\degprint{72.8811}$ \taal{avec la valeur corrigée qu'on vient d'obtenir, il est plus que clair que cette correction ne peut vraiment pas être omise pour des corps se trouvant si proche de la Terre comme l'}
+{vergelijken met het zonet gevonden gecorrigeerd resultaat, is het meer dan duidelijk dat deze correctie écht niet mag over het hoofd gezien worden voor lichamen die zo dicht bij de Aarde gelegen zijn als het }\textsc{ISS}.
+
+\cbl{\taal{Discussion supplémentaire~: Quels corps sont assez éloignés, et lesquels ne le sont pas, pour pouvoir négliger l'erreur de parallaxe}
+{Bijkomende bespreking~: Welke lichamen zijn ver genoeg, en welke niet, om de parallax-fout te kunnen verwaarlozen}~?}
+
+\taal{On part du point de vue que la différence entre}{Er wordt van uit gegaan dat het verschil tussen} $\mbox{z}_c$ \taal{et}{en} z \taal{est maximale lors d'un}{maximaal is bij een} $\mbox{z}_c=\degprint{90}$, \taal{comme indiqué sur la figure}{zoals aangeduid in figuur}~\ref{fig:OefParallax5}.
+
+\begin{figure}[!ht]
+    \begin{center}
+      \scalebox{1.1}{\input{./FIGS/OefParallax5.pdf_t}}
+      \caption{\taal{situation d'une déviation maximale entre}{situatie van maximale afwijking tussen} $\mbox{z}_c$ \taal{et}{en} z}
+      \label{fig:OefParallax5}
+    \end{center}
+  \end{figure}
+
+\taal{L'erreur angulaire maximale qui peut donc être commise pour une situation spécifique, est exprimée par}
+{De maximale hoekfout die dus kan worden begaan voor een specifieke situatie, wordt uitgedrukt door} $|\mbox{z}_c - \mbox{z}|$ \taal{dans ce cas rectangulaire}{in dit rechthoekig geval}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+\cbl{|\mbox{z}_c - \mbox{z}|_{\mbox{max}}}&\cbl{=}&|\degprint{90} - \mbox{z}|=|\omega|=|\sin^{-1}\displaystyle\frac{R_\oplus}{D}|=|\sin^{-1}\frac{R_\oplus}{R_\oplus+H}|=\cbl{\sin^{-1}\frac{R_\oplus}{R_\oplus+H}}\\
+      \end{array}
+  \end{eqnarray*}
+%\end{document}
+\taal{On calcule cette erreur angulaire pour un nombre d'objets (tableau}
+{Voor een aantal voorwerpen wordt deze hoekfout berekend (tabel}~\ref{tab:parallax}), \taal{pour se faire une idée des corrections à appliquer en fonction de la distance au géocentre}
+{om zich een idee te vormen van de toe te passen correcties in functie van de afstand tot het aardcentrum}~:
+
+%\end{document}
+\begin{table}[!h]
+  \begin{center}
+    \begin{tabular}[h]{ccc} \hline \rowcolor{black}
+      {\textcolor{white}{\taal{objet}{object}}} &
+      {\textcolor{white}{\taal{distance D à}{afstand D tot} G$_\oplus$}} &
+      {\textcolor{white}{${\sin}^{-1}\frac{R_\oplus}{D}$}}\\ \hline
+      \cbl{ISS} & \cbl{$\numprint{6772}\kilo\meter$} &
+      \cbl{$\degprint{70.1}$} \\
+        \crd{Helios-II} & \crd{$\numprint{7066}\kilo\meter$} &
+      \crd{$\degprint{64.3}$} \\
+       \cbl{\taal{satellite GPS}{GPS satelliet}} & \cbl{$\numprint{26.5e3}\kilo\meter$} &
+      \cbl{$\degprint{11.2}$} \\
+        \cbl{\taal{satellite Galileo}{Galileo satelliet}} & \cbl{$\numprint{29.6e3}\kilo\meter$} &
+      \cbl{$\degprint{10.2}$} \\
+      \crd{\taal{satellite géostationnaire}{geostationaire satelliet}} & \crd{$\numprint{42.15e3}\kilo\meter$} &
+      \crd{$\degprint{7.5}$} \\
+      \taal{lune}{maan} & $\numprint{3.8e5}\kilo\meter$ &
+      $\degprint{0.94}$ \\
+      \cbl{\taal{point Lagrange}{Lagrangepunt} L1/L2} & \cbl{$\numprint{1.5e6}\kilo\meter$} &
+      \cbl{$\degprint{0.24}$} \\
+          Venus\footnote{\taal{distance minimale théorique entre les orbites de Venus et de la Terre}{theoretisch minimale afstand tussen Venus-orbiet en Aarde}} & $\numprint{4.2e7}\kilo\meter$ &
+      $\degprint{0.0086}$ \\
+         Mars\footnote{\taal{distance minimale théorique entre les orbites de Mars et de la Terre}{theoretisch minimale afstand tussen Mars-orbiet en Aarde}} & $\numprint{7.8e7}\kilo\meter$ &
+      $\degprint{0.0047}$ \\
+         \taal{soleil}{zon} & $\numprint{1.5e8}\kilo\meter$ &
+      $\degprint{0.0024}$ \\
+      \hline
+    \end{tabular}
+    \caption{\taal{erreur de parallaxe possible à différentes distances}{mogelijke parallaxfout op verschillende afstanden}}
+    \label{tab:parallax}
+  \end{center}
+\end{table}
+
+
+\taal{En \cbl{bleu} (tableau}{In het \cbl{blauw} (tabel}~\ref{tab:parallax}) \taal{sont mentionnés tous les corps artificiels (placés en orbite par l'homme), et en \crd{rouge} les satellites avec une utilisation militaire directe~:}
+{werden alle kunstmatige (door de mens in orbiet geplaatste) lichamen aangeduid, en in het \crd{rood} de satellieten met een direct militair gebruik~:} \textsc{Helios-II} \taal{est un satellite d'observation multinational, duquel la Défense belge utilise régulièrement des timeslots, et les satellites de communication pour le système}
+{is een multinationale observatiesatelliet, waarvan regelmatig door de Belgische Defensie timeslots worden gebruikt, en de communicatiesatellieten voor het} \textsc{Inmarsat}, \textsc{Bemilsat} \taal{etc., sont des satellites qui sont placés dans une orbite géostationnaire}
+{systeem e.d. zijn satellieten die in een geostationair orbiet zijn geplaatst}.\\
+\taal{Enfin, sont indiqués les points de Lagrange L1/L2, vu que ceci sont plus ou moins les positions les plus éloignées pour des satellites qui sont encore attachés à la Terre}
+{Lagrangepunt L1/L2 wordt tenslotte aangegeven, omdat dit zowat de meest veraf gelegen positie is voor aan de Aarde gebonden kunstmatige satellieten}.\\
+\taal{En ce qui concerne les corps célestes naturels, on doit encore prendre des précautions si on considère l'observation de la lune (erreur angulaire de plus ou moins le degré), mais les planètes les plus rapprochées Venus et Mars nous donnent déjà des corrections}
+{Voor wat de natuurlijke hemellichamen betreft, moet men voor de observatie van de maan nog opletten (hoekfout van om en bij de graad), maar de meest dichtbij gelegen planeten Venus en Mars leveren reeds} \emph{worst case} \taal{qui sont deux grandeurs d'ordre plus faibles}{correcties op die al twee grootte-ordes lager liggen}.
+
+\taal{On peut donc conclure que les satellites artificiels liés à la Terre doivent être corrigés pour leur angle de hauteur, quoi que cela dépend également de la précision avec laquelle les instruments doivent être mis en station}
+{Er kan dus geconcludeerd worden dat de kunstmatige aan de Aarde gebonden satellieten qua hoogtehoek moeten gecorrigeerd worden, hoewel het er ook van afhangt met welke precisie instrumenten moeten worden opgesteld}.
+%\end{document}
+
+%\textbf{\crd{VERDERE ANALYSE NODIG}}

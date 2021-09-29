@@ -1,0 +1,30 @@
+\select@language {french}
+\contentsline {chapter}{\numberline {1}Conversion d'unit\IeC {\'e}s d'angle}{3}{chapter.1}
+\contentsline {section}{\numberline {1.1}Exercice sur la conversion d\IeC {\textquoteright }angles}{3}{section.1.1}
+\contentsline {chapter}{\numberline {2}Trigonom\IeC {\'e}trie sph\IeC {\'e}rique}{7}{chapter.2}
+\contentsline {section}{\numberline {2.1}Description alternative de la notion de \emph {grand cercle}}{7}{section.2.1}
+\contentsline {subsection}{\numberline {2.1.1}Distances euclidi\IeC {\`e}nne et sur un arc dans le plan}{7}{subsection.2.1.1}
+\contentsline {subsection}{\numberline {2.1.2}Distances le long d\IeC {\textquoteright }une surface sph\IeC {\'e}rique}{8}{subsection.2.1.2}
+\contentsline {subsection}{\numberline {2.1.3}La notion de \emph {grand cercle}}{9}{subsection.2.1.3}
+\contentsline {section}{\numberline {2.2}Formules de base de la trigonom\IeC {\'e}trie sph\IeC {\'e}rique}{10}{section.2.2}
+\contentsline {section}{\numberline {2.3}Extension pr\IeC {\'e}liminaire du formulaire}{11}{section.2.3}
+\contentsline {section}{\numberline {2.4}Solution d'un triangle sph\IeC {\'e}rique}{13}{section.2.4}
+\contentsline {section}{\numberline {2.5}Triangle sph\IeC {\'e}rique et choix de quadrant}{16}{section.2.5}
+\contentsline {chapter}{\numberline {3}Trigonom\IeC {\'e}trie sph\IeC {\'e}rique appliqu\IeC {\'e}e}{19}{chapter.3}
+\contentsline {section}{\numberline {3.1}Triangle sph\IeC {\'e}rique comme calotte sur le p\IeC {\^o}le nord}{20}{section.3.1}
+\contentsline {section}{\numberline {3.2}Vol Bruxelles-New York}{41}{section.3.2}
+\contentsline {section}{\numberline {3.3}Atterrissage de d\IeC {\'e}tresse d'un avion}{59}{section.3.3}
+\contentsline {section}{\numberline {3.4}Calcul de dur\IeC {\'e}e de journ\IeC {\'e}e et nuit}{68}{section.3.4}
+\contentsline {section}{\numberline {3.5}Observation vers un objet c\IeC {\'e}leste \emph {proche} de la Terre}{90}{section.3.5}
+\contentsline {section}{\numberline {3.6}Calcul de la d\IeC {\'e}clinaison magn\IeC {\'e}tique (th\IeC {\'e}orique) pour un point sur Terre}{98}{section.3.6}
+\contentsline {section}{\numberline {3.7}Point de rencontre entre deux navigations orthodromes}{101}{section.3.7}
+\contentsline {section}{\numberline {3.8}Navigations singuli\IeC {\`e}res sur la sph\IeC {\`e}re}{109}{section.3.8}
+\contentsline {subsection}{\numberline {3.8.1}La navigation orthodrome entre des antip\IeC {\^o}les}{110}{subsection.3.8.1}
+\contentsline {subsection}{\numberline {3.8.2}La navigation sur un m\IeC {\^e}me m\IeC {\'e}ridien}{112}{subsection.3.8.2}
+\contentsline {subsection}{\numberline {3.8.3}La navigation loxodrome sur un m\IeC {\^e}me cercle parall\IeC {\`e}le}{113}{subsection.3.8.3}
+\contentsline {subsection}{\numberline {3.8.4}La navigation loxodrome \IeC {\`a} partir ou vers le p\IeC {\^o}le nord ou sud}{114}{subsection.3.8.4}
+\contentsline {subsection}{\numberline {3.8.5}La navigation loxodrome h\IeC {\'e}lico\IeC {\"\i }dale entre deux positions}{115}{subsection.3.8.5}
+\contentsline {subsection}{\numberline {3.8.6}Conclusions sur la robustesse math\IeC {\'e}matique}{116}{subsection.3.8.6}
+\contentsline {section}{\numberline {3.9}Angle d'incidence du soleil sur des cellules photovolta\IeC {\"\i }ques}{117}{section.3.9}
+\contentsline {section}{\numberline {3.10}Construction sur sph\IeC {\`e}re c\IeC {\'e}leste du nord pour identifier l'\textit {Etoile Polaire}}{124}{section.3.10}
+\contentsline {section}{\numberline {3.11}M\IeC {\'e}thodes de construction sur la sph\IeC {\`e}re c\IeC {\'e}leste pour identifier le '\textit {p\IeC {\^o}le c\IeC {\'e}leste sud}}{134}{section.3.11}

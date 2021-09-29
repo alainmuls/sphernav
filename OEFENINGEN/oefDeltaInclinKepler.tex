@@ -1,0 +1,117 @@
+% -*- root: ../SpherNavExercisebook.tex -*-
+
+%\newpage 
+\section{\crd{\taal{Changement d’inclinaison d’orbite satellitaire}{Verandering van inclinatie van satellietorbiet}}}
+\label{section:DeltaInclinatie}
+
+\crd{REF EN VERMELDING VAN DEZE OEFENING TOEVOEGEN IN INTRO, p.2-3}
+
+\textbf{\crd{\taal{(suite) Question 6a~: A quelle(s) longitude(s) est-ce que cette navigation croise le cercle parallèle}{(vervolg) Vraag 6a~: Op welke lengteligging(en) kruist deze navigatie de parallelcirkel} $\varphi_{\mbox{\small{crossing}}}=\degprint{52}$~?}}
+
+\crd{\taal{Première intersection du cercle parallèle}{Eerste kruising van de parallelcirkel}~:}
+
+\taal{On souhaite changer l'inclinaison de l'orbite sans modifier les autres
+éléments de Kepler. Un telle manoeuvre orbitale est par exemple pratique pour
+placer un satellite dans sa trajectoire géostationnaire.}{We wensen de inclinatie van het orbiet te veranderen zonder de andere
+elementen van Kepler te wijzigen. Zulk een orbitaal manoeuvre is bijvoorbeeld
+handig om een satelliet in haar geostationaire baan te plaatsen.}
+
+\taal{La seule façon pour satisfaire aux conditions mentionnées ci-dessus, est en
+  appliquant l'impulsion de vitesse dans un des noeuds de l'orbite.}{Aan boven vermelde voorwaarden kan enkel voldaan worden door de
+snelheidsimpuls door te voeren in één van de knooppunten van het orbiet. }
+
+\taal{Dû au souhait de conservation de la forme de l'orbite,}{Omwille van de wens tot behoud van de vorm van het orbiet zal voor beide orbieten} $h = r V \sin\alpha = \sqrt{GM a_s \left( 1 - e^2 \right)}$ \taal{restera constant pour les deux orbites. D'autre part, on souhaite conserver l'orientation relative du périgée par rapport à la ligne des noeuds, donc on aura}{constant blijven. Anderzijds wenst men de relatieve oriëntatie van het perigeum ten opzichte van de knopenlijn te behouden, dus zal}  $\alpha_2=\alpha_1$. \taal{Ceci signifie donc que la taille des vecteurs}{Dit wil dus zeggen dat de grootte van de vectoren} $\vec{V_1}$ \taal{et}{en} $\vec{V_2}$ \taal{reste la même (ou encore}{dezelfde blijft (of nog} $\left| V_1 \right| = \left| V_2 \right| = V$).
+
+$\Delta i = i_2 - i_1$ \taal{traduit l'angle spatial entre le plan orbital initial et final. Cet angle est mesuré dans un plan perpendiculaire aux deux plans orbitaux. Cependant, l'orientation de}{vertaalt de ruimtelijke hoek tussen het initieel en finaal orbietvlak. Deze hoek wordt gemeten in een vlak loodrecht op beide orbietvlakken. In het algemeen is de oriëntatie van} $\vec{V_1}$ \taal{n'est en
+  général \textbf{pas} perpendiculaire à la ligne des noeuds\footnote{vu que la manoeuvre à lieu sur la ligne des noeuds, $\vec{r}$ sera aligné avec celui-ci}}{echter \textbf{niet} loodrecht op de knopenlijn\footnote{aangezien het maneuver plaatsheeft op de knopenlijn, zal $\vec{r}$ er in dit geval mee opgelijnd zijn}}.
+
+\taal{La nécessité existe donc de transformer le}{Er bestaat dus de noodzaak om de gewenste} $\Delta i$ \taal{souhaité (situé dans le plan perpendiculaire à}{(in het vlak loodrecht op} $\vec{r}$) \taal{vers l'angle spatial}{om te zetten in de ruimtehoek} $\Delta i'$ (\taal{supérieur à}{groter dan} $\Delta i$) \taal{entre les vecteurs}{tussen de vectoren $\vec}{V_1}$ \taal{et}{en}
+$\vec{V_2}$ (\taal{et dans le plan}{en in het vlak} $\vec{V_1}\vec{V_2}$).\\ \taal{Dans l'exemple qui sera représenté dans ce qui suit, on suppose une manoeuvre ayant lieu dans le noeud
+  ascendant }{In het voorbeeld dat verder zal voorgesteld worden, wordt ervan uitgegaan dat het maneuver plaatsvindt in de stijgende knoop} $N$ (\taal{voir Figure}{zie Figuur}~\vref{fig:inclinatie3D}), \taal{mais la représentation peut aussi bien être donnée pour une manoeuvre ayant lieu dans le noeud descendant}{maar de voorstelling kan evenzeer gegeven worden voor een maneuver in de dalende knoop} $N'$.
+
+\begin{figure}[!ht]
+  \centering
+  \scalebox{0.8}{\input{./FIGS/inclinatie3D.pdf_t}}
+  \caption{\taal{Transformation du $\Delta i$ souhaité vers un angle spatial}{Omzetting van de gewenste $\Delta i$ naar een ruimtehoek} $\Delta i'$}
+  \label{fig:inclinatie3D}
+\end{figure}
+
+%\newpage{}
+
+
+\taal{En se servant de l'indicatrice de direction vue dans}{Door de in} \textit{AS005} \taal{on peut
+aisément décrire la problème géométrique posé. On fixe pour ce problème-ci une indicatrice spécifique, composée de}{geziene richtingsindicatrix te gebruiken, kan men het gestelde meetkundig probleem gemakkelijk beschrijven. We leggen voor dit probleem een specifieke indicatrix vast, bestaande uit}
+\begin{itemize}
+\item \taal{le noeud ascendant $N$ comme point et centre de référence}{de stijgende knoop $N$ als referentie-punt en -centrum}
+\item \taal{la ligne des noeuds $NON'$ comme axe (à travers le point de référence $N$), orienté positivement de $N$ vers $N'$}{de knopenlijn $NON'$ als as (doorheen het referentiepunt $N$), positief gericht van $N$ naar $N'$}
+\item \taal{le plan de référence primaire (par définition à travers le point de référence $N$ et perpendiculaire à l'axe de référence $NN'$) est le plan perpendiculaire sur le vecteur position du satellite quand celui-ci se trouve au noeud ascendant $N$}{het primaire referentievlak (per definitie doorheen referentiepunt $N$ en loodrecht op de referentie-as $NN'$) is het vlak loodrecht op de positie-vector van de satelliet als deze zich in de stijgende knoop $N$ bevindt}
+\item \taal{le demi-plan secondaire de référence (par définition délimité par l'axe de référence $NN'$) est le demi-plan se trouvant dans le plan équatorial et qui est orienté selon la direction de parcours du satellite par rapport au noeud ascendant (ceci est le demi-plan à partir duquel on commence à mesurer l'angle d'inclinaison $i$ du plan orbital)}{het secundaire referentie-halfvlak (per definitie begrensd door de referentie-as $NN'$) is het halfvlak dat in het evenaarsvlak gelegen is, en gericht volgens de vorderingrichting van de satelliet ten opzichte van de stijgende knoop (dit is het halfvlak vanaf hetwelke met de inclinatiehoek $i$ van het orbietvlak begint te meten)}
+\item \taal{le sens de rotation (par rapport à l'axe de référence orienté $NON'$) est indirect (en concordance avec la convention pour le sens de parcours de $i$)}{de draaizin (ten opzichte van de geöriënteerde referentie-as $NON'$) is onrechtstreeks (in overeenstemming met de conventie voor het verloop van $i$)}
+\end{itemize}
+
+\taal{Dans la Figure}{In de Figuur}~\ref{fig:inclinatieBDHintro} \taal{ci-dessous, les deux plans
+orbitaux sont représentés (en perspective) en deux couleurs différentes, pour ainsi dire orientés autour de la ligne des noeuds commune $NON'$ comme une \textit{charnière}. Dans chacun de ces plans orbitaux, l'orientation du vecteur vitesse est défini respectivement par}{hieronder worden in 2 verschillende kleuren de respectievelijke orbietvlakken (in perspectief) voorgesteld, als
+het ware \textit{scharnierend} rond de gemeenschappelijke knopenlijn $NON'$. In elk van deze orbietvlakken, wordt de oriëntatie van de snelheidsvector door respectievelijk} $\alpha_1$ \taal{et}{en} $\alpha_2$\taal{, par rapport au vecteur position}{ gedefinieerd, ten opzichte van de positievector} $\vec{r_N}$ \taal{du satellite dans le noeud (ascendant)}{van de satelliet in de (stijgende) knoop}. 
+
+\begin{figure}[!ht]
+  \centering
+  \scalebox{0.7}{\input{./FIGS/inclinatieBDHintro.pdf_t}}
+  \caption{\taal{Géométrie relative des differents angles spatiaux}{Onderlinge geometrie van de verschillende ruimtehoeken}}
+  \label{fig:inclinatieBDHintro}
+\end{figure}
+
+\taal{Quand on décrit la géométrie du problème d'une telle façon, on parvient assez facilement à en faire un triangle sphérique\footnote{voir pour ceci et pour la formule en \textit{cos} utilisée plus loin le chapitre correspondant dans le cours \textsc{AS005} de 3 Pol} qui fixe la description des
+différentes directions et de leur positions relatives.\\ Nous considérons pour ce faire la sphère (voir Figure}{Als men de geometrie van het probleem op deze manier beschrijft, kan men er tamelijk vlot een boldriehoek van maken\footnote{zie hiervoor en eveneens voor de hierna gebruikte \textit{cos}-formule het desbetreffende hoofdstuk in de cursus \textsc{AS005} van 3 Pol} die de beschrijving vastlegt van de verschillende richtingen en hun onderlinge posities.\\ We beschouwen hiervoor de bol (zie Figuur}~ \ref{fig:inclinatieBDH}) \taal{centrée sur le noeud ascendant $N$, et ayant comme sommet du triangle sphérique la direction}{die gecentreerd is op de stijgende knoop $N$, en met als toppunt van de boldriehoek de richting} $\vec{NN'}$. \taal{Les deux autres sommets du triangle sphérique sont alors les directions}{De twee andere hoekpunten van de boldriehoek zijn dan de richtingen} $\vec{V_1}$ \taal{et}{en} $\vec{V_2}$.
+
+\begin{figure}[!ht]
+  \centering
+  \scalebox{0.8}{\input{./FIGS/inclinatieBDH.pdf_t}}
+  \caption{\taal{Boldriehoek voor omzetting van de gewenste $\Delta i$ naar een ruimtehoek}{Triangle sphérique pour la transformation du $\Delta i$ souhaité vers l'angle spatial} $\Delta i'$}
+  \label{fig:inclinatieBDH}
+\end{figure}
+ 
+\taal{Ceci nous mène vers une résolution facile, se servant de la formule}{Dit maakt de oplossing eenvoudig om op te lossen, mits gebruik te maken van de formule}
+
+\begin{displaymath}
+ \cos a = \cos b \cos c + \sin b \sin c \cos A
+\end{displaymath}
+
+\taal{ce qui donne pour le problème posé (nous avons déjà démontré qu' $\alpha$ doit être conservé, donc}{hetgeen voor ons vraagstuk hetvolgende oplevert (we toonden reeds aan dat
+$\alpha$ bewaard moet blijven, dus} $\alpha_1 = \alpha_2 = \alpha$ )~:
+
+\begin{equation}
+\label{eq:34}
+\cos \Delta i' = \cos^2 \alpha + \sin^2 \alpha . \cos \Delta i
+\end{equation}
+
+\taal{Après, la géométrie pour trouver}{Nadien kan de geometrie om} $\Delta V$ \taal{peut être analysée endéans le plan dans lequel}{te vinden verder bestudeerd worden binnen het vlak waarin} $\vec{V_1}$ \taal{et}{en} $\vec{V_2}$ \taal{se trouvent (Figure}{zich bevinden (Figuur}~\vref{fig:modifinclinatie}).
+
+\begin{figure}[!ht]
+  \centering
+  \scalebox{0.8}{\input{./FIGS/modifinclinatie.pdf_t}}
+  \caption{\taal{Modification de l'inclinaison de l'orbite}{Wijziging van de inclinatie van het orbiet}}
+  \label{fig:modifinclinatie}
+\end{figure}
+
+\taal{Le résolution géométrique donne}{De meetkundige oplossing leidt tot}
+
+\begin{equation}
+  \label{eq:32}
+%  \Delta V = \displaystyle 2 V \sin \left( \frac{i_2 - i_1}{2} \right)
+  \Delta V = \displaystyle 2 V \sin \frac{\Delta i'}{2}
+\end{equation}
+
+\taal{En combinant les équations \ref{eq:34} et \ref{eq:32}, on obtient}{Mits de vergelijkingen \ref{eq:34} en \ref{eq:32} te combineren, bekomt men}
+
+\begin{displaymath}
+\Delta V = 2.V.\sin \alpha . \sin \frac{\Delta i}{2} = 2.\frac{h}{r}. \sin \frac{\Delta i}{2} 
+\end{displaymath}
+
+\taal{Pour une variation $\Delta i$ donnée de l'inclinaison, l'impulsion de vitesse $\Delta V$ est minimale quand la manoeuvre a lieu aussi loin que possible de la masse attirante. La manoeuvre orbitale est donc effectuée de façon optimale dans le noeud qui est le plus rapproché de l'apogée}{Voor een gegeven wijziging $\Delta i$ van de inclinatie is de snelheidsimpuls $\Delta V$ dus minimaal wanneer het maneuver zo ver mogelijk wordt uitgevoerd van de aantrekkende massa. Het orbitale manoeuvre wordt dus het best doorgevoerd in het knooppunt dat het dichtst bij het apogeum gelegen is}.
+
+\taal{Quand}{\newpage Als} $\alpha=\degprint{90}$ \taal{la formule ci-dessus est simplifiée vers}{wordt bovenstaande formule vereenvoudigd tot} $\Delta V = 2.V. \sin \frac{\Delta i}{2}$, \taal{mais ceci n’est que possible dans des circonstances où}{maar dit kan enkel in omstandigheden waarbij} 
+\begin{compactitem}
+\item \taal{ou bien : le périgée de l’orbite coïncide avec le noeud ascendant ou descendant}{ofwel het perigeum van het orbiet samenvalt met de stijgende of de dalende knoop} ($\omega_P=\degprint{0} \taal{ou}{of} \degprint{180}$)
+\item \taal{ou bien : l’orbite est circulaire}{ofwel het orbiet cirkelvormig} ($e=0$) \taal{}{is}
+\end{compactitem}
+

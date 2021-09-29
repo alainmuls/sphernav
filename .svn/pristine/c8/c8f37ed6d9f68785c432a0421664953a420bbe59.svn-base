@@ -1,0 +1,259 @@
+% -*- root: SpherNavExercisebook.tex -*-
+
+\documentclass[12pt,a4paper,twoside,a4paper]{book}
+
+\usepackage[dutch,french]{babel}
+%\usepackage[dutch]{linguabe} %%
+%\usepackage[dutch]{varioref} %
+\usepackage[french]{linguabe} %%
+\usepackage[french]{varioref}
+
+\newcommand{\cursusnummer}{CISS--SC021 (\emph{\taal{Version}{Versie} 09/2018})} %
+\newcommand{\cursusauteur}{Peter Fardeau} %
+
+\usepackage{kmspackage} %
+\usepackage{hyphenationnl} %
+\usepackage[asssmw]{course} %
+
+\usepackage[dutch,tight]{minitoc} %
+%\usepackage[french,tight]{minitoc}
+
+\usepackage[utf8]{inputenc} %
+
+\usepackage{rotating} %
+\usepackage{parskip} %
+\setlength{\parskip}{6mm} %
+
+\usepackage{bookmark} %
+\usepackage{verbatimbox} %
+\usepackage{fancyvrb} %
+
+\usepackage[usenames,dvipsnames]{xcolor}
+
+\vrefwarning %
+
+\DeclareGraphicsExtensions{.pdf,.png,.eps,.jpg,.gif} %
+
+\graphicspath{ %
+  {./FIGS/}, %
+} %
+
+
+\hypersetup{
+    colorlinks,
+    linkcolor={red!50!black},
+    citecolor={blue!50!black},
+    urlcolor={blue!80!black}
+}
+
+\begin{document}
+
+
+%% Aanmaken van de inhoudsopgaven
+%\pagenumbering{roman}
+%\dominitoc{}
+%\include{./tablemaster.nl}
+
+\taal{Ce fascicule est nouveau depuis l'année académique}{Deze bundel is nieuw sinds het academiejaar} \textsc{2017-2018} \taal{et est un outil supplémentaire mis à la disposition des étudiants. Vu le caractère nouveau du fascicule, il est assez probable que des erreurs de frappe ou de calcul soient présentes dans le document}
+{en is een bijkomende hulp ter beschikking gesteld van de studenten. Gezien het nieuwe karakter van de bundel, is het tamelijk waarschijnlijk dat er hier en daar tijp- of rekenfouten in dit document geslopen zijn}.
+
+\taal{Surtout pour ce qui concerne des éventuelles suspicions de la présence d'erreurs dans les résultats des calculs, je vous encourage vivement à me contacter pour confirmer les bons résultats}
+{Vooral voor wat betreft eventuele vermoedens van fouten in de rekenresultaten, moedig ik éénieder uit om me te contacteren om de juiste oplossingen te bevestigen}.
+
+\taal{Je suis joignable par l'adresse}{Ik ben bereikbaar via het adres} \textsc{peter.fardeau@mil.be}.
+
+\taal{Ce fascicule n'a pas pour but de générer de la matière supplémentaire ou de constituer en soi une charge d'étude supplémentaire pour les étudiants, mais plutôt le but de se préparer convenablement à la partie pratique de l'application de la trigonométrie sphérique}{Deze bundel is niet bedoeld om bijkomende leerstof op te leveren of om op zich een extra studiebelasting te zijn voor de studenten, maar heeft eerder tot doel om zich terdege te kunnen voorbereiden op het praktisch gedeelte van de toepassing van de boldriehoeksmeetkunde}.
+
+\taal{Ce fascicule contient,}{Deze bundel omvat,}
+\begin{itemize}
+  \item \taal{tant des exercices permettant l'élaboration des notions de base, nécessaires à une bonne application des triangles sphériques sur des problèmes courants}
+  {zowel oefeningen die de uitwerking van basiskennis toelaten, noodzakelijk voor een correcte toepassing van boldriehoeken op gangbare vraagstukken},
+  \item \taal{que des exercices supplémentaires pour vérifier une bonne maîtrise des techniques apprises}{als bijkomende oefeningen ter nazicht van de goede beheersing van de aangeleerde technieken},
+  \item \taal{que des applications plus approfondies}{als meer diepgaande toepassingen}.
+\end{itemize}
+
+\taal{Les parties \textbf{essentielles} menant aux notions nécessaires pour une bonne application de la trigonométrie sphérique}{De onderdelen die \textbf{noodzakelijk} zijn voor een goede toepassing van de nodige begrippen van de boldriehoeksmeetkunde}~:
+\begin{itemize}
+  \item \taal{le chapitre}{het hoofdstuk} \vref{chapter:hoekconv} (\taal{complètement}{volledig})
+  \item \taal{le chapitre}{het hoofdstuk} \vref{chapter:BDHoef} (\taal{complètement}{volledig})
+  \item \taal{le chapitre}{het hoofdstuk} \vref{chapter:BDHtoepas}~:
+  \begin{itemize}
+  \item 3.1
+  \item 3.2 (\taal{\emph{question 6} uniquement pour POL}{\emph{vraag 6} enkel voor POL})
+  \item 3.3
+  \item 3.4
+  \item 3.5~:
+  \begin{itemize}
+  \item \taal{mais pour la \emph{question 6} les calculs ne doivent pas pouvoir être reproduits, mais il est utile de comprendre l'explication qualificative}{maar voor \emph{vraag 6} dienen geen berekeningen beheerst te zijn, maar is de gegeven kwalitatieve uitleg wel nuttig om te begrijpen}
+    \item \taal{\emph{question 10} uniquement pour POL}{\emph{vraag 10} enkel voor POL}
+    \end{itemize}
+  \item 3.6~:
+\begin{itemize}
+      \item \taal{\emph{question 1} uniquement pour POL}{\emph{vraag 1} enkel voor POL}
+  \item \taal{mais dans la partie \emph{Discussion supplémentaire} (suivant la \emph{question 2}) les calculs ne doivent pas pouvoir être reproduits, mais il est utile de comprendre l'explication qualificative}{maar in het gedeelte \emph{Bijkomende bespreking} (volgend op \emph{vraag 2}) dienen geen berekeningen beheerst te zijn, maar is de gegeven kwalitatieve uitleg wel nuttig om te begrijpen}
+    \end{itemize}
+\end{itemize}
+\end{itemize}
+
+\taal{\textbf{Exercices supplémentaires}, proposés pour s'entraîner dans la maîtrise des techniques de calcul apprises, et pour les vérifier}{\textbf{Bijkomende oefeningen}, aangeboden om de beheersing van de aangeleerde rekentechnieken te oefenen en na te kijken}~:
+\begin{itemize}
+      \item 3.7
+      \item 3.9
+    \end{itemize}
+
+\taal{Applications de la trigonométrie sphérique plus approfondies, pour une \textbf{maîtrise poussée} du sujet (ne sera pas évalué)}{Diepgaandere toepassingen van de boldriehoeksmeetkunde, voor een \textbf{doorgedreven beheersing} van het onderwerp (zal niet worden geëvalueerd)}~: 3.8
+
+%\crd{\textbf{AAN TE VULLEN}}
+
+
+\chapter{\taal{Conversion d'unités d'angle}{Conversie van hoekeenheden}}
+%\label{sec:hoekconv}
+\label{chapter:hoekconv}
+
+\input{./OEFENINGEN/oefHoekConversie} % AFGEWERKT
+
+
+%\crd{\textbf{TOEVOEGEN}}
+
+\chapter{\taal{Trigonométrie sphérique}{Boldriehoeksmeetkunde}}
+%\label{sec:BDHoef}
+\label{chapter:BDHoef}
+
+\section{\taal{Extension préliminaire du formulaire}{Voorafgaande uitbreiding van formularium}}
+\label{section:ExtraFormules}
+
+\taal{Nous considérons la première formule de \textit{3 côtés et 1 angle} ainsi que la première de \textit{3 angles et 1 côté}}{We beschouwen de eerste formule uit \textit{3 zijden en 1 hoek} en de eerste uit \textit{3 hoeken en 1 zijde}}~:
+ \begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+      \cos a   & = & \cos b \cos c +  \sin b \sin c \cos A \\
+       \cos A   & = & - \cos B \cos C +  \sin B \sin C \cos a \\
+      \end{array}
+  \end{eqnarray*}
+
+  \taal{\underline{Dérivation 1~:} substitution du}{\underline{Afleiding 1~:} substitutie van de} $\cos A$ \taal{de la deuxième formule dans la première}{van de tweede formule in de eerste}~:
+ \begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+      \cos a   & = & \cos b \cos c +  \sin b \sin c . (- \cos B \cos C +  \sin B \sin C \cos a) \\
+ \cos a . (1 - \sin b \sin c \sin B \sin C)  & = & \cos b \cos c -  \sin b \sin c \cos B \cos C \\
+ %\cbl{\cos a} & \cbl{=} & \cbl{\frac{\cos b \cos c -  \sin b \sin c \cos B \cos C}{1 - \sin b \sin c \sin B \sin C}}  \\
+      \end{array}
+  \end{eqnarray*}
+\begin{center}
+$\displaystyle\cbl{\cos a = \frac{\cos b \cos c -  \sin b \sin c \cos B \cos C}{1 - \sin b \sin c \sin B \sin C}}$
+\end{center}
+
+ \taal{\underline{Dérivation 2~:} substitution du}{\underline{Afleiding 2~:} substitutie van de} $\cos a$ \taal{de la première formule dans la deuxième}{van de eerste formule in de tweede}~:
+ \begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+       \cos A   & = & - \cos B \cos C +  \sin B \sin C .(\cos b \cos c +  \sin b \sin c \cos A) \\
+        \cos A  .(1 - \sin B \sin C \sin b \sin c) & = & - \cos B \cos C +  \sin B \sin C \cos b \cos c \\ \\
+        \cos A & = & \displaystyle\frac{\sin B \sin C \cos b \cos c - \cos B \cos C}{1 - \sin B \sin C \sin b \sin c} \\
+      \end{array}
+  \end{eqnarray*}
+\begin{center}
+$\displaystyle\cbl{\cos A = \frac{\sin B \sin C \cos b \cos c - \cos B \cos C}{1 - \sin B \sin C \sin b \sin c}}$
+\end{center}
+
+  \taal{En considérant toutes les combinaisons possibles pour}{Mits alle mogelijke combinaties te bekijken voor} $a$, $b$, $c$, $A$, $B$ \taal{et}{en} $C$, \taal{on obtient l'ajout suivant au formulaire}{komen we tot volgende aanvulling op het formularium}~:
+
+  %\newpage
+
+\begin{center}
+\textbf{\taal{3 côtés et 2 angles}{3 zijden en 2 hoeken}}
+\end{center}
+
+\begin{center}
+$\displaystyle\cos a = \frac{\cos b \cos c -  \sin b \sin c \cos B \cos C}{1 - \sin b \sin c \sin B \sin C}$
+\end{center}
+\begin{center}
+$\displaystyle\cos b = \frac{\cos a \cos c -  \sin a \sin c \cos A \cos C}{1 - \sin a \sin c \sin A \sin C}$
+\end{center}
+\begin{center}
+$\displaystyle\cos c = \frac{\cos a \cos b -  \sin a \sin b \cos A \cos B}{1 - \sin a \sin b \sin A \sin B}$
+\end{center}
+
+%   \begin{eqnarray*}
+%      \begin{array}[!ht]{rcl}
+% \cos a & = & \frac{\cos b \cos c -  \sin b \sin c \cos B \cos C}{1 - \sin b \sin c \sin B \sin C}  \\
+% \cos b & = & \frac{\cos a \cos c -  \sin a \sin c \cos A \cos C}{1 - \sin a \sin c \sin A \sin C}  \\
+% \cos c & = & \frac{\cos a \cos b -  \sin a \sin b \cos A \cos B}{1 - \sin a \sin b \sin A \sin B}  \\
+%      \end{array}
+%  \end{eqnarray*}
+
+\begin{center}
+\textbf{\taal{3 angles et 2 côtés}{3 hoeken en 2 zijden}}
+\end{center}
+
+\begin{center}
+$\displaystyle\cos A = \frac{\sin B \sin C \cos b \cos c - \cos B \cos C}{1 - \sin B \sin C \sin b \sin c}$
+\end{center}
+\begin{center}
+$\displaystyle\cos B = \frac{\sin A \sin C \cos a \cos c - \cos A \cos C}{1 - \sin A \sin C \sin a \sin c}$
+\end{center}
+\begin{center}
+$\displaystyle\cos C = \frac{\sin A \sin B \cos a \cos b - \cos A \cos B}{1 - \sin A \sin B \sin a \sin b}$
+\end{center}
+
+\taal{On a besoin de ces formules additionnelles pour un nombre de triangles sphériques spécifiques.\\ Ce ne sont pas vraiment des nouvelles formules, mais plutôt la combinaison de formules existantes, mais elles sont utiles dans la forme dans laquelle elles vous sont présentées}
+{Voor een aantal specifieke boldriehoeken heb je deze aanvullende formules nodig.\\ Het zijn niet echt nieuwe formules, want het zijn combinaties van reeds bestaande, maar ze kunnen van pas komen in de vorm waarin ze u hier worden gegeven}.
+
+\taal{Ce set de formules supplémentaires est à considérer comme un ajout au formulaire existant, et peut tout autant être utilisé librement à travers le cours, les interrogations et les examens. Il ne faut donc pas connaître ces formules par coeur}{Deze set van formules is te beschouwen als een toevoeging aan het bestaande formularium, en mag op dezelfde manier vrij worden gebruikt doorheen de cursus, de ondervragingen en de examens. Men moet deze formules dus niet van buiten kennen}.
+
+\newpage
+
+
+\input{./OEFENINGEN/oefBDHbasis} % AFGEWERKT
+\input{./OEFENINGEN/oefBDHkwadrant} % AFGEWERKT
+
+
+\chapter{\taal{Trigonométrie sphérique appliquée}{Toegepaste boldriehoeksmeetkunde}}
+\label{chapter:BDHtoepas}
+
+
+\taal{Le premier énoncé (voir}
+{De eerste opgave (zie}~\vref{sec:Bolkap}) \taal{décrit des circonstances choisies assez artificielles, mais qui permettent au mieux d'expliquer tous le concepts importants dans l'application des triangles sphériques dans la navigation en grand cercle. Cet exercice sera élaboré dans le plus petit détail.\\ Les exercices qui suivront, sont solutionnés avec des explications moins élaborées, mais complètent parfaitement le domaine d'application}
+{beschrijft nogal artificieel gekozen omstandigheden, maar die het beste toelaten om alle belangrijke concepten qua toepassing van boldriehoeken in de grootcirkelnavigatie uit te leggen. Deze oefening wordt dan ook tot in de kleinste details volledig uitgewerkt.\\ De daaropvolgende oefeningen zijn met minder grondige uitleg opgelost, maar vullen perfect het toepassingsdomein aan}.
+
+\textbf{\taal{Hypothèses}{Veronderstellingen}~:}
+\begin{itemize}
+  \item \taal{la Terre est considérée comme étant une sphère parfaite}{de Aarde wordt verondersteld een volmaakte bol te zijn}
+  \item \taal{la circonférence la Terre (\textbf{au niveau de la mer}) est déterminée à l'aide de la définition du Mille Nautique}{de omtrek van de Aarde (\textbf{op zeeniveau}) wordt bepaald aan de hand van de definitie van de Zeemijl}~: $1 NM = \numprint{1.852} \kilo\meter = 1'$
+\end{itemize}
+
+\textbf{\taal{Conseils et astuces}{Raadgevingen en tips}~:}
+\begin{itemize}
+  \item \taal{Il est d'une importance (vitale) de produire une esquisse fidèle de la réalité de la situation du problème posé. L'esquisse ne doit pas être produite à une échelle, mais la disposition mutuelle des positions ou directions de l'énoncé doit être respectée sur l'esquisse. Si une position ou direction se trouve à l'Est d'une autre\footnote{au fait on parle de la dispostion mutuelle (à l'Est ou à l'Ouest l'un vis-à-vis de l'autre) des \textbf{méridiens} et/ou \textbf{cercles horaires} des positions ou directions}, le triangle sphérique doit également refléter cette réalité. Ce n'est qu'en le faisant qu'un nombre de données (tel que l'azimut, le \textit{Local Hour Angle}) seront interprétées et calculées correctement}{Het is van (vitaal) belang om een waarheidsgetrouwe schets te maken van de situatie van het gestelde vraagstuk. De schets hoeft zeker niet op schaal te zijn, maar de onderlinge schikking van posities of richtingen van de opgave dient te worden gerespecteerd op de schets. Als een positie of richting zich ten Oosten van een andere\footnote{eigenlijk wordt de onderlinge schikking (Oostelijk of Westelijk ten opzichte van elkaar) van de \textbf{meridianen} en/of \textbf{uurcirkels} van de posities of richtingen bedoeld} bevindt, moet de boldriehoek deze realiteit eveneens op die manier weergeven. Enkel op deze manier zullen een aantal gegevens (zoals azimut, \textit{Local Hour Angle}) op een correcte manier worden geïnterpreteerd en berekend}.
+  \item \taal{Prenez un peu de distance par rapport à vos solutions, après avoir complété vos calculs, et veillez à ce que vos solutions soient viables, si vos solutions ont bien du sens. Par exemple}
+  {Neem na je berekeningen wat afstand en overschouw of je oplossingen plausibel zijn, of ze wel degelijk steek houden. Bijvoorbeeld}~:
+  \begin{itemize}
+    \item \taal{si vous calculez une navigation en grand cercle endéans l'Europe, et vous obtenez une distance avoisinant les}{als je een grootcirkelnavigatie berekent binnen Europa, en je bekomt een afstand van om en bij de} $\numprint{8000} \kilo\meter$, \taal{alors il est probable qu'il y ait un problème dans vos calculs}{dan zou het kunnen dat er ergens een probleem is met je berekening}
+    \item \taal{si vous calculez une navigation à partir d'un endroit en Afrique vers un endroit en Amérique Latine, et vous obtenez un azimut de départ de}{als je een navigatie berekent vanuit ergens in Afrika naar ergens in Zuid-Amerika, en je bekomt een vertrekazimut van} $\degprint{47}$, \taal{alors il y a probablement un problème avec vos calculs et/ou avec le triangle sphérique que vous avez dessiné}{dan is er wellicht een probleem met je berekening en/of met de schets van je boldriehoek}
+     \item \taal{si vous effectuez une navigation en grand cercle sur Terre, et vous obtenez une distance qui est largement supérieure à}{als je een grootcirkelnavigatie uitvoert op Aarde, en de bekomen afstand zit een eind over de} $\numprint{20000} \kilo\meter$, \taal{alors il y a également une erreur quelque part}{dan klopt er eveneens iets niet}.
+    \end{itemize}
+\end{itemize}
+
+\input{./OEFENINGEN/oefPoolkap} % AFGEWERKT
+\input{./OEFENINGEN/oefBxlNY} % AFGEWERKT
+\input{./OEFENINGEN/oefDubbeleOplossing} % AFGEWERKT
+\input{./OEFENINGEN/oefNoodlanding} % AFGEWERKT
+\input{./OEFENINGEN/oefDaglengte} % AFGEWERKT
+\input{./OEFENINGEN/oefParallaxCorrectie} % AFGEWERKT
+\input{./OEFENINGEN/oefMagDecl} % AFGEWERKT
+\input{./OEFENINGEN/oefFotoVolt} % AFGEWERKT, eventueel (Ult) NOG VRAAG 5 UIT TE WERKEN (momenteel uitgecommentarieerd)
+\input{./OEFENINGEN/oefPolaris} % AFGEWERKT
+
+\end{document}
+
+\chapter{\taal{Applications supplémentaires de la trigonométrie sphérique}{Bijkomende toepassingen van de boldriehoeksmeetkunde}}
+\label{chapter:BDHsupplement}
+
+\textbf{\crd{delta alfa ifv delta theta van een satelliet}}\\ \\
+\textbf{\crd{delta-i maneuver orbietleer}}
+
+% APPENDIX
+%\chapter{Bijlagen}
+%\label{cha:appendix}
+
+%\include{./appendixmaster.nl}
+
+\end{document}

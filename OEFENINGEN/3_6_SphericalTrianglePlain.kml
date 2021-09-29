@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <name>3.6</name>
+    <description><![CDATA[3.6 spherical triangle]]></description>
+    <Style id="style1">
+      <IconStyle>
+        <Icon>
+          <href>//maps.google.com/mapfiles/ms/icons/blue-dot.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="style2">
+      <LineStyle>
+        <color>E60000FF</color>
+        <width>3</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>A600CC33</color>
+        <fill>1</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="style3">
+      <LineStyle>
+        <color>E60000FF</color>
+        <width>15</width>
+      </LineStyle>
+    </Style>
+    <Placemark>
+      <name>3.6 spherical triangle (plain)</name>
+      <description><![CDATA[spherical triangle towards Magnetic Northpole]]></description>
+      <styleUrl>#style2</styleUrl>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <tessellate>1</tessellate>
+            <coordinates>
+              0,90,0.000000
+              -172.6,86.5,0
+              -24.455267,73.481683,0
+              0,90,0.000000
+            </coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+            <Placemark>
+      <name>MNP</name>
+      <description><![CDATA[Magnetic Northpole]]></description>
+      <styleUrl>#style1</styleUrl>
+      <Point>
+        <coordinates>-172.6,86.5,0</coordinates>
+      </Point>
+    </Placemark>
+                <Placemark>
+      <name>Grnl</name>
+      <description><![CDATA[Greenland]]></description>
+      <styleUrl>#style1</styleUrl>
+      <Point>
+        <coordinates>-24.455267,73.481683,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

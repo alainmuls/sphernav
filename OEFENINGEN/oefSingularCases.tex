@@ -1,0 +1,284 @@
+% -*- root: ../SpherNavExercisebook.tex -*-
+
+%\newpage 
+\section{\taal{Navigations singulières sur la sphère}{Singuliere navigaties op de bol}}
+\label{section:Singular}
+
+\taal{La discussion dans cette partie du fascicule est de nature plus théorique. Dans cette partie un nombre de situations mathématiques exceptionnelles sont détaillées qui peuvent surgir dans des problèmes de navigation spécifiques.\\ Dans un nombre de ces cas il est possible qu’une méthode de calcul strictement numérique n’aboutit pas à un résultat (dû à la présence d’une division par zéro ou d’un}{De bespreking in dit onderdeel van de bundel is van een meer theoretische aard. Er worden in dit onderdeel wat meer in detail een aantal bijzondere wiskundige uitzonderingssituaties aangestipt die bij specifieke navigatievraagstukken kunnen voorkomen.\\ In een aantal van deze gevallen kan het voorkomen dat een strikt numerieke berekeningsmethode vastloopt (omwille van een deling door nul of het voorkomen van} $\tan\degprint{90}$ \taal{ou}{of} $\tan\degprint{270}$), \taal{mais que la logique strictement mathématique de l’expression permet tout de même de trouver une solution (voir plus loin)}{maar dat de strikt wiskundige logica van de uitdrukking blijft toelaten om een oplossing te vinden (zie verder)}.
+
+\subsection{\taal{La navigation orthodrome entre des antipôles}{Orthodrome navigatie tussen antipolen}}
+\label{subsection:Antipole}
+
+\taal{Supposez qu’on désire naviguer entre}{Stel dat men wenst te navigeren tussen}
+\begin{center}
+ $\hdegprint{S}{16}$ , $\hdegprint{W}{059}$ (\taal{un endroit au Brésil}{ergens in Brazilië})
+\end{center}
+\taal{et}{en}
+\begin{center}
+ $\hdegprint{N}{16}$ , $\hdegprint{E}{121}$ (\taal{un endroit aux Philippines}{ergens in de Filipijnen})
+\end{center}
+\taal{alors le triangle de position pourait être représenté par la Figure}{dan zou de overeenstemmende positiedriehoek kunnen voorgesteld worden door Figuur}~\ref{fig:Singular1}.
+\begin{figure}[!ht]
+    \begin{center}
+      \scalebox{0.7}{\input{./FIGS/OefSingular1.pdf_t}}
+      \caption{\taal{triangle sphérique pour la navigation (orthodrome) entre les deux points donnés}{boldriehoek voor (orthodrome) navigatie tussen de twee gegeven punten}}
+      \label{fig:Singular1}
+    \end{center}
+  \end{figure}
+
+\taal{En fait, dans ce cas on ne peut plus parler d’un vrai \emph{angle} dans le coin du pôle (nord) (coin $C$ sur la Figure}{Eigenlijk kunnen we in dit geval in het hoekpunt van de (Noord)pool (hoekpunt $C$ op Figuur} \ref{fig:Singular1})\taal{, vu que l’angle local est d’exactement}{ strikt gesproken niet meer van een echte \emph{hoek} spreken, aangezien de hoek lokaal exact} $\degprint{180}$\taal{\footnote{remarquez que pour l’angle $C$ de ce triangle sphérique la limite supérieure est atteinte qui était décrite à travers des propriétés définissantes du triangle sphérique}, et que donc les deux côtés adjacents du triangle sphérique se situent dans leure prolongation mutuelle}{ bedraagt\footnote{merk op dat voor de hoek $C$ in deze boldriehoek de bovengrens is bereikt die werd beschreven in de definiërende eigenschappen van de boldriehoek}, en dus beide aanliggende zijden van de boldriehoek in dit geval in elkaars verlengde liggen}.
+
+\taal{Application de la règle des cosinus, pour trouver $c$}{Toepassing van de cosinus-regel, om $c$ te vinden}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+            \cos c & = & \cos a \cos b + \sin a \sin b \cos C \\
+            \cos c & = & \cos a \cos b + \sin a \sin b \cos \degprint{180} \\
+            \cos c & = & \cos a \cos b - \sin a \sin b \\
+            \cos c & = & \cos (a+b)
+      \end{array}
+  \end{eqnarray*}
+\taal{mais dans cet énoncé spécial on a également que (en plus du fait que}{maar in deze bijzondere opgave geldt (bovenop het feit dat} $C=\degprint{180}$) \taal{}{eveneens dat} $a+b=\degprint{180}$, \taal{donc}{dus}
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+            \cos c & = & \cos (a+b) =  \cos \degprint{180}=-1\\
+\cbl{c} & \cbl{=} & \cbl{\degprint{180}}
+      \end{array}
+  \end{eqnarray*}
+
+\taal{Application de la règle des cosinus, pour trouver $A$}{Toepassing van de cosinus-regel, om $A$ te vinden}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+            \cos a & = & \cos b \cos c + \sin b \sin c \cos A \\ 
+            \cos a & = & \cos b \cos \degprint{180} + \sin b \sin \degprint{180} \cos A \\ 
+            \cos a & = & -\cos b 
+      \end{array}
+  \end{eqnarray*}
+\taal{ce qui est pour cet énoncé spécifique une vérité triviale\footnote{vu que $b=\degprint{180}-a$ (cfr supra)}, qui persiste pour n’importe quelle valeur de $A$, vu que cette variable s’est vu éliminée de l’équation}{hetgeen voor deze specifieke opgave een triviale waarheid is\footnote{omdat $b=\degprint{180}-a$ (cfr supra)}, die blijft gelden voor eender welke waarde van $A$, aangezien deze variabele uit de vergelijking is weggevallen}.
+
+\taal{Essayons de trouver $A$ de façon alternative en appliquant la règle des sinus}{Trachten we $A$ op alternatieve wijze te vinden mits de sinus-regel toe te passen}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+      \displaystyle\frac{\sin A}{\sin a} & = & \displaystyle\frac{\sin C}{\sin c} = \frac{\sin \degprint{180}}{\sin \degprint{180}} =  \frac{0}{0}
+      \end{array}
+  \end{eqnarray*}
+
+\taal{ceci mène également vers une solution indéterminée pour $A$}{dan leidt dit eveneens tot een onbepaaldheid voor $A$}.
+
+\taal{Les mathématiques de ce problème semblent donc permettre n’importe quelle valeur de $A$\footnote{la discussion menée pour $A$ sera bien entendu exactement la même pour $B$}, ce qui correspond également à la réalité de cette situation de navigation bien spéciale. Les deux positions données dans cet énoncé sont en effet des soit disant \emph{antipôles}, ce qui veut dire qu’elles se positionnent exactement de façon diamétrale l’une par rapport à l’autre sur la surface sphérique (ou encore~: la ligne euclidienne les reliant passe parfaitement par le centre de la sphère). Celà explique que la navigation orthodrome $c$ effectue un parcours sur un angle d’exactement}{De wiskunde lijkt bij dit vraagstuk dus eender welke waarde van $A$\footnote{de bespreking die zal gevoerd worden voor $A$ zal uiteraard exact dezelfde zijn voor $B$} toe te laten, en dat stemt eveneens overeen met de realiteit van deze bijzondere  navigatiesituatie. De twee in dit vraagstuk gegeven posities zijn inderdaad zogenaamde \emph{antipolen}, hetgeen wil zeggen dat ze perfect diametraal ten opzichte van elkaar gelegen zijn op het boloppervlak (of nog~: hun euclidische verbindingslijn gaat exact doorheen het midden van de bol). Dat verklaart dat de orthodrome navigatie $c$ over een hoek van exact} $\degprint{180}$\taal{, ou donc le long d’exactement une demi circonférence de grand cercle.\\ Ceci est une situation d’exception dans laquelle une nombre infini\footnote{normalement le grand cercle entre deux points est unique} de grand cercles peuvent être trouvés reliant les deux points, et pour laquelle on a donc le choix entre un nombre infini d’azimuts de départ pour commencer l’orthodrome entre les deux positions}{ verloopt, of dus langsheen exact de  halve omtrek van een grootcirkel.\\ Dit is een uitzonderingssituatie waarbij er een oneindig aantal\footnote{normaal gezien is de grootcirkel tussen twee punten op de bol uniek} grootcirkels kunnen gevonden worden die de twee punten verbinden, en waarbij men dus de keuze heeft tussen een oneindig aantal vertrekazimutten om de orthodroom tussen de twee posities aan te vatten}.
+
+\taal{Remarque~: Vu que les côtés $a$ et $b$ de ce triangle sphérique spécifique se situent dans leure prolongation mutuelle (et donc sur un même grand cercle), la navigation le long de la combinaison de ces deux côtés est également une des navigations orthodromes parmi le nombre infini disponible entre les deux points}{Opmerking~: Aangezien de zijden $a$ en $b$ van deze specifieke boldriehoek op het boloppervlak in elkaars verlengde liggen (en dus op eenzelfde grootcirkel), is de navigatie langsheen de combinatie van beide zijden eveneens één van het oneindig aantal beschikbare orthodrome navigaties tussen beide punten}.
+
+\cgr{\taal{Remarque importante~: Si on a}{Belangrijke opmerking~: Als men}}
+\begin{center}
+\cgr{$\Delta\lambda=\degprint{180}$\taal{, mais que}{ heeft, maar} $\varphi_A\neq-\varphi_B$}
+\end{center}
+\cgr{\taal{ou}{of}}
+\begin{center}
+\cgr{$\varphi_A=-\varphi_B$\taal{, mais que}{ heeft, maar} $\Delta\lambda\neq\degprint{180}$}
+\end{center}
+\cgr{\taal{on obtient un navigation orthodrome avec}{dan bedraagt de orthodrome navigatie} $<\degprint{180}$, \taal{et on aura \textbf{bien une solution unique}}{en dan hebben we \textbf{wél een unieke oplossing}}!}
+
+
+\subsection{\taal{La navigation sur un même méridien}{Navigatie op eenzelfde meridiaan}}
+\label{subsection:IdemMeridian}
+
+\taal{Si les deux points se situent sur un même méridien (supérieur), on obtient (\textbf{pour une navigation orthodrome}) dans le triangle de position (si $C$ est l’angle qui corresponds au pôle (nord)) une situation dans laquelle}{Als beide punten op eenzelfde (boven)meridiaan liggen, hebben we (\textbf{voor een orthodrome navigatie}) in de positiedriehoek (als $C$ het hoekpunt is dat met de (Noord)pool overeenstemt) de situatie waarbij} $C=\degprint{0}$.
+
+\taal{Application de la règle des cosinus, pour trouver $c$}{Toepassing van de cosinus-regel, om $c$ te vinden}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+            \cos c & = & \cos a \cos b + \sin a \sin b \cos C \\
+            \cos c & = & \cos a \cos b + \sin a \sin b \cos \degprint{0} \\
+            \cos c & = & \cos a \cos b + \sin a \sin b =\cos(a-b) 
+      \end{array}
+  \end{eqnarray*}
+\taal{où on reconnait en effet une des formules connues de la trigonométrie.}{waarbij we dus inderdaad één van de gekende formules van de driehoeksmeetkunde herkennen.} 
+
+\taal{Ceci fait qu’on peut conclure que}{Dit maakt dat we kunnen concluderen dat} 
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+             c & = & \pm (a-b) 
+      \end{array}
+  \end{eqnarray*}
+\taal{et vu que $c$ doit avoir une valeur positive comme la longueur d’un arc de grand cercle, on peut écrire}{en aangezien $c$ een positieve waarde moet hebben als lengte van een grootcirkelboog, kunnen we schrijven}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+             c & = & |a-b| 
+      \end{array}
+  \end{eqnarray*}
+
+\taal{Vu que les 3 côtés du triangle de position se situent sur un même grand cercle, ceci est une solution logique. Le problème des distances le long des arcs de cercle se réduit dans ce cas en effet à un problème unidimensionnelle}{Aangezien de 3 zijden van de positiedriehoek op eenzelfde grootcirkel liggen, is dit een logische oplossing. Het afstandsprobleem langsheen de cirkelbogen herleidt zich inderdaad in dit geval tot een ééndimensionaal probleem}.
+
+\taal{Afin de déterminer azimuts de départ et d’arrivée, il nous faut calculer $A$ et $B$}{Teneinde vertrek- en aankomstazimut te bepalen, is het nodig om $A$ en $B$ te berekenen}.
+
+\taal{Application de la règle des sinus pour déterminer $A$ et $B$}{Toepassing van de sinus-regel om $A$ en $B$ te bepalen}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+      \displaystyle\frac{\sin A}{\sin a} & = & \displaystyle\frac{\sin B}{\sin b} = \frac{\sin C}{\sin c}= \frac{sin{\degprint{180}}}{\sin c}=\frac{0}{\sin c} = 0 \\ \\
+        %\frac{\sin b_3}{\sin B_3} & = & \frac{\sin c_3}{\sin \degprint{90}} \\
+         % \frac{\sin b_3}{\sin B_3} & = & \sin c_3 \\      
+          \sin A & = & \sin B = 0 \\ \\     
+%            \sin b_3 & = & \numprint{0.587228} \\
+\cbl{A} & \cbl{=} & \cbl{B=\degprint{0} \mbox{ \taal{ou}{of} } \degprint{180}}
+      \end{array}
+  \end{eqnarray*}
+  \taal{Ceci est de nouveau une solution qui est entièrement consistente avec une navigation le long d’un méridien~: il s’agit notamment d’une navigation plein nord ou plein sud}{Dit is opnieuw een oplossing die volledig consistent is met een navigatie langsheen een meridiaan~: het betreft namelijk een navigatie naar het noorden of zuiden}.
+
+\taal{\textbf{Pour une navigation loxodrome} entre les deux points, on observe d’abord la formule qui permet de calculer l’azimut loxodrome}{\textbf{Voor een loxodrome navigatie} tussen beide punten, kijken we eerst naar de formule die toelaat om de loxodrome azimut te berekenen}~:
+\begin{eqnarray}
+\label{eq:loxoazim}
+     ln
+  \left[ \frac{\tan
+    \left(
+      \frac{\varphi_{\mbox{\small{B}}}}{2} + \frac{\pi}{4}
+    \right)}{\tan
+    \left(
+      \frac{\varphi_{\mbox{\small{A}}}}{2} + \frac{\pi}{4}
+    \right)}
+  \right]&=& \frac{\lambda_{\mbox{\small{B}}}-\lambda_{\mbox{\small{A}}}}{\tan A'} = \frac{0}{\tan A'}
+\end{eqnarray}
+\taal{et un logaritme ne peut qu’atteindre zéro si son argument est de}{en een logaritme kan enkel nul worden als zijn argument} $1$\taal{. Cette dernière condition imposerait toutefois que les deux latitudes}{ bedraagt. Deze laatste voorwaarde zou echter opleggen dat beide breedtegraden} $\varphi_A$ \taal{et}{en} $\varphi_A$ \taal{soient identiques, ce qui correspond au cas trivial d’une navigation à partir d’un point vers ce même point ; ceci n’est clairement pas un cas qui nous intéresse.\\ L’argument du logaritme sera donc pour un problème non trivial une valeur imposée par le problème posé, valeur différente de $1$.\\ La seule façon mathématique d’encore rendre valable l’expression dans ce cas-ci, est de ne pas obtenir $0$ dans le membre droit de l’expression, mais bien une valeur indéterminée, ce qui impose nécessairement}{aan elkaar gelijk zijn, hetgeen overeenstemt met het triviaal geval dat men vanuit een punt naar zichzelf navigeert ; dit is duidelijk een geval dat ons niet interesseert.\\ Het argument van de logaritme zal dus bij een niet-triviale vraagstelling een door het vraagstuk opgelegde waarde bezitten, verschillend van $1$.\\ De enige wiskundige manier om de uitdrukking in dit geval vooralsnog te laten kloppen, is dat we in het rechterlid van de uitdrukking geen $0$ bekomen, maar wél een onbepaaldheid, waardoor noodzakelijkerwijs} $tan A’=0$, \taal{et donc}{en dus} $A’=\degprint{0}$ \taal{ou}{of} $A’=\degprint{180}$. \taal{Ceci correspond à une navigation plein nord ou plein sud, ce qui correspond au problème posé}{Dit stemt overeen met een navigatie in perfect noordelijke of zuidelijke richting, hetgeen klopt met het gestelde vraagstuk}.
+
+\taal{En ce qui concerne la distance loxodrome correspondante, on obtient dans ce cas-ci}{Voor wat betreft de loxodrome afstand, bekomt men in dit geval}
+\begin{eqnarray*}
+    s_{AB} &=& \frac{R_{\oplus}}{\cos A'}
+  \left|
+    \varphi_B - \varphi_A
+  \right| =R_{\oplus}
+  \left|
+    \varphi_B - \varphi_A
+  \right|
+\end{eqnarray*}
+\taal{ce qui a bien évidemment tout son sens pour une navigation le long d’un méridien}{hetgeen voor een navigatie langsheen een meridiaan uiteraard volledig steek houdt}.
+
+
+\subsection{\taal{La navigation loxodrome sur un même cercle parallèle}{Loxodrome navigatie op eenzelfde parallelcirkel}}
+\label{subsection:IdemParallel}
+
+\taal{Ce cas-ci a déjà été mentionné et traité à la \emph{Question 8} dans l’exercice}{Dit geval werd reeds aangehaald en besproken bij \emph{Vraag 8} binnen oefening}~\ref{sec:Bolkap}.
+
+\taal{Si on observe de nouveau les formules pour loxodrome}{Als we de formules voor de loxodroom opnieuw bekijken}~:
+\begin{eqnarray*}
+%  \label{eq:loxo2}
+     ln
+  \left[ \frac{\tan
+    \left(
+      \frac{\varphi_B}{2} + \frac{\pi}{4}
+    \right)}{\tan
+    \left(
+      \frac{\varphi_A}{2} + \frac{\pi}{4}
+    \right)}
+  \right]&=& \frac{\lambda_{\mbox{\small{B}}}-\lambda_{\mbox{\small{A}}}}{\tan A'}   \\
+      s_{AB} &=& \frac{R_{\oplus}}{\cos A'}
+  \left|
+    \varphi_B - \varphi_A
+  \right|
+\end{eqnarray*}
+\taal{on voit qu’elles ne permettent (exceptionellement) pas la résolution de ce cas-ci. Vu que}{dan zien we dat dit specifiek geval er (uitzonderlijk) niet mee kan worden opgelost. Aangezien} $\varphi_A=\varphi_B$, \taal{la fraction dans le logaritme vaudra}{zal de breuk in de logaritme gelijk zijn aan} $1$, \taal{donc le logaritme même sera égal à}{dus de logaritme zelf zal gelijk zijn aan} $0$. \taal{Vu que dans notre énoncé les longitudes répondent à}{Aangezien voor ons vraagstuk de lengteliggingen op hun beurt} $\lambda_A\neq\lambda_B$, \taal{il faut forcément que}{kan het hier niet anders dan dat} $\tan A’=\infty$.
+
+\taal{Une conclusion partielle correcte est déjà}{Een correcte deelconclusie is dus al}~:
+
+\begin{center}
+$A’=\degprint{090}$ \taal{ou}{of} $\degprint{270}$
+\end{center}
+
+\taal{Cependant, pour le calcul}{Voor de berekening van} $s_{AB}$ \taal{on est bloqué, car on obtient dans le membre droit de l’équation une division de}{lopen we echter vast, want we krijgen in het rechterlid van de vergelijking een deling van} $0$ \taal{par}{door} $0$.\\
+\taal{Heureusement, le cas singulier où}{Gelukkig vormt enkel het singulier geval} $\varphi_A=\varphi_B$ (\taal{ou}{of} $A’=\degprint{090}$ \taal{ou}{of} $\degprint{270}$) \taal{est le seul qui ne permet pas l’utilisation de la méthode générale, et on peut alors le solutionner en se servant de la géométrie plane}{een probleem om de algemene methode te gebruiken, en kunnen we dan het probleem met de vlakke meetkunde oplossen}.\\ \taal{Pour la méthode avec lequel le calcul peut bien être effectué, voir la solution de la \emph{Question 8} de l’exercice}{Met welke methode men die berekening dan wél kan doen, kan worden bekeken in de oplossing van \emph{Vraag 8} van oefening}~\ref{sec:Bolkap}.
+
+
+\subsection{\taal{La navigation loxodrome à partir ou vers le pôle nord ou sud}{Loxodrome navigatie vanuit of naar Noord- of Zuidpool}}
+\label{subsection:LoxoPoles}
+
+\taal{Si une des deux position de la navigation est le pôle nord ou sud, on obtient de façon respective comme arguments pour la tangente dans la formule}{Als één van beide posities van de navigatie de Noord- of Zuidpool is, heeft men respectievelijk volgende argumenten voor de tangens in de formule} \ref{eq:loxoazim} \taal{pour l’azimut loxodrome}{voor de loxodrome azimut}~:
+\begin{center}
+$\displaystyle\frac{\varphi_P}{2}+\frac{\pi}{4}=\frac{\pi/2}{2}+\frac{\pi}{4}=\frac{\pi}{4}+\frac{\pi}{4}=\frac{\pi}{2}$
+\end{center}
+\taal{et}{en}
+\begin{center}
+$\displaystyle\frac{\varphi_P}{2}+\frac{\pi}{4}=\frac{-\pi/2}{2}+\frac{\pi}{4}=-\frac{\pi}{4}+\frac{\pi}{4}=0$
+\end{center}
+\taal{ce qui veut dire que dans le premier cas, la tangente correspondante atteint une valeur}{hetgeen wil zeggen dat in het eerste geval de overeenstemmende tangens een waarde} $\infty$\taal{, tandis que dans le deuxième cas la tangente devient $0$}{ bereikt, terwijl in het tweede geval de tangens $0$ wordt}.
+
+\taal{Observons le rôle que remplit cette tangente dans la formule}{Bekijken we nu welke rol die tangens in de formule vervult}~:
+
+\begin{eqnarray*}
+     ln
+  \left[ \frac{\tan
+    \left(
+      \frac{\varphi_B}{2} + \frac{\pi}{4}
+    \right)}{\tan
+    \left(
+      \frac{\varphi_A}{2} + \frac{\pi}{4}
+    \right)}
+  \right]&=& \frac{\lambda_{\mbox{\small{B}}}-\lambda_{\mbox{\small{A}}}}{\tan A'}
+\end{eqnarray*}
+
+\taal{Cette tangente peut figurer autant dans le numérateur que dans le dénominateur de l’argument du logaritme. Cela veut dire que pour les deux pôles, en fonction du fait s’ils représentent le point de départ ou d’arrivée de la navigation, on ne peut qu’avoir deux cas de figure pour l’argument du logaritme~: ou bien cet argument est $0$, ou bien il est $\infty$. Le logaritme de $0$ est à son tour égal à $-\infty$, tandis que le logaritme de $\infty$ est égal à $+\infty$}{Deze tangens kan zowel in de teller als in de noemer voorkomen van het argument van de logaritme. Dit wil zeggen dat we voor beide polen, afhankelijk of ze het begin- of eindpunt van de navigatie voorstellen, slechts twee gevallen kunnen hebben voor het argument van de logaritme~: ofwel is dit argument $0$ ofwel is dit $\infty$. De logaritme van $0$ is dan weer gelijk aan $-\infty$, terwijl de logaritme van $\infty$ gelijk is aan $+\infty$}.\\ \taal{On peut déjà en conclure, quoi que soit le problème posé de navigation loxodrome de ou vers un pôle, que $\tan A’=0$ doit nécessairement être vrai. $A’$ doit donc être égal à $\degprint{0}$ ou $\degprint{180}$, ce qui est le résultat attendu}{Hieruit kan alvast geconcludeerd worden, wat de probleemstelling van de loxodrome navigatie van of naar een pool ook is, dat $\tan A’=0$ noodzakelijkerwijs moet gelden. $A’$ moet dus gelijk zijn aan $\degprint{0}$ of $\degprint{180}$, hetgeen het verwachte resultaat is}.
+
+\taal{Pour la formule de la distance loxodrome}{Voor de formule van de loxodrome afstand}
+\begin{eqnarray*}
+      s_{AB} &=& \frac{R_{\oplus}}{\cos A'}
+  \left|
+    \varphi_B - \varphi_A
+  \right|
+\end{eqnarray*}
+\taal{on remarque que la valeurs possibles pour $A’$ nous donnent un $\cos A’$ qui vaut $\pm1$. On retombe logiquement sur la formule de distance comme elle était trouvée pour la navigation loxodrome le long d’un méridien (voir}{merken we dat de mogelijke waarden voor $A’$ ons een $\cos A’$ opleveren met de waarde $\pm1$. We vallen logischerwijze terug op de afstandsformule zoals deze werd gevonden voor de loxodrome navigatie langsheen een meridiaan (zie}~\ref{subsection:IdemMeridian}).
+
+
+\subsection{\taal{La navigation loxodrome hélicoïdale entre deux positions}{Schroefvormige loxodrome navigatie tussen twee posities}}
+\label{subsection:HelixLoxo}
+
+\taal{Sauf pour la navigation loxodrome entre deux points sur un même cercle parallèle, il existe en théorie une infinité de loxodromes permettant de relier ces deux points donnés. Jusqu’à présent les formules loxodromes étaient exploitées pour calculer les loxodromes les plus utiles, notamment la connection loxodrome la plus directe entre les deux points. En théorie on peut également rejoindre le point final par quelques détours en spirale, comme on peut le voir dans un exemple sur la Figure}{Behalve voor de loxodrome navigaties tussen twee punten op eenzelfde parallelcirkel, zijn er theoretisch oneindig veel loxodromen mogelijk tussen deze twee gegeven punten. Tot hiertoe werden de loxodrome formules uitgebaat om de meest bruikbare loxodromen te berekenen, namelijk de meest rechtstreekse loxodrome verbinding tussen beide punten. In theorie kan je ook via een paar spiraalvormige omwegen tot in het eindpunt geraken, zoals in een voorbeeld te zien is op Figuur}~\ref{fig:loxospiral}.
+
+\begin{figure}[htbp]
+  \begin{center}
+    \includegraphics[width=.4\textwidth]{./FIGS/loxodromy}
+    \caption{\taal{loxodrome en spirale}{spiraalvormige loxodroom}} 
+    \label{fig:loxospiral}
+  \end{center}
+\end{figure}
+
+\taal{Considerons en guise d’exemple une navigation à partir de}{Beschouw bij wijze van voorbeeld een navigatie vanuit}
+\begin{center}
+$\hdegprint{S}{20}$ , $\hdegprint{E}{035}$
+\end{center}
+\taal{vers le point}{naar het punt}
+\begin{center}
+$\hdegprint{N}{20}$ , $\hdegprint{E}{035}$
+\end{center}
+
+\taal{Ce loxodrome suit clairement un azimut de}{Deze loxodroom volgt duidelijk aan azimut van} $\degprint{000}$ \taal{et parcourt une distance de}{en loopt over een afstand}
+$s_{AB} = R_{\oplus}
+  \left|
+    \varphi_B - \varphi_A
+  \right|=\numprint{2400}\mbox{NM}=\numprint{4444.44}\kilo\meter
+  $.
+\\ \taal{Pour trouver cette solution la plus logique, on a rempli}{Om deze meest logische oplossing te vinden, vulden we} $\lambda_{\mbox{\small{B}}}-\lambda_{\mbox{\small{A}}}=0$ \taal{dans la formule}{in de formule in}.
+
+\taal{Pour trouver la solution après une ou plusieures révolution en spirale autour de la Terre, on introduit}{Om nu de oplossing te vinden na één of meerdere spiraalvormige omwentelingen rond de Aarde, wordt} $\lambda_{\mbox{\small{B}}}-\lambda_{\mbox{\small{A}}}=k.2\pi$ \taal{dans la formule pour l’azimut loxodrome}{in de formule voor de loxodrome azimut ingevoerd}.\\ \taal{Les résultats des calculs pour les premièrs loxodromes en spirale se trouvent dans le Tableau}{De resultaten van de berekeningen voor de eerste spiraal-loxodromen zijn te vinden in Tabel}~\ref{tab:SpiraalLoxos}.
+
+\begin{table}[!h]
+  \begin{center}
+    \begin{tabular}[h]{ccc} \hline \rowcolor{black}
+      {\textcolor{white}{\taal{nombre de revs. en spirale}{aantal spiraalomw.}}} &
+      {\textcolor{white}{A’}} &
+      {\textcolor{white}{$s_{AB}$}}  \\ \hline 1 & $\degprint{89.35}$ \taal{ou}{of}  $\degprint{270.65}$ &
+      \numprint{39994.2}\kilo\meter  \\
+     2 & $\degprint{89.68}$ \taal{ou}{of}  $\degprint{270.32}$ &
+      \numprint{79984.59}\kilo\meter \\
+      3 & $\degprint{89.78}$ \taal{ou}{of}  $\degprint{270.22}$ &
+      \numprint{119975.8}\kilo\meter \\
+      4 & $\degprint{89.84}$ \taal{ou}{of}  $\degprint{270.16}$ &
+      \numprint{159967.3}\kilo\meter \\
+      \hline
+    \end{tabular}
+    \caption{\taal{calculs pour différents loxodromes en spirale entre les deux points}{berekeningen voor verschillende spiraal-loxodromen tussen beide punten}}
+    \label{tab:SpiraalLoxos}
+  \end{center}
+\end{table}
+
+
+\subsection{\taal{Conclusions sur la robustesse mathématique}{Conclusies rond wiskundige robuustheid}}
+\label{subsection:SingularConclusion}
+
+\taal{On constate donc que les formules mènent parfois à des situations aritmétiques singulières, mais que leure logique mathématique continue dans ces cas spéciaux tout de même de permettre l’abouttissement à une solution argumentée. C’est uniquement dans le cas d’une navigation loxodrome le long d’un cercle parallèle qu’il nous faut adopter une approche alternative (voir \emph{ Question 8} de l’exercice~\ref{sec:Bolkap}) pour aboutir à une solution de navigation}{We stellen dus vast dat de formules soms tot singuliere rekenkundige situaties kunnen leiden, maar dat hun wiskundige logica ons toch zelfs in die speciale gevallen blijft toelaten om tot een beredeneerde oplossing te komen. Het is enkel bij het geval van een loxodrome navigatie langsheen een parallelcirkel dat we moeten teruggrijpen naar een alternatieve aanpak (zie \emph{Vraag 8} van oefening~\ref{sec:Bolkap}) om tot een navigatieoplossing te komen}.

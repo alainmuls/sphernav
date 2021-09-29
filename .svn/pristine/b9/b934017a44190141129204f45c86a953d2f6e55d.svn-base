@@ -1,0 +1,489 @@
+% -*- root: ../as001slidesmaster.tex -*-
+
+\section{\taal{Navigation en Grand Cercle}{Grootcirkel navigatie}}
+
+
+\subsection*{base}
+
+
+% \begin{frame}
+%   \frametitle{ \taal{L'ellipse de révolution}{Omwentelingsellipsoïde}}
+
+%   \begin{block}
+%     { \taal{Définition ellipse de révolution~:}{Definitie
+%         Omwentelingsellipsoïde~:}}
+
+%     \taal{L'ellipsoïde de révolution est obtenue en prenant une ellipse de
+%       demi grand axe $a$ et de demi petit axe $b$. Le demi grand axe $b$ est
+%       orienté suivant l'axe de rotation $PP'$ de la terre, de sorte que le
+%       demi grand axe $a$ se trouve dans le plan de l'équateur.  Lorsque cette
+%       ellipse tourne autour de son petit axe, elle forme une ellipsoïde de
+%       révolution à trois dimensions.}{De omwentelingsellipsoïde wordt bekomen
+%       door een ellips met halve grote as $a$ en halve kleine as $b$ te
+%       nemen. De kleine as $b$ wordt georiënteerd volgens de rotatieas $PP'$
+%       van de aarde, zodat de halve grote as $a$ in het evenaarsvlak
+%       ligt. Wanneer deze ellips rond haar kleine as draait, vormt zich de
+%       drie dimensionale omwentelingsellipsoïde.}
+%   \end{block}
+
+
+%  \begin{block}
+%    { \taal{Définition mille nautique~:}{Definitie de zeemijl~:}}
+
+%    \taal{Le mille marin ou mille nautique est la distance mesurée suivant un
+%      segment d'arc de méridien qui correspond à une longueur d'arc d'une
+%      minute (\numprint[']{1}). On s'accorde internationalement à dire qu'un
+%      mille nautique est égal à \numprint[m]{1852}. Cette unité est souvent
+%      indiquée par l'abréviation \emph{\texttt{nmi}}.}{De zeemijl of nautische
+%      mijl is de afstand gemeten volgens een boogsegment van een meridiaan die
+%      overeenstemt met een booglengte van één minuut
+%      (\mindegprint{1}). Internationaal is men overeengekomen dat de nautische
+%      mijl gelijk is aan \numprint[m]{1852}. Deze eenheid wordt veelal
+%      aangeduid door de afkorting \emph{\texttt{nmi}}.}
+
+%  \end{block}
+
+% \end{frame}
+
+% \begin{frame}
+%   \frametitle{ \taal{Distance entre deux points sur la sphère (1)}{Afstand
+%       tussen twee punten op de bol (1)}}
+
+
+%   \begin{block}
+%   {
+%     \taal{Distance Euclidienne}{Euclidische afstand} }
+
+%     \taal{La distance euclidienne entre deux points $A$ et $B$ (situés sur
+%         la surface terrestre) est définie mathématiquement par le segment
+%         rectiligne (ou la corde) $AB$~: cette mesure est uniquement fonction
+%         de la différence de longitude et de latitude entre les deux
+%         points}{De euclidische afstand tussen twee punten $A$ en $B$ (gelegen
+%         op het oppervlak van de aarde) wordt volgens de wiskunde gedefinieerd
+%         door het rechtlijnige segment of de koorde $AB$~: deze meting is
+%         enkel functie van het lengte- en breedteverschil tussen de beide
+%         punten}
+%   \end{block}
+
+
+% \begin{figure}[!ht]
+%   \centering \scalebox{0.3}{\input{./REFSYSTEMS/FIGS/euclidAB.pdf_t}}
+% \end{figure}
+
+
+% \end{frame}
+
+
+% \begin{frame}
+%   \frametitle{\taal{Distance entre deux points sur la sphère (2)}{Afstand
+%       tussen twee punten op de bol (2)}}
+
+%   \taal{Distance euclidienne}{Euclidische afstand}
+
+%   \begin{figure}[!ht]
+%     \centering \scalebox{0.5}{\input{./REFSYSTEMS/FIGS/euclidAB.pdf_t}}
+%   \end{figure}
+
+%   \begin{equation}
+%     D_{AB} = \sqrt{2} R_{\oplus} \times
+%     \left[
+%       1 - \cos
+%       \left(
+%         \lambda_A - \lambda_B
+%       \right) \cos\varphi_A \cos\varphi_B
+%       - \sin\varphi_A \sin\varphi_B
+%     \right]^{1/2}
+%   \end{equation}
+
+% \end{frame}
+
+
+\subsection*{Orthodromie}
+
+
+
+% \begin{frame}
+%   \frametitle{\taal{Distance entre deux points sur la sphère (3)}{Afstand
+%       tussen twee punten op de bol (3)}}
+
+
+
+
+
+%     \begin{block}
+%       { \taal{Distance selon l'orthodromie}{Afstand volgens de orthodromie}}
+
+%        \taal{L'orthodromie (ou la distance la plus courte) entre deux points
+%           $A$ et $B$ est formée par le segment d'arc du grand cercle qui
+%           relie des deux points entre eux. La longueur de cet arc, exprimée
+%           en mille, correspond à la grandeur de l'angle $\widehat{AOB}$
+%           mesuré au centre $O$ de la terre et exprimé en unités de minutes
+%           d'arc. Cette distance est désignée par $D_{AB}^{\mbox{ortho}}$}{De
+%           orthodroom of de kortste afstand tussen twee punten $A$ en $B$
+%           wordt gevormd door het boogsegment van de grootcirkel die beide
+%           punten met elkaar verbindt. De lengte van deze boog, uitgedrukt in
+%           mijl, stemt overeen met de grootte van de hoek $\widehat{AOB}$
+%           gemeten in het centrum $O$ van de aarde en uitgedrukt in eenheden
+%           van boogminuten. Deze afstand wordt aangeduid door
+%           $D_{AB}^{\mbox{ortho}}$ }
+%     \end{block}
+
+
+%   \begin{figure}[!ht]
+%     \centering \scalebox{0.25}{\input{./REFSYSTEMS/FIGS/orthoAB.pdf_t}}
+%   \end{figure}
+
+
+% \end{frame}
+
+
+
+\begin{frame}
+  \frametitle{\taal{Exercise}{Oefening} (1/6)}
+
+  \begin{itemize}
+  \item \cbl{\taal{Données initiales~:}{Begingegevens~:}}
+    \begin{itemize}
+    \item \taal{un avion décolle d'une latitude}{een vliegtuig stijgt op
+        vanop een breedteligging} \\ \cbl{$\varphi = \dmsprint{06}{21}{20}
+        N$}
+    \item \taal{l'avion part à}{het vliegtuig vertrekt er om} \cbl{$17^h 00$
+        \taal{heure locale}{locale tijd}} \taal{, et avec un}{, en met een}
+    \item \cbl{$A'=\degprint{240} N$} (\taal{au départ}{bij vertrek})
+    \item \taal{vitesse constante de}{constante snelheid van} \cbl{$V=700
+        \mbox{\kilo \meter \per \hour}$} \taal{et \\ altitude de vol
+        constante}{en \\ constante vlieghoogte} \cbl{$\numprint{10} \kilo
+        \meter$ ASL}
+    \item \taal{on effectue un atterrissage de détresse après}{uitvoering van
+        noodlanding na} \cbl{$\numprint{6.5}^h$ \taal{de vol}{vliegen}}
+    \end{itemize}
+
+    \visible<2->{
+    \item \cbl{\taal{Questions~:}{Vragen~:}}
+
+      \begin{itemize} % [<+->]
+      \item \taal{précision (approximative) (en }{(benaderde) precisie (in
+        }\meter) \taal{de position initiale}{waarmee beginpositie is
+          gegeven}~?
+      \item<3-> \taal{distance naviguée le long d'orthodrome (exprimer
+          en}{genavigeerde afstand langsheen de orthodroom (uitdrukken in}
+        \kilo \meter, \taal{puis en}{dan in} $NM$)~?
+      \item<4-> \taal{temps local \textit{théorique} lors d'atterrissage de
+          détresse et à cet endroit}{\textit{theoretische} lokale tijd bij
+          noodlanding en op de plaats van deze landing}~?
+      \item<5-> \taal{azimut lors d'atterrissage}{azimut bij landing}~?
+      \end{itemize}
+
+    }
+  \end{itemize}
+
+\end{frame}
+
+
+\begin{frame}
+  \frametitle{\taal{Exercise}{Oefening} (2/6)}
+
+  \begin{itemize}
+  \item \cbl{\taal{Données supplémentaires~: observation d'une
+        étoile}{Aanvullende gegevens~: waarneming naar een ster}}
+    \begin{itemize}
+    \item \taal{à partir du site d'atterrissage de détresse, mesure
+        astronomique à}{vanop de noodlandingssite wordt op} \cbl{ GST
+        $\hmsprint{18}{37}{41}$} \taal{vers système stellaire}{een
+        astronomische waarneming uitgevoerd naar sterrenstelsel}
+      \textsc{Centaurus}
+    \item \taal{dans un atlas stellaire on trouve pour}{in een sterrenatlas
+        vindt u voor} \textsc{Centaurus}
+      \begin{itemize}
+      \item \cbl{RA $\hmsprint{13}{25}{27.8}$}
+      \item \cbl{DEC $\dmsprint{-43}{00}{48}$}
+      \end{itemize}
+    \item \taal{système stellaire est observé sous un}{sterrenstelsel wordt
+        gezien onder een} \cbl{$A'=\degprint{224}$}
+    \item \visible<3->{\taal{et sous un}{en onder een}
+        \cbl{$h=\degprint{42}$}}
+    \end{itemize}
+
+    \visible<2->{
+    \item \cbl{\taal{Questions~:}{Vragen~:}}
+
+      \begin{itemize} % [<+->]
+      \item \taal{coordonnées géographiques de l'endroit de départ et
+          d'atterrissage}{geografische coördinaten van vertrek- en
+          landingsplaats}~?
+        % \item<4-> \taal{}{lengte (kortste) alternatieve navigatie langsheen
+        %   \crd{exact 1}
+        %   meridiaan en \crd{exact 1} parallelcirkel (in $NM$, dan in \kilo
+        %   \meter)}~?
+        % \item<5-> \taal{}{extrapoleer de begonnen orthodrome navigatie tot
+        %   het
+        %   meest zuidelijke punt $S$ van de grootcirkel ; geografische
+        %   coördinaten}~?
+      \end{itemize}
+
+    }
+  \end{itemize}
+
+\end{frame}
+
+
+% \begin{frame} % <presentation>[allowframebreaks=.8]
+%   \frametitle{\taal{Compléments au formulaire de trigonométrie
+%       sphérique}{Aanvulling op formularium boldriehoeksmeetkunde}\hfill }
+%   \begin{itemize}
+
+%   \item{{\textbf{\taal{Formulaire~: 3 côtés et 1 angle}{Formularium~: 3
+%             zijden en 1 hoek}}}}
+%     \begin{eqnarray*}
+%       % \cos a = \cos b \; \cos c + \sin b \; \sin c \; \cos A \\
+%       \cbl{\cos b} = \cos c \; \cos a + \sin c \; \sin a \; \cbl{\cos B} %\\
+%       % \cos c = \cos a \; \cos b + \sin a \; \sin b \; \cos C
+%     \end{eqnarray*}
+
+%   \item{{\textbf{\taal{Formulaire~: 3 angles et 1 côté}{Formularium~: 3
+%             hoeken en 1 zijde}}}}
+%     \begin{eqnarray*}
+%       % \cos A = - \cos B \; \cos C + \sin B \; \sin C \; \cos a \\
+%       \cbl{\cos B} = - \cos C \; \cos A + \sin C \; \sin A \; \cbl{\cos b} %\\
+%       % \cos C = - \cos A \; \cos B + \sin A \; \sin B \; \cos c
+%     \end{eqnarray*}
+
+%   \item<2-> \textbf{\taal{Elimination de}{Eliminatie van} $\cos B$}
+%     \begin{eqnarray*}
+%       \cbl{\cos b} = \frac{\cos c \; \cos a -  \sin c \; \sin a \; \cos C \; \cos
+%         A}{1 -  \sin c \; \sin a \; \sin C \; \sin
+%         A}
+%     \end{eqnarray*}
+
+%   \item<3-> \textbf{\taal{Elimination de}{Eliminatie van} $\cos b$}
+%     \begin{eqnarray*}
+%       \cbl{\cos B} = \frac{\sin C \; \sin A \; \cos c \; \cos
+%         a - \cos C \; \cos A}{1 -  \sin c \; \sin a \; \sin C \; \sin
+%         A}
+%     \end{eqnarray*}
+
+%   \end{itemize}
+% \end{frame}
+
+
+% \begin{frame} % <presentation>[allowframebreaks=.8]
+%   \frametitle{\taal{Compléments au formulaire de trigonométrie
+%       sphérique}{Aanvulling op formularium boldriehoeksmeetkunde}\hfill }
+%   \begin{itemize}
+
+
+%   \item{{\textbf{\taal{3 côtés et 2 angle}{3 zijden en 2 hoeken}}}}
+%     \begin{eqnarray*}
+%       \cbl{\cos a} = \frac{\cos b \; \cos c -  \sin b \; \sin c \; \cos B \; \cos
+%         C}{1 -  \sin b \; \sin c \; \sin B \; \sin
+%         C}\\
+%       \cbl{\cos b} = \frac{\cos c \; \cos a -  \sin c \; \sin a \; \cos C \; \cos
+%         A}{1 -  \sin c \; \sin a \; \sin C \; \sin
+%         A}\\
+%       \cbl{\cos c} = \frac{\cos a \; \cos b -  \sin a \; \sin b \; \cos A \; \cos
+%         B}{1 -  \sin a \; \sin b \; \sin A \; \sin
+%         B}
+%     \end{eqnarray*}
+
+%   \item{{\textbf{\taal{2 côtés et 3 angle}{2 zijden en 3 hoeken}}}}
+%     \begin{eqnarray*}
+%       \cbl{\cos A} = \frac{\sin B \; \sin C \; \cos b \; \cos
+%         c - \cos B \; \cos C}{1 -  \sin b \; \sin c \; \sin B \; \sin
+%         C}\\
+%       \cbl{\cos B} = \frac{\sin C \; \sin A \; \cos c \; \cos
+%         a - \cos C \; \cos A}{1 -  \sin c \; \sin a \; \sin C \; \sin
+%         A}\\
+%       \cbl{\cos C} = \frac{\sin A \; \sin B \; \cos a \; \cos
+%         b - \cos A \; \cos B}{1 -  \sin a \; \sin b \; \sin A \; \sin
+%         B}
+%     \end{eqnarray*}
+
+%   \end{itemize}
+% \end{frame}
+
+
+\begin{frame}
+  \frametitle{\taal{Exercise}{Oefening} (3/6)}
+
+  \taal{Endroit de départ}{Opstijg locatie}~: \textsc{Cadjehoun} airport
+  (\textsc{Cotonou, Benin})
+  \begin{center}
+    \includegraphics[width=.9\textwidth]{./FIGS/Ex092_Map_TO.png}
+  \end{center}
+\end{frame}
+
+
+\begin{frame}
+  \frametitle{\taal{Exercise}{Oefening} (4/6)}
+
+  \taal{Endroit atterrissage de détresse~: au large du
+    \textsc{Brésil}}{Locatie noodlanding~: voor de kust van
+    \textsc{Brazilië}}
+  \begin{center}
+    \includegraphics[width=.8\textwidth]{./FIGS/Ex092_Map_EL.png}
+  \end{center}
+\end{frame}
+
+
+
+\begin{frame}
+  \frametitle{\taal{Exercise}{Oefening} (5/6)}
+
+  \begin{itemize}
+  \item \cbl{\taal{Données supplémentaires~: observation vers une
+        étoile}{Aanvullende gegevens~: waarneming naar een ster}}
+    \begin{itemize}
+    \item \taal{à partir du site de l'atterrissage de détresse, on effectue
+        à}{vanop de noodlandingssite wordt op} \cbl{ GST
+        $\hmsprint{18}{37}{41}$} \taal{une observation astronomique vers
+        système stellaire}{een astronomische waarneming uitgevoerd naar
+        sterrenstelsel} \textsc{Centaurus}
+    \item \taal{dans un atlas stellaire, on trouve pour}{in een sterrenatlas
+        vindt u voor} \textsc{Centaurus}
+      \begin{itemize}
+      \item \cbl{RA $\hmsprint{13}{25}{27.8}$}
+      \item \cbl{DEC $\dmsprint{-43}{00}{48}$}
+      \end{itemize}
+    \item \taal{système stellaire est vu sous un}{sterrenstelsel wordt gezien
+        onder een} \cbl{$A'=\degprint{224}$}
+    \item \taal{et sous un}{en onder een} \cbl{$h=\degprint{42}$}
+    \end{itemize}
+
+  \item \cbl{\taal{Questions~:}{Vragen~:}}
+
+    \begin{itemize}
+    \item \taal{coordonnées géographiques de l'endroit de départ et
+        d'atterrissage}{geografische coördinaten van vertrek- en
+        landingsplaats}~?
+    \item<2-> \taal{longueur navigation alternative (la plus courte) le long
+        d'\crd{exactement 1} méridien et d'\crd{exactement 1} cercle
+        parallèle (en}{lengte (kortste) alternatieve navigatie langsheen
+        \crd{exact 1} meridiaan en \crd{exact 1} parallelcirkel (in} $NM$,
+      \taal{puis en}{dan in} \kilo \meter)~?
+    \item<3-> \taal{extrapolez la navigation orthodrome entamée jusqu'au
+        point $S$ du grand-cercle le plus au sud}{extrapoleer de begonnen
+        orthodrome navigatie tot het meest zuidelijke punt $S$ van de
+        grootcirkel} $\rightarrow \varphi'_S , \lambda'_S$~?
+    \end{itemize}
+
+  \end{itemize}
+
+\end{frame}
+
+
+
+
+
+
+\begin{frame}
+  \frametitle{\taal{Exercise}{Oefening} (6/6)}
+
+  \begin{itemize}
+  \item \cbl{\textsc{Centaurus}}
+    \begin{itemize}
+    \item \cbl{ GST $\hmsprint{18}{37}{41}$}
+    \item \taal{coordonnées uranographiques}{uranografische coördinaten}~:
+      \begin{itemize}
+      \item \cbl{RA $\hmsprint{13}{25}{27.8}$}
+      \item \cbl{DEC $\dmsprint{-43}{00}{48}$}
+      \end{itemize}
+    \end{itemize}
+
+    \visible<2->{
+    \item \cbl{\taal{Questions~:}{Vragen~:}} \taal{chaque fois à partir du
+        \textit{Point S}}{telkens vanuit het \textit{Punt S}}
+
+      \begin{itemize} % [<+->]
+      \item \taal{paramètres d'observation}{observatie-parameters} (idem
+        \textsc{GST})~? \taal{visible}{zichtbaar}~?
+      \item<3-> \taal{durée de visibilité de}{duur van zichtbaarheid van}
+        \textsc{Centaurus}~?
+      \item<4-> \taal{période d'observation optimale}{optimale
+          observatieperiode} (\textsc{21 Mar, 21 Jun, 21 Sep, 21 Dec})~?
+      \item<5-> \taal{durée de la journée pour ces quatres moments de
+          l'année}{dagduur voor deze 4 jaartijdstippen}~?
+      \end{itemize}
+    }
+  \end{itemize}
+
+\end{frame}
+
+
+
+% \begin{frame}
+%   \frametitle{\taal{Distance entre deux points sur la sphère (4)}{Afstand
+%       tussen twee punten op de bol (4)}}
+
+%   \taal{Distance orthodromique}{Orthodroom afstand}
+
+% \begin{figure}[!ht]
+%   \centering \scalebox{0.5}{\input{./REFSYSTEMS/FIGS/orthoAB.pdf_t}}
+% \end{figure}
+
+
+%   \begin{equation}
+%     D_{AB}^{\mbox{ortho}} = \frac{1}{\sin\numprint[']{1}} \times
+%     \arccos
+%     \left[
+%       \cos
+%       \left(
+%         \lambda_A - \lambda_B
+%       \right) \cos\varphi_A \cos\varphi_B
+%       + \sin\varphi_A \sin\varphi_B
+%     \right]
+%   \end{equation}
+
+% \end{frame}
+
+
+%\subsection*{Loxodromie}
+
+
+
+% \begin{frame}
+%   \frametitle{\taal{Distance entre deux points sur la sphère (5)}{Afstand
+%       tussen twee punten op de bol (5)}}
+
+
+
+
+%     \begin{block}
+%       {\taal{Distance selon la loxodromie}{Afstand volgens de loxodromie}}
+
+%        \taal{La loxodromie ou \emph{rhumb line} est la ligne sur la sphère
+%           céleste géocentrique qui intersecte tous les méridiens sous le même
+%           angle.}{De loxodroom of \emph{rhumb line} is de lijn op de
+%           geocentrische hemelsfeer die alle meridianen onder dezelfde hoek
+%           snijdt.}
+%     \end{block}
+
+
+% \begin{figure}[!ht]
+%   \centering
+%   \includegraphics[width=0.4\linewidth]{./REFSYSTEMS/FIGS/loxo2}
+% \end{figure}
+
+
+
+
+% \end{frame}
+
+
+% \begin{frame}
+%   \frametitle{\taal{Distance entre deux points sur la sphère (6)}{Afstand
+%       tussen twee punten op de bol (6)}}
+
+%   \taal{Entre deux points sur terre, on peut calculer différentes loxodromies
+%     en fonction de la valeur de l'azimut initial (constant) choisit}{Tussen
+%     twee punten op aarde kan men verschillende loxodromieën berekenen, in
+%     functie van de gekozen initiële (constante) azimut}
+
+
+
+% \begin{figure}[!ht]
+%   \centering
+%   \includegraphics[width=1\linewidth]{./REFSYSTEMS/FIGS/loxo1}
+% \end{figure}
+
+% \end{frame}
+

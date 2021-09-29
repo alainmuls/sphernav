@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <name>3.2 halfway point</name>
+    <description><![CDATA[point halfway the navigation]]></description>
+    <Style id="style1">
+      <IconStyle>
+        <Icon>
+          <href>//maps.google.com/mapfiles/ms/icons/blue-dot.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="style2">
+      <LineStyle>
+        <color>E60000FF</color>
+        <width>3</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>A600CC33</color>
+        <fill>0</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="style3">
+      <LineStyle>
+        <color>E60000FF</color>
+        <width>15</width>
+      </LineStyle>
+    </Style>
+        <Placemark>
+      <name>1/2</name>
+      <description><![CDATA[point halfway the navigation]]></description>
+      <styleUrl>#style1</styleUrl>
+      <Point>
+        <coordinates>-38.9340556,52.8672778,0.000000</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

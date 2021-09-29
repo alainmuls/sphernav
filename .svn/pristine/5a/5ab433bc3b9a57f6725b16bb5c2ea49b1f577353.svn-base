@@ -1,0 +1,132 @@
+\taal{}{\newpage}
+\section{\taal{Double solution pour un triangle sphérique~?}{Dubbele oplossing voor boldriehoek~?}}
+
+ %\taal{\cbl{Données~:} }{\cbl{Gegevens~:}}
+\taal{\textsc{Cape Town} (aéroport), donné par les coordonnées}{\textsc{Cape Town} (luchthaven), gegeven door coördinaten}
+\begin{center}
+  S $\dmprint{33}{58}$ , E $\dmprint{018}{36}$
+\end{center}
+\taal{d'où on part pour une navigation en grand cercle avec un azimut (de départ) de}{van waaruit men voor een grootcirkelnavigatie vertrekt met een (vertrek)azimut van} $\degprint{45}$.
+
+\textbf{\cbl{\taal{Question 1~: A quelle(s) longitude(s) est-ce que cette navigation croise le cercle parallèle}{Vraag 1~: Op welke lengteligging(en) kruist deze navigatie de parallelcirkel} $\varphi=\degprint{32}$~?}}
+
+\begin{figure}[!ht]
+    \begin{center}
+      \scalebox{1.0}{\input{./FIGS/OefDubbOpl1.pdf_t}}
+      \caption{\taal{départ de}{vertrek vanuit} Capetown \taal{vers le Nord}{naar het Noorden}}
+      \label{fig:OefDubbOpl1}
+    \end{center}
+  \end{figure}
+
+%\crd{\textbf{FIGUUR TOEVOEGEN}}
+ 
+\taal{On construit un triangle sphérique avec les éléments}{We construeren een boldriehoek met elementen}
+ \begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+      c & = & \degprint{90} - \varphi_{\mbox{\small{CapTown}}} = \degprint{90} - (-\dmprint{33}{58}) = \dmprint{123}{58} \\
+      B & = & \degprint{45} \\
+      b & = & \degprint{90} - \varphi_{\mbox{\small{end}}} = \degprint{58} \\
+      \end{array}
+  \end{eqnarray*}
+
+\taal{Application de la règle des sinus}{Toepassing van de sinus-regel}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+      \displaystyle\frac{\sin C}{\sin c} & = & \displaystyle\frac{\sin B}{\sin b} \\ \\
+      \sin C & = & \displaystyle\frac{\sin B \sin c}{\sin b} = \numprint{0.691527}\\ \\
+            %\sin C & = & \numprint{0.691527} \\
+C & = & \degprint{43.75} = \dmprint{43}{45} \\
+      \end{array}
+  \end{eqnarray*}
+\taal{ou}{\newpage of}
+  \begin{center}
+$ C = \degprint{136.25} = \dmprint{136}{15}$
+\end{center}
+
+\taal{Quelle solution doit-on retenir}{Welke oplossing moeten we weerhouden}~?
+
+\taal{Et bien, pour ce problème-ci la solution n'est pas unique. Il est en effet très probable que le grand cercle sectionne le cercle parallèle deux fois au lieu d'une (voir Figure}
+{Wel, voor dit vraagstuk is de oplossing eigenlijk niet uniek. De kans is inderdaad groot dat de grootcirkel de bedoelde parallelcirkel niet één maal, maar wel twee maal kruist (zie Figuur)}~\vref{fig:OefDubbOpl2}).
+\taal{Lors de la navigation sur ce grand cercle, on s'engage à partir de}{Vanuit} \textsc{Cape Town} \taal{venant du sud jusqu'au cercle parallèle voulu, ensuite en continue à naviguer vers le nord jusqu'au point le plus nordique de la navigation, pour enfin retourner vers le sud}
+{komt men uit het Zuiden tot aan de bedoelde parallelcirkel, navigeert nadien verder Noordwaarts tot het meest Noordelijke punt van de navigatie, om vervolgens opnieuw Zuidelijk te navigeren op deze grootcirkel}.
+
+\begin{figure}[!ht]
+    \begin{center}
+      \scalebox{1.0}{\input{./FIGS/OefDubbOpl2.pdf_t}}
+      \caption{\taal{existence probable de deux intersections de l'orthodrome avec le cercle parallèle}{waarschijnlijk bestaan van twee snijpunten tussen orthodroom en parallelcirkel}}
+      \label{fig:OefDubbOpl2}
+    \end{center}
+  \end{figure}
+
+\textbf{\cbl{\taal{Question 1bis~: Laquelle des deux valeurs pour $C$ correspond avec la première intersection avec le cercle parallèle}{Vraag 1bis~: Welke van beide $C$-waarden stemt overeen met de eerste kruising van parallelcirkel} $\varphi=\degprint{32}$~?}}
+
+\taal{Vu que relativement parlant on navigue vers le nord lors de la première intersection du cercle parallèle, la valeur de $C$ correspondante doit absolument}{Aangezien men relatief gesproken Noordelijk navigeert bij de eerste kruising van de parallelcirkel, moet de overeenstemmende waarde voor $C$ absoluut} $> \degprint{90}$ (\taal{voir Figure}{zie Figuur}~\vref{fig:OefDubbOpl2}).\\
+\taal{C'est donc bien}{Het is dus} $C = \dmprint{136}{15}$ \taal{qui correspond à la première intersection avec le cercle parallèle}{die overeenstemt met de eerste kruising van de parallelcirkel}.
+
+\taal{On nomme les deux intersections du cercle parallèle (dans leur ordre d'occurrence le long de la navigation), avec respectivement leur valeur pour}
+{We benoemen beide kruisingen van de parallelcirkel (in de volgorde dat ze voorkomen langsheen de navigatie), met elk hun waarde voor} $C$~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+            C_1 & = & \dmprint{136}{15} \\
+            C_2 & = & \dmprint{43}{45} \\
+      \end{array}
+  \end{eqnarray*}
+  \taal{Vu qu'il existe deux intersections, il faudra résoudre deux triangles sphériques différents\footnote{au fait le même type de triangle sphérique, mais avec des valeurs différentes pour les angles} pour trouver les deux solutions}{Aangezien er twee snijpunten bestaan, zal het nodig zijn om twee verschillende\footnote{eigenlijk hetzelfde type boldriehoek, maar met verschillende waarden voor de hoeken} boldriehoeken op te lossen, teneinde beide oplossingen te vinden}.
+
+
+\textbf{\cbl{\taal{(suite) Question 1~: A quelle(s) longitude(s) est-ce que cette navigation croise le cercle parallèle}{(vervolg) Vraag 1~: Op welke lengteligging(en) kruist deze navigatie de parallelcirkel} $\varphi=\degprint{32}$~?}}
+
+\cbl{\taal{Première intersection du cercle parallèle}{Eerste kruising van de parallelcirkel}~:}
+
+\taal{Ceci est un type de triangle sphérique, qui nécessite l'application d'une des formules supplémentaires, notamment}{Dit is een type boldriehoek, waarbij je één van de extra opgestelde formules nodig hebt, namelijk}
+\begin{center}
+$\cos A_1 = \displaystyle\frac{\sin B_1 \sin C_1 \cos b_1 \cos c_1 - \cos B_1 \cos C_1}{1 - \sin B_1 \sin C_1 \sin b_1 \sin c_1}$
+\end{center}
+
+\taal{ce qui donne}{hetgeen hetvolgende oplevert}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+            \cos A_1 & = & \numprint{0.557862} \\
+\cbl{A_1} & \cbl{=} & \cbl{\degprint{56.09} = \dmprint{56}{06}} \\
+      \end{array}
+  \end{eqnarray*}
+\taal{\newpage ou}{of}
+  \begin{center}
+$ A_1 = \degprint{303.91} = \dmprint{303}{54}$
+\end{center}
+\taal{(que nous ne devons pas retenir, vu qu'il ne satisfait pas aux propriétés définissantes d'un triangle sphérique)}{(die we niet hoeven te weerhouden, want voldoet niet aan de definiërende eigenschappen van een boldriehoek)}.
+
+\taal{et l'angle $A_1$ exprime un}{en de hoek $A_1$ drukt een Oostelijke} $\Delta\lambda$ \taal{vers l'Est par rapport à}{uit ten opzichte van} $\lambda_{\mbox{\small{CapeTown}}}$, \taal{donc on obtient}{dus men bekomt} $\lambda_1$ \taal{comme suit}{als volgt}~:
+
+\begin{center}
+\cbl{$\lambda_1 = \lambda_{\mbox{\small{CapeTown}}} + A_1  = \dmprint{74}{42} =$ E $\dmprint{74}{42}$}
+\end{center}
+
+\cbl{\taal{Seconde intersection du cercle parallèle}{Tweede kruising van de parallelcirkel}~:}
+
+\taal{Un applique de nouveau la formule supplémentaire}{Opnieuw gebruik van de extra opgestelde formule}
+\begin{center}
+$\cos A_2 = \displaystyle\frac{\sin B_2 \sin C_2 \cos b_2 \cos c_2 - \cos B_2 \cos C_2}{1 - \sin B_2 \sin C_2 \sin b_2 \sin c_2}$
+\end{center}
+
+\taal{ce qui donne}{hetgeen hetvolgende oplevert}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+            \cos A_2 & = & \numprint{-0.9992} \\
+\cbl{A_2} & \cbl{=} & \cbl{\degprint{177.70} = \dmprint{177}{42}} \\
+      \end{array}
+  \end{eqnarray*}
+\taal{ou}{of}
+  \begin{center}
+$ A_2 = \degprint{182.30} = \dmprint{182}{18}$
+\end{center}
+\taal{(que nous ne devons pas retenir, vu qu'il ne satisfait pas aux propriétés définissantes d'un triangle sphérique)}{(die we niet hoeven te weerhouden, want voldoet niet aan de definiërende eigenschappen van een boldriehoek)}.
+
+\taal{et l'angle $A_2$ exprime un}{en de hoek $A_2$ drukt een Oostelijke} $\Delta\lambda$ \taal{vers l'Est par rapport à}{uit ten opzichte van} $\lambda_{\mbox{\small{CapeTown}}}$, \taal{donc on obtient}{dus men bekomt} $\lambda_2$ \taal{comme suit}{als volgt}~:
+
+\begin{center}
+\cbl{$\lambda_2 = \lambda_{\mbox{\small{CapeTown}}} + A_2  = \dmprint{196}{18} =$ \crd{E} $\crd{\dmprint{196}{18}} =$ W $\dmprint{163}{42}$}
+\end{center}
+
+\taal{Remarque importante~: On ne peut jamais noter des longitudes au-delà de l'intervalle}{Belangrijke opmerking~: Men mag nooit lengteliggingen buiten het interval} $[-\degprint{180} , +\degprint{180}]$ \taal{}{publiceren}~!
+

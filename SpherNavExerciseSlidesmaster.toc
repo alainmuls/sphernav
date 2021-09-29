@@ -1,0 +1,7 @@
+\beamer@endinputifotherversion {3.36pt}
+\select@language {french}
+\beamer@sectionintoc {1}{Referenties}{3}{1}{1}
+\beamer@sectionintoc {2}{ Eenheden}{3}{1}{2}
+\beamer@sectionintoc {3}{ BDH}{9}{1}{3}
+\beamer@sectionintoc {4}{Richtingsindicatoren}{48}{2}{4}
+\beamer@sectionintoc {5}{Grootcirkel navigatie}{89}{2}{5}

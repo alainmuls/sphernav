@@ -1,0 +1,21 @@
+\begin{picture}(0,0)%
+\includegraphics{OefDubbOpl1.pdf}%
+\end{picture}%
+\setlength{\unitlength}{4144sp}%
+%
+\begingroup\makeatletter\ifx\SetFigFont\undefined%
+\gdef\SetFigFont#1#2#3#4#5{%
+  \reset@font\fontsize{#1}{#2pt}%
+  \fontfamily{#3}\fontseries{#4}\fontshape{#5}%
+  \selectfont}%
+\fi\endgroup%
+\begin{picture}(3225,3009)(5656,-4405)
+\put(5851,-3616){\makebox(0,0)[rb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,.56,0}$A'_{\mbox{dep}}=B=\degprint{45}$}%
+}}}}
+\put(8866,-3076){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{.75,.38,0}$\varphi=+\degprint{32}$}%
+}}}}
+\put(5941,-2626){\makebox(0,0)[rb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}$=\degprint{90}-(-\dmprint{33}{58})=\dmprint{123}{58}$}%
+}}}}
+\put(5671,-2266){\makebox(0,0)[rb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}$c=\degprint{90}-\varphi_{\mbox{CapeTown}}$}%
+}}}}
+\end{picture}%

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <name>3.1</name>
+    <description><![CDATA[orthodromy between Brussels and New York]]></description>
+    <Style id="style1">
+      <IconStyle>
+        <Icon>
+          <href>//maps.google.com/mapfiles/ms/icons/blue-dot.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="style2">
+      <LineStyle>
+        <color>E60000FF</color>
+        <width>3</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>A600CC33</color>
+        <fill>0</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="style3">
+      <LineStyle>
+        <color>E60000FF</color>
+        <width>3</width>
+      </LineStyle>
+    </Style>
+    <Placemark>
+      <name>3.2 orthodromy Bxl-NY</name>
+      <description><![CDATA[orthodromy Bxl-NY]]></description>
+      <styleUrl>#style3</styleUrl>
+      <LineString>
+        <tessellate>1</tessellate>
+        <coordinates>
+          4.488333,50.900,0.00000
+          -73.77666,40.64333,0.000000
+        </coordinates>
+      </LineString>
+    </Placemark>
+  </Document>
+</kml>

@@ -1,0 +1,430 @@
+% -*- root: SpherNavExercisebook.tex -*-
+
+\documentclass[12pt,a4paper,twoside,a4paper]{book}
+
+\usepackage[dutch,french]{babel}
+% \usepackage[dutch]{linguabe} %%
+% \usepackage[dutch]{varioref} %
+\usepackage[french]{linguabe} %%
+\usepackage[french]{varioref}
+
+\newcommand{\cursusnummer}{Royal Military Academy--SE115/SC021 (\emph{\taal{Version}{Versie} 07/2021})} %
+\newcommand{\cursusauteur}{Peter Fardeau, Ir} %
+
+\usepackage{kmspackage} %
+\usepackage{hyphenationnl} %
+\usepackage[asssmw]{course} %
+
+\usepackage[dutch,tight]{minitoc} %
+%\usepackage[french,tight]{minitoc}
+
+\usepackage[utf8]{inputenc} %
+
+\usepackage{rotating} %
+\usepackage{parskip} %
+\setlength{\parskip}{6mm} %
+
+\usepackage{bookmark} %
+\usepackage{verbatimbox} %
+\usepackage{fancyvrb} %
+
+\usepackage[usenames,dvipsnames]{xcolor}
+
+\vrefwarning %
+
+\DeclareGraphicsExtensions{.pdf,.png,.eps,.jpg,.gif} %
+
+\graphicspath{ %
+  {./FIGS/}, %
+} %
+
+
+\hypersetup{
+    colorlinks,
+    linkcolor={red!50!black},
+    citecolor={blue!50!black},
+    urlcolor={blue!80!black}
+}
+\newpage
+\begin{document}
+
+
+%% Aanmaken van de inhoudsopgaven
+%\pagenumbering{roman}
+%\dominitoc{}
+\include{./tablemaster}
+
+\taal{Ce fascicule est utilisé (dans une première version) depuis l'année académique}{Deze bundel is (in een eerste versie) in gebruik sinds het academiejaar} \textsc{2017-2018}, \taal{et a bénéficié d’une révision profonde et d'ajouts avec une certaine pertinence (en vue de l’année académique}{heeft een grondige revisie en relevante aanvullingen ondergaan (naar academiejaar} \textsc{2020-2021}\taal{), et est un outil supplémentaire mis à la disposition des étudiants. Vu le caractère relativement nouveau du fascicule, il est assez probable que des erreurs de frappe ou de calcul soient encore présentes dans le document}{ toe), en is een bijkomende hulp ter beschikking gesteld van de studenten. Gezien het relatief nieuwe karakter van de bundel, is het tamelijk waarschijnlijk dat er hier en daar tijp- of rekenfouten in dit document geslopen zijn}.
+
+\taal{Surtout pour ce qui concerne des éventuelles suspicions de la présence d'erreurs dans les résultats des calculs, tout un est encouragé pour me contacter en cas de doute pour confirmer les bons résultats}{Vooral voor wat betreft eventuele vermoedens van fouten in de rekenresultaten, wordt éénieder aangemoedigd om bij twijfel contact op te nemen om de juiste oplossingen te bevestigen}.
+
+\taal{Contact peut être pris via}{Er kan contact worden opgenomen via} \cbl{\textsc{peter.fardeau@mil.be}}.
+
+\taal{Ce fascicule n'a pas pour but de générer de la matière supplémentaire ou de constituer en soi une charge d'étude supplémentaire pour les étudiants, mais a plutôt pour but de se préparer convenablement à la partie pratique de l'application de la trigonométrie sphérique}{Deze bundel is niet bedoeld om bijkomende leerstof op te leveren of om op zich een extra studiebelasting te zijn voor de studenten, maar heeft eerder tot doel om zich terdege te kunnen voorbereiden op het praktisch gedeelte van de toepassing van de boldriehoeksmeetkunde}.
+
+\taal{A travers ce fascicule, beaucoup d’infos utiles et d’astuces vous sont fournies. La plupart vous aideront à une résolution correcte de différents problèmes possibles. Certaines infos marquantes et/ou d’une plus grande importance sont indiquées en caractère d’impression \cgr{vert}, pour particulièrement y tirer votre attention}{Doorheen deze bundel, worden u talrijke nuttige info’s en hints gegeven. Het meerendeel hiervan zullen u helpen om verschillende mogelijke problemen correct op te lossen. Sommige betekenisvolle info’s en/of info’s met een groter belang zijn in een \cgr{groene} font aangegeven, teneinde hierop uw bijzondere aandacht te vestigen}.
+
+\taal{A travers d’une multitude d’exercices, il est nécessaire de pouvoir manipuler aisément les conversions d’angles, ou on doit pouvoir travailler avec des notations sexagésimales pour les unités de degrés ou heures (c.à.d. l’écriture en \textit{minutes} et \textit{secondes}). Pour cette raison-là, une attention particulière est consacrée au rappel de ces notions à travers un chapitre introductif (voir chapitre}{Doorheen een heel aantal oefeningen, zal vlot moeten kunnen omgegaan worden met hoekconversies, of moet er gewerkt kunnen worden met zestigdelige notaties voor graden- of uur-eenheden (t.t.z. het schrijven in \textit{minuten} en \textit{seconden}). Om die reden wordt er in een inleidend hoofdstuk (zie hoofdstuk}~\vref{chapter:hoekconv})\taal{.}{ de nodige aandacht besteed om dit in herhaling te brengen.}
+
+\taal{Ce fascicule contient,}{Deze bundel omvat,}
+\begin{itemize}
+  \item \taal{tant des exercices permettant l'élaboration des notions de base, nécessaires à une bonne application des triangles sphériques sur les problèmes les plus courants}
+  {zowel oefeningen die de uitwerking van basiskennis toelaten, noodzakelijk voor een correcte toepassing van boldriehoeken op de meest gangbare vraagstukken},
+  \item \taal{que des exercices supplémentaires pour vérifier une bonne maîtrise des techniques apprises}{als bijkomende oefeningen ter nazicht van de goede beheersing van de aangeleerde technieken},
+  \item \taal{que des applications plus approfondies}{als meer diepgaande toepassingen}.
+\end{itemize}
+
+\taal{Les parties \textbf{essentielles} menant aux notions nécessaires pour une bonne application de la trigonométrie sphérique}{De onderdelen die \textbf{noodzakelijk} zijn voor een goede toepassing van de nodige begrippen van de boldriehoeksmeetkunde}~: %\crd{TE BEKIJKEN WAT ER MET DE NIEUWE 3.7 MOET GEBEUREN, QUA CATALOGISATIE, EN DIE VAN ZUIDELIJKE HEMELPOOL (LAATSTE)}
+\begin{itemize}
+  \item \taal{le chapitre}{het hoofdstuk} \vref{chapter:hoekconv} (\taal{complètement}{volledig})
+  \item \taal{le chapitre}{het hoofdstuk} \vref{chapter:BDHoef} (\taal{complètement}{volledig})
+  \item \taal{le chapitre}{het hoofdstuk} \vref{chapter:BDHtoepas}~:
+  \begin{itemize}
+  \item \ref{sec:Bolkap}
+  \item \ref{section:BxlNY} (\taal{\emph{Question 6} uniquement pour POL}{\emph{Vraag 6} enkel voor POL})
+  \item \ref{sec:NoodLanding}
+  \item \ref{section:DagLengte}~:
+  \begin{itemize}
+  \item \taal{pour la \emph{Question 9} les calculs ne doivent pas pouvoir être reproduits, mais il est utile de comprendre l'explication qualitative}{voor \emph{Vraag 9} dienen geen berekeningen beheerst te zijn, maar is de gegeven kwalitatieve uitleg wel nuttig om te begrijpen}
+    \item \taal{\emph{Question 10} uniquement pour POL}{\emph{Vraag 10} enkel voor POL}
+    \end{itemize} %\newpage
+  \item \ref{sec:parallax}~:
+\begin{itemize}
+      \item \taal{\emph{Question 1} uniquement pour POL}{\emph{Vraag 1} enkel voor POL}
+  \item \taal{dans la partie \emph{Discussion supplémentaire} (suivant la \emph{Question 2}) les calculs ne doivent pas pouvoir être reproduits, mais il est utile de comprendre l'explication qualitative}{in het gedeelte \emph{Bijkomende bespreking} (volgend op \emph{Vraag 2}) dienen geen berekeningen beheerst te zijn, maar is de gegeven kwalitatieve uitleg wel nuttig om te begrijpen}
+    \end{itemize}
+\end{itemize}
+\end{itemize}
+
+\taal{\textbf{Exercices supplémentaires}, proposés pour s'entraîner dans la maîtrise des techniques de calcul apprises, pour les vérifier et les approfondir, et pour étendre les domaines d’application par rapport aux exercices de base}{\textbf{Bijkomende oefeningen}, aangeboden om de beheersing van de aangeleerde rekentechnieken te oefenen, na te kijken en te verdiepen, en om de toepassingsgebieden wat uit te breiden t.o.v. de basisoefeningen}~:
+\begin{itemize}
+      \item \ref{sec:MagDeclinatie}
+      \item \ref{section:CrossOrthos} (\taal{\emph{Question 4} uniquement pour POL}{\emph{Vraag 4} enkel voor POL})
+      \item \taal{la description qualitative des navigations singulières dans}{de kwalitatieve beschrijving van singuliere navigaties in}~\ref{section:Singular}, \taal{sans les raisonnements mathématiques sur lesquelles elle se base}{zonder de achterliggende wiskundige redeneringen}
+      \item \ref{section:polaris} \taal{et}{en} \ref{SouthernCross} 
+    \end{itemize}
+
+\taal{Applications plus approfondies de la trigonométrie sphérique, pour une \textbf{maîtrise poussée} du sujet (ne sera pas évalué)}{Diepgaandere toepassingen van de boldriehoeksmeetkunde, voor een \textbf{doorgedreven beheersing} van het onderwerp (zal niet worden geëvalueerd)}~: \ref{sec:FotoVolt} \taal{et les raisonnements mathématiques dans}{en de wiskundige redeneringen in}~\ref{section:Singular}.
+
+\taal{Remarque~: L’application pour des endroits sur Terre et/ou des positions d’astres doit être maîtrisée, tant pour des positions dans l’hémisphère nord que dans l’hémisphère sud, et également des énoncés dans lesquels des positions des deux hémisphère sont combinées}{Opmerking~: Toepassingen met aardlocaties en/of sterposities in zowel noordelijk of zuidelijk halfrond moeten beheerst zijn, alsook vraagstukken waarbij posities in beide halfronden worden gecombineerd}\footnote{\taal{applications dans l’hémisphère sud, voir exercices}{toepassingen in het zuidelijk halfrond, zie oefeningen} \ref{sec:NoodLanding}, \ref{section:DagLengte}, \ref{sec:FotoVolt} \taal{et}{en} \ref{SouthernCross}}.
+
+\taal{\textbf{Spécifique pour la Marine~:} Dans l’exercice}{\textbf{Specifiek voor de Marine~:} In oefening}~\ref{section:polaris} (\taal{voir \textit{Question 2}}{zie \textit{Vraag 2}}) \taal{un nombre de concepts importants sont mentionnés qui traîtent de l’observabilité d’astres, en fonction de l’endroit d’observation et des aspects saisonniers}{zijn een aantal belangrijke concepten aangehaald in verband met de waarneembaarheid van sterren, in functie van observatielocatie en seizoensgebonden aspecten}.
+%\crd{\textbf{AAN TE VULLEN}}
+
+\taal{Pour finir, à travers ce fascicule plus que  30 triangles sphériques sont rédigés, discutés, traités et calculés. Si vous parcoureriez et compreniez donc le fascicule entier, vous pouvez considérer que le domaine d’application ne connaît plus trop de secrets pour vous. Mais ce que vous devez absolument connaître et pouvoir faire est décrit ci-dessus}{Tot slot, doorheen deze bundel worden meer dan 30 boldriehoeken opgesteld, besproken, behandeld en berekend. Als u dus de volledige bundel zou doorlopen en begrepen hebben, kan u er van uitgaan dat het toepassingsdomein voor u niet al teveel geheimen meer kent. Maar hetgeen u absoluut moet kennen en kunnen staat hierboven beschreven}.\\ \\
+
+\newpage
+\taal{Merci à la}{Dank aan} \textsc{174 X} \taal{pour m’avoir fourni des commentaires sur les formulations francophones dans certaines parties du fascicule}{voor het aanleveren van opmerkingen op de franstalige verwoordingen in een aantal delen van de bundel}.
+
+\begin{center}
+Peter Fardeau, Ir\\
+Cdt \taal{d’Avi}{v/h Vlw}
+\end{center}
+
+ % \hfill Peter Fardeau, Ir
+
+ % \hfill Cdt \taal{d’Avi}{v/h Vlw}
+
+
+
+\chapter{\taal{Conversion d'unités d'angle}{Conversie van hoekeenheden}}
+%\label{sec:hoekconv}
+\label{chapter:hoekconv}
+
+\input{./OEFENINGEN/oefHoekConversie} % AFGEWERKT
+
+
+%\crd{\textbf{TOEVOEGEN}}
+
+\chapter{\taal{Trigonométrie sphérique}{Boldriehoeksmeetkunde}}
+%\label{sec:BDHoef}
+\label{chapter:BDHoef}
+
+\section{\taal{Description alternative de la notion de \emph{grand cercle}}{Alternatieve beschrijving van de notie \emph{grootcirkel}}}
+\label{section:AlternGrootc}
+
+\cgr{\taal{La façon alternative pour définir des grand cercles qui est donnée ci-dessous ne remplace aucunement les notions théoriques et définitions qui vous ont été fournies par le professeur pendant les leçons, mais sont une façon alternative pour décrire et mieux comprendre les mêmes notions.\\ Ce qui suit dans cette rubrique ne consiste donc pas une matière à connaître, mais a l’ambition de mieux faire comprendre au lecteur avec quelles notions géométriques les choses décrites correspondent}{De alternatieve manier om grootcirkels te definiëren die hieronder wordt gegeven, geldt niet ter vervanging van de theoretische noties en definities die tijdens de les door de professor werden aangereikt, maar zijn een alternatieve manier om dezelfde noties te beschrijven en beter te begrijpen.\\ Wat in deze rubriek volgt is dus geen te kennen materie, maar heeft de ambitie om de lezer beter te laten begrijpen met welke meetkundige noties de beschreven zaken overeenstemmen}.}
+
+\subsection{\taal{Distance euclidienne et distance sur un arc dans le plan}{Euclidische en boogafstanden in het vlak}}
+\label{section:afstanden2D}
+
+\taal{Il est clair que la distance la plus courte entre deux points dans le plan correspond à la ligne rectiligne qui connecte les deux points (dans ce plan). Cette distance est dénommée la \emph{distance euclidienne} entre les deux points.\\ Si pour une raison au l’autre, la connection rectiligne entre les deux points ne fait pas partie des possibilités, mais qu’on est limité au choix d’un arc de cercle entre les deux points, alors le nombre de possibilités de connection entre les deux points est sans limite (voir la Figure}{Het is duidelijk dat de kortste afstand tussen twee punten in het vlak overeenkomt met de rechte verbindingslijn tussen beide punten (in dit vlak). Deze afstand heet de \emph{Euclidische afstand} tussen de twee gegeven punten.\\ Indien de rechtlijnige verbinding tussen beide punten om één of andere reden niet tot de mogelijkheden behoort, maar dat men beperkt is tot het kiezen van een cirkelboog tussen beide punten, dan is het aantal verbindingsmogelijkheden tussen beide punten oneindig groot (zie Figuur}~\ref{fig:afstand2D}).
+
+\begin{figure}[!ht]
+    \begin{center}
+      \scalebox{0.6}{\input{./FIGS/afstand2D.pdf_t}}
+      \caption{\taal{différentes distances (en 2D) entre les points A et B, avec la distance euclidienne (ligne en tirets noire) et un nombre d’arcs de cercle~: l’arc de cercle brun (ceci est le cercle le plus petit possible entre les deux points) est plus long que le \cgr{vert}, le \cgr{vert} est plus long que le \cbl{bleu} et le \cbl{bleu} est plus long que le \crd{rouge}, parce qu’ils appartiennent chaque fois à un cercle avec un rayon inférieur}{verschillende afstanden (in 2D) tussen punten A en B, met de Euclidische afstand (zwarte streepjeslijn) en een aantal cirkelbogen~: de bruine cirkelboog (dit is de kleinst mogelijke cirkel tussen beide punten) is langer dan de \cgr{groene},  de \cgr{groene} is langer dan de \cbl{blauwe} en de \cbl{blauwe} is langer de \crd{rode}, omdat ze telkens behoren tot een cirkel met kleinere straal}}
+      \label{fig:afstand2D}
+    \end{center}
+  \end{figure}
+
+\cbl{\taal{Constatation 1~: Dans le cas où la distance euclidienne ne fait pas partie des possibilités mais que l’on dispose que d’une famille d’arcs de cercle pour relier les deux points, l’arc de cercle appartenant au cercle le plus grand possible mène à la connection la plus courte possible entre les deux points}{Vaststelling 1~: In het geval dat de Euclidische afstand niet tot de mogelijkheden behoort maar dat men enkel beschikt over een familie van cirkelbogen om beide punten te verbinden, dan leidt de cirkelboog die behoort tot een zo groot mogelijke cirkel tot de kortst mogelijke verbinding tussen beide punten}.}
+
+\taal{L’arc de cercle qui est lié au cercle le plus petit possible qui se charge de la connection entre les deux points, appartient à un cercle qui possède un diamètre qui correspond à la distance euclidienne entre les deux point (voir cercle brun sur la Figure}{De cirkelboog die hoort bij de kleinst mogelijke cirkel die zorgt voor verbinding tussen beide punten, behoort tot een cirkel die een diameter heeft die overeenstemt met de Euclidische afstand tussen beide punten (zie bruine cirkel op Figuur}~\ref{fig:afstand2D}).
+
+\taal{A partir de cette taille minimale de cercle, on n’est pas limité vers le haut par les dimensions du cercle que l’on peut dessiner dans le plan, donc on peut pour ainsi dire dessiner un arc de cercle d’un cercle dont le rayon tend vers l’infini. Dans ce cas on retombe sur une connection rectiligne entre les deux points ; une ligne droite peut en effet être considérée comme étant mathématiquement une portion d’arc de cercle d’un cercle dont le milieu se trouve à une distance infinie}{Vanaf deze minimale cirkelafmeting, worden we in een vlak naar boven toe niet beperkt door de afmetingen van de cirkel die men kan tekenen, dus men kan bij wijze van spreken een cirkelboog tekenen van een cirkel waarvan de straal naar het oneindige streeft. In dit geval valt men eigenlijk terug op een rechtlijnige verbinding tussen beide punten ; een rechte lijn kan inderdaad wiskundig worden aanzien als een stuk cirkelboog van een cirkel waarvan het middelpunt zich oneindig ver bevindt}.
+
+
+\subsection{\taal{Distances sur une surface sphérique}{Afstanden over een boloppervlak}}
+\label{section:afstandenBol}
+
+\taal{Si les deux points concernés ne se situent plus dans le plan mais sur une surface sphérique, alors la distance absolue la plus courte est toujours encore la ligne droite qui connecte les deux points, que l’on dénomme encore toujours la \emph{distance euclidienne}. Dans le cas de la sphère, cette ligne se situe toutefois toujours \textbf{en dessous} de la surface sphérique. Si on parle d’une réelle navigation entre les deux points, il est clair que cette solution géométriquement optimale n’est pas viable au sens pratique. On devra donc plutôt relier les deux points sur la surface sphérique à l’aide d’arcs de cercle. Le choix du nombre d’arcs de cercle qu’on peut utiliser pour relier les deux points entre eux  est cependant infini.}{Als de twee betrokken punten niet meer in het vlak liggen maar op een boloppervlak, dan is de absoluut kortst mogelijke afstand tussen beide nog steeds de rechte verbindinglijn tussen beide punten, nog steeds de \emph{Euclidische afstand} geheten. In het geval van de bol ligt deze verbindingslijn evenwel altijd \textbf{onder} het boloppervlak. Als we spreken over een reële navigatie tussen beide punten, is het duidelijk dat deze meetkundig optimale oplossing niet praktisch haalbaar is. We zullen dus beide punten op het boloppervlak eerder verbinden met cirkelbogen. De keuze in aantal cirkelbogen die we kunnen gebruiken om beide punten met elkaar te verbinden is echter wel oneindig.}
+
+\taal{Tout comme pour la présentation plane, le plus petit cercle possible qui relie les points A et B sur la surface sphérique, est le cercle dont le diamètre correspond à la distance euclidienne entre les deux points. Ce faisant, le centre du cercle se situe sous la surface sphérique, mais le cercle-même se situe bien sur la surface sphérique.\\ Pour la présentation plane il n’existait pas de limite supérieure pour le rayon du cercle auquel peut appartenir en arc de cercle. Pour la surface sphérique il existe cependant bien une limite supérieure quant au cercle, vu qu’on désire encore avoir la possibilité de dessiner le cercle sur la surface sphérique~: la limite supérieure logique pour le rayon d’un cercle encore \textit{dessinable} sur la surface est le rayon de la sphère concernée}{Evenals bij een de vlakke presentatie, is de kleinst mogelijke cirkel die op het boloppervlak de punten A en B kan verbinden, de cirkel waarvan de diameter overeenstemt met de Euclidische afstand tussen beide punten. Hierbij ligt het middelpunt van de cirkel onder het boloppervlak, maar de cirkel zelf ligt wel degelijk op het boloppervlak.\\ Bij de vlakke presentatie was er geen bovengrens voor de straal van de cirkel waartoe een cirkelboog kan behoren. Bij het boloppervlak is er echter wel een bovengrens voor de cirkel, aangezien we de cirkel nog op het boloppervlak willen kunnen tekenen~: de logische bovengrens voor de straal van een nog op het oppervlak tekenbare cirkel is de straal van de betrokken bol}.
+
+\cbl{\taal{Constatation 2~: sur une surface sphérique deux points peuvent être reliés par un nombre infini d’arcs de cercle, qui appartiennent quant à eux à un cercle avec un diamètre qui peut se situer entre la distance euclidienne entre les deux points et le diamètre de la sphère-même}{Vaststelling 2~: op een boloppervlak kunnen twee punten verbonden worden met een oneindig groot aantal cirkelbogen, die telkens behoren tot een cirkel waarvan de diameter kan liggen tussen de Euclidische afstand tussen beide punten en de diameter van de bol zelf}.}
+
+\taal{Dans}{In}~\vref{section:afstanden2D} \taal{a déjà été identifié que l’arc de cercle appartenant au cercle le plus grand possible donnera lieu à une distance inférieure le long de l’arc.\\ A travers des applications de navigation on sera toujours interessé dans des navigations les plus courtes possibles entre deux points sur la surface terrestre. La distance euclidienne ne sera pas disponible à cet effet, parce que cela nous obligerait de percer la croûte terrestre. On recherchera donc plutôt l’arc de cercle le plus court reliant les deux points, et qui peut encore être tracé sur la surface terrestre}{werd reeds vermeld dat een cirkelboog die behoort tot een zo groot mogelijke cirkel zal leiden tot een kortere afstand langsheen de boog.\\ Doorheen navigatietoepassingen zullen we steeds geïnteresseerd zijn in zo kort mogelijke navigaties tussen twee punten op het Aardoppervlak. De Euclidische afstand zal hierbij niet beschikbaar zijn, want dat zou ons verplichten om door de aardkorst te dringen. We zullen hierbij dus eerder op zoek gaan naar de kortst mogelijke cirkelboog die beide punten met elkaar verbindt, en die nog kan getekend worden op het Aardoppervlak}.
+
+\taal{La combinaison des deux constatations formulées ci-dessus mène à une troisième constatation}{De combinatie van de twee hierboven geformuleerde vaststellingen leidt tot een derde vaststelling}~:\\
+\cbl{\taal{Constatation 3~: l’arc de cercle le plus court permettant de relier deux points sur une surface sphérique (à l’aide d’un arc de cercle qui est tracé sur la surface sphérique) appartient à un cercle dont le rayon correspond au rayon de la sphère concernée}{Vaststelling 3~: de korste cirkelboog die toelaat om twee punten op een boloppervlak te verbinden (met een cirkelboog die over het boloppervlak loopt) behoort tot een cirkel waarvan de straal overeenkomt met de straal van de betrokken bol}.}
+
+
+\subsection{\taal{La notion de \emph{grand cercle}}{Het begrip \emph{grootcirkel}}}
+\label{section:GrootCirkel}
+
+\taal{L’arc de cercle décrit dans la dernière constatation formulée n’est autre que l’arc de cercle qui appartient au \emph{grand cercle} qui contient les points A et B. Un \emph{grand cercle} peut être considéré comme étant le plus grand cercle possible qu’il y ait moyen de tracer sur la surface sphérique.}{De in de laatst geformuleerde vaststelling beschreven cirkelboog, is niets anders dan de cirkelboog die deel uitmaakt van de \emph{grootcirkel} die de punten A en B bevat. Een \emph{grootcirkel} kan worden aanzien als de grootst mogelijke cirkel die op een gegeven boloppervlak kan getekend worden.}
+
+\taal{Un nombre de constatations en relation avec le grand cercle}{Een aantal vaststellingen in verband met de grootcirkel}~:
+\begin{itemize}
+\item{\taal{le centre de n’importe quel grand cercle coïncide toujours avec le centre de la sphère concernée (vu que le rayon des deux est le même)}{het middelpunt van eender welke grootcirkel komt steeds overeen met het middelpunt van de betrokken bol (aangezien de straal van beiden dezelfde is)}}
+\item{\taal{chaque grand cercle divise la sphère en deux moitiés égales}{elke grootcirkel verdeelt de bol in twee gelijke helften}}
+\item{\taal{il est toujours possible de construire un grand cercle qui passe par 2 points aléatoires sur la surface sphérique}{het is steeds mogelijk om een grootcirkel te construeren die door 2 willekeurige punten op het boloppervlak loopt}}
+\item{\taal{le grand cercle à travers 2 points déterminés sur la surface sphèrique est unique}{de grootcirkel doorheen 2 bepaalde punten op het boloppervlak is uniek}}
+\end{itemize}
+
+\taal{Au contraire, un cercle tracé sur la sphère qui possède un centre qui ne coïncide pas avec celui de la sphère ne peut jamais être un grand cercle}{Omgekeerd, kan een op de bol getekende cirkel met een middelpunt dat niet samenvalt met dat van de bol nooit een grootcirkel zijn}.
+
+
+\section{\taal{Formules de base de la trigonométrie sphérique}{Basisformules van de boldriehoeksmeetkunde}}
+\label{section:BasisFormules}
+
+\taal{Les formule de la trigonométrie sphérique du cours théorique sont repris ci-dessous. On ne démontre plus ici d’où proviennent ces formules de base (voir cours)}{Hieronder worden de formules van de boldriehoeksmeetkunde uit de theoretische cursus hernomen. Waar deze basisformules vandaan komen, wordt hier niet meer aangetoond (zie cursus)}.
+
+  \textbf{\taal{3 côtés et 1 angle}{3
+            zijden en 1 hoek}}
+    \begin{eqnarray*}
+      \cos a = \cos b \; \cos c + \sin b \; \sin c \; \cos A \\
+      \cos b = \cos c \; \cos a + \sin c \; \sin a \; \cos B \\
+      \cos c = \cos a \; \cos b + \sin a \; \sin b \; \cos C
+    \end{eqnarray*}
+
+  \textbf{\taal{3 angles et 1 côté}{3
+            hoeken en 1 zijde}}
+    \begin{eqnarray*}
+      \cos A = - \cos B \; \cos C + \sin B \; \sin C \; \cos a \\
+      \cos B = - \cos C \; \cos A + \sin C \; \sin A \; \cos b \\
+      \cos C = - \cos A \; \cos B + \sin A \; \sin B \; \cos c
+    \end{eqnarray*}
+%\newpage
+  \textbf{\taal{2 angles et 2 côtés}{2
+            hoeken en 2 zijden}}
+    \begin{eqnarray*}
+      \frac{\sin a}{\sin A} = \frac{\sin b}{\sin B} = \frac{\sin c}{\sin C}
+    \end{eqnarray*}
+
+  \textbf{\taal{4 éléments
+            consécutifs}{4 opeenvolgende elementen}}
+    \begin{eqnarray*}
+      \cot b \; \sin c - \cot B \; \sin A = \cos c \; \cos A \\
+      \cot c \; \sin b - \cot C \; \sin A = \cos b \; \cos A \\
+      \cot a \; \sin c - \cot A \; \sin B = \cos c \; \cos B \\
+      \cot c \; \sin a - \cot C \; \sin B = \cos a \; \cos B \\
+      \cot a \; \sin b - \cot A \; \sin C = \cos b \; \cos C \\
+      \cot b \; \sin a - \cot B \; \sin C = \cos a \; \cos C
+    \end{eqnarray*}
+
+\textbf{\taal{3 côtés et 2 angles}{3
+            zijden en 2 hoeken}}
+    \begin{eqnarray*}
+      \sin a \; \cos B = \sin c \; \cos b - \sin b \; \cos c \; \cos A \\
+      \sin a \; \cos C = \sin b \; \cos c - \sin c \; \cos b \; \cos A \\
+      \sin b \; \cos A = \sin c \; \cos a - \sin a \; \cos c \; \cos B \\
+      \sin b \; \cos C = \sin a \; \cos c - \sin c \; \cos a \; \cos B \\
+      \sin c \; \cos A = \sin b \; \cos a - \sin a \; \cos b \; \cos C \\
+      \sin c \; \cos B = \sin a \; \cos b - \sin b \; \cos a \; \cos C
+    \end{eqnarray*}
+
+  \textbf{\taal{3 angles et 2 côtés}{3
+            hoeken en 2 zijden}}
+    \begin{eqnarray*}
+      \sin A \; \cos b = \sin C \; \cos B + \sin B \; \cos C \; \cos a \\
+      \sin A \; \cos c = \sin B \; \cos C + \sin C \; \cos B \; \cos a \\
+      \sin B \; \cos a = \sin C \; \cos A + \sin A \; \cos C \; \cos b \\
+      \sin B \; \cos c = \sin A \; \cos C + \sin C \; \cos A \; \cos b \\
+      \sin C \; \cos a = \sin B \; \cos A + \sin A \; \cos B \; \cos c \\
+      \sin C \; \cos b = \sin A \; \cos B + \sin B \; \cos A \; \cos c
+    \end{eqnarray*}
+
+
+\section{\taal{Extension du formulaire}{Uitbreiding van formularium}}
+\label{section:ExtraFormules}
+
+\taal{Nous considérons la première formule de \textit{3 côtés et 1 angle} ainsi que la première de \textit{3 angles et 1 côté}}{We beschouwen de eerste formule uit \textit{3 zijden en 1 hoek} en de eerste uit \textit{3 hoeken en 1 zijde}} (\taal{voir}{zie}~\ref{section:BasisFormules})~:
+ \begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+      \cos a   & = & \cos b \cos c +  \sin b \sin c \cos A \\
+       \cos A   & = & - \cos B \cos C +  \sin B \sin C \cos a \\
+      \end{array}
+  \end{eqnarray*}
+
+  \taal{\underline{Dérivation 1~:} substitution du}{\underline{Afleiding 1~:} substitutie van de} $\cos A$ \taal{de la deuxième formule dans la première}{van de tweede formule in de eerste}~:
+ \begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+      \cos a   & = & \cos b \cos c +  \sin b \sin c . (- \cos B \cos C +  \sin B \sin C \cos a) \\
+ \cos a . (1 - \sin b \sin c \sin B \sin C)  & = & \cos b \cos c -  \sin b \sin c \cos B \cos C %\\
+ %\cbl{\cos a} & \cbl{=} & \cbl{\frac{\cos b \cos c -  \sin b \sin c \cos B \cos C}{1 - \sin b \sin c \sin B \sin C}}  \\
+      \end{array}
+  \end{eqnarray*}
+\begin{center}
+$\displaystyle\cbl{\cos a = \frac{\cos b \cos c -  \sin b \sin c \cos B \cos C}{1 - \sin b \sin c \sin B \sin C}}$
+\end{center}
+
+ \newpage \taal{\underline{Dérivation 2~:} substitution du}{\underline{Afleiding 2~:} substitutie van de} $\cos a$ \taal{de la première formule dans la deuxième}{van de eerste formule in de tweede}~:
+ \begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+       \cos A   & = & - \cos B \cos C +  \sin B \sin C .(\cos b \cos c +  \sin b \sin c \cos A) \\
+        \cos A  .(1 - \sin B \sin C \sin b \sin c) & = & - \cos B \cos C +  \sin B \sin C \cos b \cos c %\\ %\\
+       % \cos A & = & \displaystyle\frac{\sin B \sin C \cos b \cos c - \cos B \cos C}{1 - \sin B \sin C \sin b \sin c} \\
+      \end{array}
+  \end{eqnarray*}
+\begin{center}
+$\displaystyle\cbl{\cos A = \frac{\sin B \sin C \cos b \cos c - \cos B \cos C}{1 - \sin B \sin C \sin b \sin c}}$
+\end{center}
+
+  \taal{En élaborant le raisonnement précédent pour toutes les combinaisons possibles pour}{Mits vorige redenering uit te breiden over alle mogelijke combinaties voor} $a$, $b$, $c$, $A$, $B$ \taal{et}{en} $C$, \taal{on obtient l'ajout suivant au formulaire}{komen we tot volgende aanvulling op het formularium}~:
+
+  %\newpage
+
+\begin{center}
+\textbf{\taal{3 côtés et 2 angles}{3 zijden en 2 hoeken}}
+\end{center}
+
+\begin{center}
+$\displaystyle\cos a = \frac{\cos b \cos c -  \sin b \sin c \cos B \cos C}{1 - \sin b \sin c \sin B \sin C}$
+\end{center}
+\begin{center}
+$\displaystyle\cos b = \frac{\cos a \cos c -  \sin a \sin c \cos A \cos C}{1 - \sin a \sin c \sin A \sin C}$
+\end{center}
+\begin{center}
+$\displaystyle\cos c = \frac{\cos a \cos b -  \sin a \sin b \cos A \cos B}{1 - \sin a \sin b \sin A \sin B}$
+\end{center}
+
+%   \begin{eqnarray*}
+%      \begin{array}[!ht]{rcl}
+% \cos a & = & \frac{\cos b \cos c -  \sin b \sin c \cos B \cos C}{1 - \sin b \sin c \sin B \sin C}  \\
+% \cos b & = & \frac{\cos a \cos c -  \sin a \sin c \cos A \cos C}{1 - \sin a \sin c \sin A \sin C}  \\
+% \cos c & = & \frac{\cos a \cos b -  \sin a \sin b \cos A \cos B}{1 - \sin a \sin b \sin A \sin B}  \\
+%      \end{array}
+%  \end{eqnarray*}
+
+\begin{center}
+\textbf{\taal{3 angles et 2 côtés}{3 hoeken en 2 zijden}}
+\end{center}
+
+\begin{center}
+$\displaystyle\cos A = \frac{\sin B \sin C \cos b \cos c - \cos B \cos C}{1 - \sin B \sin C \sin b \sin c}$
+\end{center}
+\begin{center}
+$\displaystyle\cos B = \frac{\sin A \sin C \cos a \cos c - \cos A \cos C}{1 - \sin A \sin C \sin a \sin c}$
+\end{center}
+\begin{center}
+$\displaystyle\cos C = \frac{\sin A \sin B \cos a \cos b - \cos A \cos B}{1 - \sin A \sin B \sin a \sin b}$
+\end{center}
+
+\taal{On a besoin de ces formules additionnelles pour résoudre un nombre de triangles sphériques très spécifiques.\\ Ce ne sont pas vraiment des nouvelles formules, mais plutôt la combinaison de formules existantes, mais elles sont utiles sous la forme dans laquelle elles vous sont présentées}
+{Je hebt deze aanvullende formules nodig om een aantal heel specifieke boldriehoeken op te lossen.\\ Het zijn niet echt nieuwe formules, want het zijn combinaties van reeds bestaande, maar ze kunnen van pas komen in de vorm waarin ze u hier worden gegeven}.\\
+\taal{Dans la suite de ce fascicule, différentes applications de ces formules seront montrées à travers les différents exercices}{In het vervolg van deze bundel, zullen verschillende toepassingen van deze formules worden getoond doorheen de verschillende oefeningen}.
+
+\cgr{\taal{Cet ensemble de formules supplémentaires est à considérer comme un ajout au formulaire existant, et peut tout autant être utilisé librement à travers le cours, les interrogations et les examens. Il ne faut donc pas connaître ces formules par coeur}{Deze set van formules is te beschouwen als een toevoeging aan het bestaande formularium, en mag op dezelfde manier vrij worden gebruikt doorheen de cursus, de ondervragingen en de examens. Men moet deze formules dus niet van buiten kennen}.}
+
+\newpage
+
+
+\input{./OEFENINGEN/oefBDHbasis} % AFGEWERKT
+\input{./OEFENINGEN/oefBDHkwadrant} % AFGEWERKT
+
+
+\chapter{\taal{Trigonométrie sphérique appliquée}{Toegepaste boldriehoeksmeetkunde}}
+\label{chapter:BDHtoepas}
+
+
+\taal{Le premier énoncé qui suivra (voir}{De eerste opgave die zal volgen (zie}~\vref{sec:Bolkap}) \taal{décrit des circonstances de navigation choisies de façon assez artificielle, mais qui permettent au mieux d'expliquer tous le concepts importants dans l'application des triangles sphériques dans la navigation en grand cercle. Cet exercice sera élaboré dans le plus petit détail.\\ Les exercices qui suivront, sont solutionnés au fur et à mesure avec des explications moins élaborées, mais complètent parfaitement le domaine d'application}
+{beschrijft nogal artificieel gekozen navigatie-omstandigheden, maar die het beste toelaten om alle belangrijke concepten qua toepassing van boldriehoeken in de grootcirkelnavigatie uit te leggen. Deze oefening wordt dan ook tot in de kleinste details volledig uitgewerkt.\\ De daaropvolgende oefeningen zijn gaandeweg met minder grondige uitleg opgelost, maar vullen perfect het toepassingsdomein aan}.
+
+\cgr{\textbf{\taal{Hypothèses (à travers tous les travaux pratiques et exercices durant les évaluations)}{Veronderstellingen (doorheen alle praktische werken en oefeningen tijdens evaluaties)}~:}}
+\begin{itemize}
+  \item \cgr{\taal{la Terre est considérée comme étant une sphère parfaite}{de Aarde wordt verondersteld een volmaakte bol te zijn}}
+  \item \cgr{\taal{la circonférence de la Terre (\textbf{au niveau de la mer}) est déterminée à l'aide de la définition du Mille Nautique}{de omtrek van de Aarde (\textbf{op zeeniveau}) wordt bepaald aan de hand van de definitie van de Zeemijl}~: $1 NM = \numprint{1.852} \kilo\meter = 1'$ ; \taal{la circonférence de la Terre est donc supposée être d’exactement}{de omtrek van de Aarde is dus verondersteld om exact}} 
+\begin{center}
+$\cgr{\displaystyle \degprint{360}.\frac{60\text{NM}}{\degprint{1}}=\numprint{21600}}$ \cgr{NM}$\cgr{=}\cbl{\numprint{40003.2}\kilo\meter}$
+\end{center}
+\cgr{\taal{}{ te bedragen.}\\ \taal{Si on a besoin du rayon}{Als we de straal} $R_{\oplus}$ \taal{de la Terre, nous nous servirons donc de la valeur}{van de Aarde nodig hebben, zullen we dus de hieruit afgeleide waarde van}} \cbl{$\numprint{6366.707}\kilo\meter$} \cgr{\taal{qui en découle.}{gebruiken.}}\\
+\cgr{\taal{Pour la suite de votre carrière de navigation, on espère que vous allez retenir que la circonférence de la terre peut être prise égale à}{Voor het vervolg van uw navigatie-loopbaan, hopen we dat u zal onthouden dat de omtrek van de aarde in een heel goede benadering kan gelijk gesteld worden aan} $\numprint{40000}\kilo\meter$\taal{ en une très bonne approximation.}{.}}
+\end{itemize}
+
+\textbf{\taal{Conseils et astuces}{Raadgevingen en tips}~:}
+\begin{itemize}
+  \item \taal{Il est d'une importance (vitale) de produire une \textbf{esquisse fidèle} de la réalité de la situation du problème posé. L'esquisse ne doit pas être produite à l'échelle correcte, mais \cgr{la disposition mutuelle des positions ou directions de l'énoncé doit strictement être respectée sur l'esquisse}. Si une position ou direction se trouve à l'est d'une autre\footnote{au fait on parle de la dispostion mutuelle (à l'est ou à l'ouest l'un vis-à-vis de l'autre) des \textbf{méridiens} et/ou \textbf{cercles horaires} des positions ou directions}, le triangle sphérique doit également refléter cette réalité. Ce n'est qu'en le faisant qu'un nombre de données (tel que l'azimut, le \textit{Local Hour Angle}) seront interprétées et calculées correctement}{Het is van (vitaal) belang om een \textbf{waarheidsgetrouwe schets} te maken van de situatie van het gestelde vraagstuk. De schets hoeft zeker niet op een correcte schaal te zijn, maar \cgr{de onderlinge schikking van posities of richtingen van de opgave dient strikt te worden gerespecteerd op de schets}. Als een positie of richting zich ten oosten van een andere\footnote{eigenlijk wordt de onderlinge schikking (oostelijk of westelijk ten opzichte van elkaar) van de \textbf{meridianen} en/of \textbf{uurcirkels} van de posities of richtingen bedoeld} bevindt, moet de boldriehoek deze realiteit eveneens op die manier weergeven. Enkel op deze manier zullen een aantal gegevens (zoals azimut, \textit{Local Hour Angle}) op een correcte manier worden geïnterpreteerd en berekend}.\\ \taal{La perspective des esquisses réalisées est toujours celle d’un observateur fictif qui planerait au-dessus de la surface terrestre, comme un astronaute verait la situation à partir de l’espace}{Het perspectief van alle gemaakte schetsen is er steeds één van een fictieve waarnemer die boven het aardoppervlak zweeft, zoals een astronaut de situatie zou zien vanuit de ruimte}.
+  \item \taal{Prenez un peu de recul par rapport à vos solutions après avoir complété vos calculs, appliquez une dose de bon sens et veillez à ce que vos solutions soient viables, si vos solutions ont bien du sens. Par exemple}{Neem na je berekeningen wat afstand, hanteer een dosis gezond verstand en overschouw of je oplossingen plausibel zijn, of ze wel degelijk steek houden. Bijvoorbeeld}~:
+  \begin{itemize}
+    \item \taal{si vous calculez une navigation en grand cercle endéans l'Europe, et vous obtenez une distance avoisinant les}{als je een grootcirkelnavigatie berekent binnen Europa, en je bekomt een afstand van om en bij de} $\numprint{8000} \kilo\meter$, \taal{alors il est probable qu'il y ait un problème dans vos calculs}{dan zou het kunnen dat er ergens een probleem is met je berekening}
+    \item \taal{si vous calculez une navigation à partir d'un endroit en Afrique vers un endroit en Amérique Latine, et vous obtenez un azimut de départ de}{als je een navigatie berekent vanuit ergens in Afrika naar ergens in Zuid-Amerika, en je bekomt een vertrekazimut van} $\degprint{47}$, \taal{alors il y a probablement un problème avec vos calculs et/ou avec le triangle sphérique que vous avez dessiné}{dan is er wellicht een probleem met je berekening en/of met de schets van je boldriehoek}
+     \item \taal{si vous effectuez une navigation en grand cercle sur Terre, et vous obtenez une distance qui est largement supérieure à}{als je een grootcirkelnavigatie uitvoert op Aarde, en de bekomen afstand zit een eind over de} $\numprint{20000} \kilo\meter$, \taal{alors il y a également une erreur quelque part}{dan klopt er eveneens iets niet}.
+    \end{itemize}
+\end{itemize}
+
+\begin{vertbar}
+\taal{A travers les applications de géométrie des triangles sphériques, une parenthèse sera faite avec l’utilisation de}{Doorheen de toepassingen van boldriehoeksmeetkunde, zal er een parallel gemaakt worden met het gebruik van} \textsc{GeographicLib}, \taal{une}{een} \emph{open source library} \taal{qui est disponible en}{die in} \textit{command line}\taal{, mais qui comprend également une bibliothèque de fonctions qui peuvent être utilisées par des programmeurs et développeurs d’applications, pour effectuer des calculs de navigation.\\ A cette fin, on se servira souvent de la fonction}{ beschikbaar is, maar ook een bibliotheek omvat van functies die door programmeurs en ontwikkelaars van applicaties kan gebruikt worden, om navigatie-berekeningen te maken.\\ Hierbij zal vaak de functie} \textbf{GeodSolve} \taal{(voir Figure}{gebruikt worden (zie Figuur}~\ref{fig:GeodSolve_website}).\\ \taal{Le but de ceci n’est pas de vous forcer à effectuer des nouveaux calculs ou considérations, mais sert surtout de petit}{De bedoeling hiervan is niet om u tot nieuwe berekeningen of beschouwingen te verplichten, maar dient vooral als kleine} \textit{reality check} \taal{de ce que des résultats de navigation plus précis vous donneraient par le biais d’une application utilisée couramment, et pour vous convaincre que notre modèle sphérique livre pour la plupart des applications une précision plus que satisfaisante}{van wat preciezere navigatieresultaten zouden opleveren met een gangbare applicatie, en om u te overtuigen dat ons bolvormig model voor de meeste toepassingen een meer dan bevredigende precisie zal opleveren}.\\ \taal{Pour indiquer plus clairement quelles parties du texte traitent de ces informations supplémentaires, elles sont pourvues d’une ligne verticale dans la marge gauche à travers de ce fascicule, comme également ajoutée pour ce paragraphe}{Om wat duidelijker aan te duiden welke stukken in de tekst deze extra randinformatie aanreiken, werden ze doorheen deze bundel aangeduid met een verticale streep in de linkermarge, zoals bij deze paragraaf eveneens aangebracht}.
+
+\begin{figure}[htbp]
+  \begin{center}
+    \includegraphics[width=.9\textwidth]{./FIGS/GeodSolve_website}
+    \caption{ref~: https://geographiclib.sourceforge.io/html/GeodSolve.1.html} 
+    \label{fig:GeodSolve_website}
+  \end{center}
+\end{figure}
+
+\taal{Constatation importante est que}{Belangrijke vaststelling, is dat} \textsc{GeographicLib} \taal{se sert par défaut de l’ellipsoïde internationalement accepté}{standaard de internationaal aanvaarde} \textsc{WGS84}\taal{, et donc non la sphère supposée parfaite comme considérée à travers des exercices dans ce fascicule. La}{-ellipsoïde als referentie gebruikt, en dus niet de volmaakt veronderstelde bol zoals we doorheen de oefeningen in deze bundel zullen toepassen. De} \textit{library} \taal{permet toutefois de rentrer n’importe quel ellipsoïde comme référence, donc également notre modèle de la sphère (avec}{laat evenwel toe om eender welke ellipsoïde als referentie in te geven, zo dus ook ons model van de bol (met} $a=R_{\oplus}=\numprint{6366707}\meter$ \taal{et}{en} $e=0$) (\taal{voir Figure}{zie Figuur}~\ref{fig:GeodSolve_website_e}).
+
+\begin{figure}[htbp]
+  \begin{center}
+    \includegraphics[width=.9\textwidth]{./FIGS/GeodSolve_website_e}
+    \caption{\taal{utilisation de l’option}{gebruik van de optie} \textit{-e} \taal{pour définir n’importe quel modèle d’ellipsoïde comme référence}{om eender welk ellipsoïde-model als referentie te definiëren} (ref~: https://geographiclib.sourceforge.io/html/GeodSolve.1.html)} 
+    \label{fig:GeodSolve_website_e}
+  \end{center}
+\end{figure}
+\end{vertbar}
+
+\input{./OEFENINGEN/oefPoolkap} % AFGEWERKT
+\input{./OEFENINGEN/oefBxlNY} % AFGEWERKT
+\end{document}
+
+%\input{./OEFENINGEN/oefDubbeleOplossing} % AFGEWERKT
+\input{./OEFENINGEN/oefNoodlanding} % AFGEWERKT
+% \input{./OEFENINGEN/oefNoodlanding_Opgave} % AFGEWERKT
+\input{./OEFENINGEN/oefDaglengte} % AFGEWERKT
+\input{./OEFENINGEN/oefParallaxCorrectie} % AFGEWERKT
+\input{./OEFENINGEN/oefMagDecl} % AFGEWERKT
+\input{./OEFENINGEN/oefCrossingOrthodromes} % 
+\input{./OEFENINGEN/oefSingularCases} % 
+\input{./OEFENINGEN/oefFotoVolt} % AFGEWERKT, eventueel (Ult) NOG VRAAG 5 UIT TE WERKEN (momenteel uitgecommentarieerd)
+\input{./OEFENINGEN/oefPolaris} % AFGEWERKT
+\input{./OEFENINGEN/oefSouthernCross} % 
+\input{./OEFENINGEN/oefDeltaInclinKepler}
+
+\end{document}
+
+\chapter{\taal{Applications supplémentaires de la trigonométrie sphérique}{Bijkomende toepassingen van de boldriehoeksmeetkunde}}
+\label{chapter:BDHsupplement}
+
+\textbf{\crd{delta alfa ifv delta theta van een satelliet}}\\ \\
+\textbf{\crd{delta-i maneuver orbietleer}}
+
+% APPENDIX
+%\chapter{Bijlagen}
+%\label{cha:appendix}
+
+%\include{./appendixmaster.nl}
+
+\end{document}

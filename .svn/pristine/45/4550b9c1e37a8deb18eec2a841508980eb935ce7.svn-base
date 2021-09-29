@@ -1,0 +1,420 @@
+
+\section{\taal{Triangle sphérique comme calotte sur le Pôle Nord}{Boldriehoek als kap over de Noordpool}}
+\label{sec:Bolkap}
+
+ %\taal{\cbl{Données~:} trois coordonnées sur Terre, notamment}{\cbl{Gegevens~:} drie coördinaten op Aarde, namelijk}
+\taal{Trois coordonnées sur Terre, notamment}{Drie coördinaten op Aarde, namelijk}
+        \begin{itemize}
+  \item A~: $\varphi = \dmsprint{50}{00}{00.0}N$ , $\lambda = \dmsprint{120}{00}{00.0} W$
+  \item B~: $\varphi = \dmsprint{50}{00}{00.0}N$ , $\lambda = \dmsprint{000}{00}{00.0} E$
+  \item C~: $\varphi = \dmsprint{50}{00}{00.0}N$ , $\lambda = \dmsprint{120}{00}{00.0} E$\\
+  \end{itemize}
+
+
+  \begin{figure}[!ht]
+    \begin{center}
+      \scalebox{0.51}{\input{./FIGS/OefBolkap1.pdf_t}}
+      \caption{\taal{trois positions sur terre}{drie posities op aarde}}
+      \label{fig:OefBolkap}
+    \end{center}
+  \end{figure}
+
+
+ \textbf{\cbl{\taal{Question 1~: Peut-on construire un triangle sphérique avec ces trois points}{Vraag 1~: Kan men met deze drie punten een boldriehoek bouwen}~?}}
+
+\taal{Oui, on peut construire un triangle sphérique avec \textbf{n'importe quels} trois points d'une sphère}{Ja, men kan met \textbf{eender} welke drie punten van een bol een boldriehoek bouwen}.
+
+\taal{Ceci, vu que l'on peut \textbf{toujours} trouver pour une paire de points quelconque sur la sphère un plan qui contient cette paire de points, ainsi que le centre de la sphère. Ce plan coupera toujours la sphère selon un grand cercle. Le segment d'arc entre les deux points fera donc toujours partie d'un grand cercle.\\ Vu que ce raisonnement peut être répété pour n'importe quelle paire de points parmi les 3 points choisis, il est \textbf{toujours} possible de construire un triangle sphérique}{Dit omdat men voor een willekeurig puntenpaar op de bol \textbf{steeds} een vlak kan vinden dat dit puntenpaar bevat, alsook het centrum van de bol. Dit vlak zal dan ook steeds de bol snijden volgens een grootcirkel. Het stuk boog tussen het puntenpaar zal dus steeds een stuk grootcirkel uitmaken. \\Aangezien deze redenering kan opgezet worden voor eender welk puntenpaar van de 3 gekozen punten, is het \textbf{steeds} mogelijk een boldriehoek te bouwen}.
+
+ \textbf{\cbl{\taal{Question 2~: Est-ce que les arcs de grand cercle se situent au Nord ou au Sud du cercle parallèle}{Vraag 2~: Liggen de grootcirkel-bogen ten Noorden of ten Zuiden van de parallelcirkel}~?}}
+% \label{fig:Vraag2}
+
+   \begin{figure}[!ht]
+    \begin{center}
+      \scalebox{0.5}{\input{./FIGS/OefBolkap2.pdf_t}}
+      \scalebox{0.5}{\input{./FIGS/OefBolkap2wrong.pdf_t}}
+      \caption{\taal{est-ce que les arcs de grand cercle se situent au Nord (figure de gauche) ou au Sud (figure de droite) du cercle parallèle}{liggen de grootcirkelbogen ten Noorden (linker figuur) of ten Zuiden (rechter figuur) van de parallelcirkel}~?}
+      \label{fig:OefBolkap2}
+    \end{center}
+  \end{figure}
+
+\taal{Les arcs de grand cercle se situent dans ce cas-ci (de façon non-ambigue) au Nord du cercle parallèle.\\ On peut l'expliquer de deux manières}{De grootcirkelbogen liggen in dit geval (ondubbelzinnig) ten Noorden van de parallelcirkel.\\ Dit valt op twee manieren te verklaren}~:
+
+\begin{itemize}
+  \item \taal{La définition de la construction spatiale d'un (arc de) grand cercle.\\On recherche le plan qui contient une des paires de points, ainsi que le centre de la sphère. L'intersection de ce plan avec la sphère donne le grand cercle recherché. Vu que le centre de la sphère se trouve au Sud de la paire de points, par rapport au plan du cercle parallèle, l'intersection de ce plan avec la sphère (entre les deux points voulus) se situera bien au Nord du plan du cercle parallèle (voir Figure}  {De definitie van hoe een grootcirkel(boog) ruimtelijk wordt geconstrueerd. \\Men gaat op zoek naar het vlak dat één van de puntenparen bevat, alsook het centrum van de bol. De snijding van dit vlak met de bol levert de gezochte grootcirkel op. Aangezien het centrum van de bol ten opzichte van het puntenpaar Zuidelijk moet gezocht worden ten opzichte van het vlak van de betrokken parallelcirkel, zal de snijding van dit vlak met de bol (tussen het puntenpaar) wel degelijk ten Noorden van het vlak van de parallelcirkel moeten zijn (zie Figuur}~\ref{fig:OefBolkap2wc}).
+
+
+  \begin{figure}[!ht]
+    \begin{center}
+      \scalebox{0.45}{\input{./FIGS/OefBolkap2withcircle.pdf_t}}
+      \caption{\taal{grand cercle qui relie $A$ et $B$ (en bleu)}{grootcirkel die $A$ en $B$ verbindt (in het blauw)}}
+      \label{fig:OefBolkap2wc}
+    \end{center}
+  \end{figure}
+
+
+  \item \taal{Les propriétés définissantes d'un triangle sphérique}{De definiërende eigenschappen van een boldriehoek}~:
+
+  \begin{eqnarray*}
+    %\mbox{basiseigenschappen} &~&
+    %\left\{
+      \begin{array}[!ht]{rcccl}
+        %0   & \leq & a,b,c & \leq & \pi \\
+        0   & \leq & A,B,C & \leq & \pi \\
+      \end{array}
+    %\right. \\
+    %\mbox{afgeleide eigenschappen} &~&
+    %\left\{
+    %  \begin{array}[!ht]{rcccl}
+    %    \pi & \leq & A+B+C & \leq & 3\pi \\
+    %    0   & \leq & a+b+c & \leq & 2\pi \\
+    %  \end{array}
+    %\right.
+  \end{eqnarray*}
+
+\taal{Pour la figure de gauche (voir Figure}{Voor de linker figuur (zie Figuur}~\ref{fig:OefBolkap2}) \taal{cette condition est remplie, mais pas pour la figure de droite}{is deze voorwaarde voldaan, voor de rechter figuur niet}.
+
+\end{itemize}
+
+\newpage
+
+\textbf{\cbl{\taal{Question 3~: Solutionnez le triangle sphérique}{Vraag 3~: Los de boldriehoek op}.}}
+
+\taal{Que connait-on dans le triangle sphérique}{Wat kennen we binnen de boldriehoek}~? $a$, $b$, $c$, $A$, $B$, $C$~?
+
+\taal{En fait, on ne parvient pas à transformer les coordonnées dans des données utilisables pour solutionner ce triangle sphérique. A première vue, ce problème ne semble donc pas résolvable}{Eigenlijk kunnen we de coördinaatgegevens niet meteen omzetten in bruikbare informatie om deze boldriehoek op te lossen. Op het eerste zicht lijkt dit vraagstuk dus niet oplosbaar}.
+
+\taal{Cependant, la transformation en données utiles fonctionne, si on combine 2 des points du problème posé avec (par exemple\footnote{on pourrait également choisir le Pôle Sud $P'$}) le Pôle Nord}{Dit lukt wél als men 2 van de punten van het vraagstuk zou combineren met (bijvoorbeeld\footnote{men zou eveneens de Zuidpool $P'$ kunnen kiezen}) de Noordpool} $P$.
+\taal{Les points $A$ et $B$ sont déjà reliés par un arc de grand cercle (comme décrit dans l'énoncé, en bleu sur la Figure}{De punten $A$ en $B$ zijn reeds verbonden met een grootcirkelboog (zoals beschreven in de opgave, in het blauw op Figuur}~\ref{fig:OefBolkap2pt}), \taal{et on impose que les points $A$ et $B$ soient reliés à leur tour avec le Pôle Nord à l'aide d'arcs de grand cercle (en rouge sur la Figure}{en we leggen op dat de punten $A$ en $B$ op hun beurt nu eveneens verbonden zijn met de Noordpool $P$ aan de hand van grootcirkelbogen (in het rood op Figuur}~\ref{fig:OefBolkap2pt}).
+
+  \begin{figure}[!ht]
+    \begin{center}
+      \scalebox{0.45}{\input{./FIGS/OefBolkap2posntriangle.pdf_t}}
+      \scalebox{0.85}{\input{./FIGS/OefBolkap3.pdf_t}}
+      \caption{\taal{le Pôle Nord $P$ est maintenant artificiellement impliqué dans le problème}{de Noordpool $P$ wordt nu artificieel betrokken bij het vraagstuk}}
+      \label{fig:OefBolkap2pt}
+    \end{center}
+  \end{figure}
+
+\taal{Le fait d'imposer que $A$ et $B$ soient reliés avec le Pôle Nord par des arcs de grand cercle, fait de sorte que ces arcs de cercles correspondent par définition aux cercles méridien des positions $A$ et $B$. Si on parvient à déterminer la distance entre les point $A$ (resp. $B$) et le Pôle Nord $P$, on connait le côté $b$ (resp. $a$) du nouveau triangle sphérique}{Het feit om op te leggen dat $A$ en $B$ met de Noordpool $P$ met grootcirkelbogen worden verbonden, maakt dat deze cirkelbogen per definitie met de meridiaancirkels van posities $A$ en $B$ overeenstemmen. Als we er in slagen om de afstand tussen punten $A$ (resp. $B$) en de Noordpool $P$ te bepalen, kennen we de zijde $b$ (resp. $a$) van de nieuwe boldriehoek}.
+
+\taal{Observons maintenant la définition de la latitude}{Bekijken we nu de definitie van de breedteligging} $\varphi$, \taal{alors nous savons que la latitude exprime la distance mesurée le long du méridien entre l'équateur et la position de l'observateur. Cela rend assez rapidement clair que le $b$ recherché (resp. $a$) ne peut qu'être le complément de cet angle}
+{dan weten we dat de breedteligging uitdrukt welke de langs de meridiaan gemeten afstand is tussen de evenaar en de positie van de waarnemer. Dan is het tamelijk snel duidelijk dat de gezochte $b$ (resp. $a$) niets anders kan zijn dan het complement van deze hoek}~:
+
+\begin{center}
+$ \displaystyle b = \frac{\pi}{2}-\varphi_A$  \taal{et}{en}  $ \displaystyle a = \frac{\pi}{2}-\varphi_B$
+\end{center}
+
+\taal{Observons maintenant la signification qu'a l'angle $C$ de ce (nouveau) triangle sphérique.\\ L'angle $C$ est en fait l'angle mutuel sous lequel on voit à partir du Pôle Nord plonger vers le Sud les méridiens du point $A$ et celui du point $B$. L'angle entre les méridiens pour un observateur au Pôle Nord, n'est autre que la différence en longitudes des points $A$ et $B$. Ceci est le cas, vu que la façon dont se présente l'angle au Pôle Nord, est également l'angle spatial entre les deux demi-plans qui sont constitués par le deux méridiens supérieurs, et donc on retrouve le même angle mutuel entre les traces de ces demi-plans dans le plan équatorial (voir Figure}{Bekijken we nu welke betekenis de hoek $C$ van deze (nieuwe) boldriehoek heeft.\\ Hoek $C$ is eigenlijk de onderlinge hoek waaronder men vanop de Noordpool de meridianen van punt $A$ en deze van punt $B$ naar het Zuiden ziet vertrekken. De hoek tussen meridianen voor een waarnemer aan de Noordpool, is niets anders dan het verschil in lengteliggingen van punten $A$ en $B$. Dit omdat deze hoek zoals op de Noordpool waargenomen, eveneens de ruimtelijke hoek is tussen de halfvlakken die door beide bovenmeridianen wordt gevormd, en dus ook de onderlinge hoek van de sporen van deze halfvlakken op het evenaarsvlak (zie Figuur}~\ref{fig:OefBolkap2dl}).
+
+
+  \begin{figure}[!ht]
+    \begin{center}
+      \scalebox{0.45}{\input{./FIGS/OefBolkap2deltalambda.pdf_t}}
+      \caption{\taal{signification de l'angle $C$ (mesuré à partir du Pôle (Nord))}{betekenis van de hoek $C$ (gemeten vanuit de (Noord)pool)}}
+      \label{fig:OefBolkap2dl}
+    \end{center}
+  \end{figure}
+
+\newpage
+\taal{Donc~:}{Dus~:}
+\begin{center}
+$C=\lambda_B-\lambda_A$
+\end{center}
+
+\taal{On voit donc que l'ajout a priori artificiel du Pôle Nord $P$ au problème posé, permet de traduire les coordonnées (sur base de leure définition) vers des éléments d'un triangle sphérique. Ceci permet d'effectuer des calculs supplémentaires en solutionnant le reste du triangle sphérique. On connaît à présent en effet 3 éléments du triangle sphérique ($a$, $b$ et $C$ dans la Figure}{We zien dus dat de a priori kunstmatige invoering van de Noordpool $P$ in het vraagstuk, toelaat om de coördinaatgegevens (op basis van hun definitie) te vertalen naar elementen van een boldriehoek. Dit laat toe om verdere berekeningen uit te voeren via het verder oplossen van deze boldriehoek. We kennen nu inderdaad 3 elementen van de boldriehoek ($a$, $b$ en $C$ in Figuur}~\ref{fig:OefBolkap2pt}), \taal{ce qui permet la résolution (complète) du triangle sphérique}{hetgeen het verder (volledig) oplossen van de boldriehoek toelaat}.
+
+\taal{Dans le problème posé, on a }{In ons vraagstuk geldt } $a=b=\degprint{90}-\degprint{50}=\degprint{40}$ \taal{et}{en} $C = \lambda_B - \lambda_A = \degprint{120}$ \footnote{\taal{de par la symétrie de l'énoncé, on aurait pu déterminer dans ce problème-ci que}{omwille van de symmetrie van de opgave, had men in dit specifieke vraagstuk ook kunnen achterhalen dat} $C = \degprint{360}/3 = \degprint{120}$ \taal{vu que les points $A$, $B$ et $C$ coupent le cercle parallèle en trois parties égales, mais pour le cas le plus général de trois positions aléatoires sur terre, ce raisonnement ne tiendrait plus la route (mais donc bien le raisonnement qui se base sur $\Delta\lambda$ qui est appliqué dans cet exercise)}{omdat de punten $A$, $B$ en $C$ de parallelcirkel keurig in drie gelijke stukken deelt, maar voor het meest algemene geval dat de drie aardposities een willekeurige ligging hebben, zal deze redenering niet meer opgaan (wél de redenering op basis van $\Delta \lambda$ zoals hier in de oefening gebruikt)}}
+ \begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+        \cos c   & = & \cos a \cos b + \sin a \sin b \cos C \\
+        \cos c   & = & \cos^2 \degprint{40} + \sin^2 \degprint{40} \cos \degprint{120} = \numprint{0.380236}\\
+        %\cos c & = & \numprint{0.380236}\\
+        c & = & \degprint{67.65169} = \dmsprint{67}{39}{06.1}\\
+      \end{array}
+  \end{eqnarray*}
+
+\taal{La solution alternative pour ce}{De alternatieve oplossing voor die} $\cos c$ \taal{est}{is}
+
+\begin{center}
+ $c = \degprint{292.34831} = \dmsprint{292}{20}{53.9}$
+\end{center}
+
+  \taal{mais cette deuxième solution ne tombe pas dans les conditions définissantes auxquelles un côté d'un triangle sphérique doit répondre (notamment}{maar deze tweede oplossing valt niet binnen de definiërende voorwaarden waar de zijde van van een boldriehoek aan moet voldoen (namelijk} $\leq \degprint{180}$)\footnote{\taal{ceci est tout de même une solution qui est mathématiquement correcte, mais il s'agit alors du chemin parcouru entre $A$ et $B$ en suivant l'arc de grand cercle le plus grand au lieu de l'arc le plus court (donc en suivant le grand cercle de $A$ vers $B$, mais dans l'autre sens)}{dit is wiskundig wél een correcte oplossing, maar is de weg gevolgd tussen $A$ en $B$ langs de langste grootcirkelboog in plaats van de kortste (dus mits het volgen van de grootcirkel van $A$ naar $B$, maar in de andere zin)}}, \taal{et peut donc être rejetée comme telle}{en mag bijgevolg zonder meer geschrapt worden}.
+
+  \taal{Ensuite, on peut appliquer la règle des sinus}{Vervolgens kan de sinus-regel worden toegepast}~:
+
+   \begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+        \displaystyle\frac{\sin A}{\sin a} & = & \displaystyle\frac{\sin C}{\sin c} \\ \\
+        \sin A & = & \displaystyle\frac{\sin C}{\sin c} \sin a = \frac{\sin \degprint{120} \sin \degprint{40}}{\sin \degprint{67.65169}} = \numprint{0.601878}\\  \\
+        %\sin A  & = & \frac{\sin \degprint{120} \sin \degprint{40}}{\sin \degprint{67.65169}} \\
+        %\sin A  & = & \numprint{0.601878} \\
+        A & = & \degprint{37.00450} = \dmsprint{37}{00}{16.2}\\
+      \end{array}
+  \end{eqnarray*}
+
+\newpage
+  \taal{La solution alternative pour ce}{De alternatieve oplossing voor die} $\sin A$ \taal{est}{is}
+
+  \begin{center}
+ $A = \degprint{142.99550} = \dmsprint{142}{59}{43.8}$
+\end{center}
+
+\taal{mais cette deuxième solution voudrait dire que l'arc de grand cercle se situe au Sud du cercle parallèle (voir Figure}{maar deze tweede oplossing zou betekenen dat de grootcirkelboog ten Zuiden van de parallelcirkel ligt (zie Figuur}~\ref{fig:OefBolkap2pt}) , \taal{ce qui est en contradiction avec des conclusions antérieures (voir \textit{Question 2}). On peut donc retenir comme telle la première solution trouvée}{hetgeen in tegenspraak is met eerdere conclusies (zie \textit{Vraag 2}). Men mag dus de eerst gevonden oplossing zonder meer weerhouden}.
+
+\taal{Pour des raisons évidentes de symétrie dans le problème posé, on peut écrire que}{Om evidente redenen van symmetrie in het gestelde vraagstuk, kan men stellen dat}
+
+  \begin{center}
+ $B = A = \degprint{37.00450} = \dmsprint{37}{00}{16.2}$
+\end{center}
+
+\taal{Le triangle sphérique de la Figure}{Zodoende is de boldriehoek van Figuur}~\ref{fig:OefBolkap2pt} \taal{est complètement résolu. Mais la question initiale était de résoudre le triangle sphérique de la Figure}{volledig opgelost. Maar eigenlijk was de vraag om de boldriehoek van Figuur}~\ref{fig:OefBolkap2} \taal{}{op te lossen}.
+
+\taal{Si on nomme les côtés dans le grand triangle sphérique (le triangle complet) comme étant}{Als we in de grote, volledige boldriehoek de zijden benoemen met} $a' = b' = c'$ \taal{et les angles par}{en de hoeken met} $A' = B' = C'$ \taal{(pour des raisons de symétrie de l'énoncé, ils sont en effet égaux les uns aux autres), nous trouvons}{(om redenen van symmetrie van de opgave, zijn ze inderdaad telkens aan elkaar gelijk), dan vinden we}
+   \begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+        a' & = & b' = c' = c \\
+        a' & = & \degprint{67.65169} = \dmsprint{67}{39}{06.1} \\
+      \end{array}
+  \end{eqnarray*}
+\taal{et}{en}
+   \begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+        A' & = & 2 . A \\
+        A' & = & \degprint{74.00900} = \dmsprint{74}{00}{32.4} \\
+      \end{array}
+  \end{eqnarray*}
+
+
+\textbf{\cbl{\taal{Question 4~: Calculez la distance (en km) le long du grand cercle entre $A$ et}{Vraag 4~: Bereken de afstand (in km) langsheen de grootcirkel tussen A en} $B$ \taal{(au niveau de la mer)}{(op zeeniveau)}.}}
+
+\taal{On connaît la définition du Mille Nautique, notamment}{Men kent de definitie van de Zeemijl, namelijk dat} $1$ NM $= \numprint{1.852} \kilo\meter$ \taal{et on sait que le Mille Nautique correspond à la distance mesurée (au niveau de la mer) le long d'un arc de grand cercle de}{en men weet dat de Zeemijl overeenstemt met de afstand gemeten (op zeeniveau) over een grootcirkelboog van} $1'$. \taal{Il suffit donc d'exprimer la distance}{Het volstaat dus om de afstand} $c$ \taal{du triangle sphérique en minutes d'arc, et on connaît la distance en NM}{van de boldriehoek uit de drukken in boogminuten, en men kent de afstand in NM}~:
+ \begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+        c & = & \degprint{67.65169} \\
+        c & = & \numprint{4059.101}' = \numprint{4059.101} NM \\
+        c & = & \numprint{7517.456} \kilo\meter \\
+      \end{array}
+  \end{eqnarray*}
+
+\taal{\newpage}{}
+
+\textbf{\cbl{\taal{Question 5~: Calculez azimut de départ et d'arrivée pour une navigation en grand cercle de $A$ vers}{Vraag 5~: Bereken vertrek- en aankomstazimut voor een grootcirkel-navigatie van $A$ naar} $B$.}}
+
+\taal{Pour cette question, il n'est plus nécessaire d'effectuer des grands calculs, mais les données du triangle sphérique doivent être interprétées correctement pour aboutir aux azimuts voulus}{Voor deze vraag, dienen geen grote berekeningen meer te gebeuren, maar moeten de gegevens van de boldriehoek correct worden geïnterpreteerd om te komen tot de gevraagde azimutten}.
+
+\taal{Un azimut est toujours défini à partir du Nord, et est \textbf{toujours} mesuré dans le sens indirect\footnote{= selon les aiguilles de l'horloge} jusqu'à la direction désirée. Un azimut décrit également toujours dans quelle direction pointe \textbf{l'avant} (proue, nez) de la plateforme en navigation}{Een azimut is steeds gedefinieerd vanaf het Noorden, en wordt \textbf{steeds} in onrechtstreekse\footnote{= volgens de wijzers van de klok} zin gemeten tot de gewenste richting. De azimut beschrijft eveneens steeds naar welke richting de \textbf{voorkant} (boeg, snuit, neus) van het navigerende platform wijst}.
+
+\taal{Vu que dans notre situation le (méridien du) point $B$ se situe à l'Est par rapport au (méridien du) point $A$ (voir Figure}{Aangezien in onze situatie (de meridiaan van) het punt $B$ Oostelijk ligt ten opzichte van (de meridiaan van) punt $A$ (zie Figuur}~\ref{fig:OefBolkap3ab}), \taal{l'azimut lors du départ de $A$ vers $B$ sera tout simplement égal à l'angle (déjà calculé) $A$ du triangle sphérique, et l'azimut à l'arrivée en $B$ sera égal à}{zal de azimut bij vertrek uit $A$ naar $B$ eenvoudigweg gelijk zijn aan de (reeds berekende) hoek $A$ van de boldriehoek, en zal de azimut bij aankomst in $B$ gelijk zijn aan} $\degprint{180} - B$.
+
+  \begin{figure}[!ht]
+    \begin{center}
+      \scalebox{1.1}{\input{./FIGS/OefBolkap3AtoB.pdf_t}}
+      \caption{\taal{interprétation des azimuts pour la navigation du point $A$ vers $B$}{interpretatie van azimutten voor navigatie van punt $A$ naar $B$}}
+      \label{fig:OefBolkap3ab}
+    \end{center}
+  \end{figure}
+
+\taal{Donc pour l'azimut au départ de}{Dus voor de vertrekazimut uit} $A$~:
+  \begin{center}
+ $A'_{\mbox{dep,A}} = A = \degprint{37.00450} = \dmsprint{37}{00}{16.2}$
+\end{center}
+
+\taal{et pour l'azimut d'arrivée en}{en voor de aankomstazimut in} $B$~:
+  \begin{center}
+ $A'_{\mbox{arr,B}} = \degprint{180} - B = \degprint{142.99550} = \dmsprint{142}{59}{43.8}$
+\end{center}
+
+\taal{Remarque~:\\ Cela saute tout de suite aux yeux que l'azimut de départ et d'arrivée ne sont pas du tout égaux. La navigation le long du grand cercle s'effectue le long d'une courbe, sans angles, ce qui implique que l'azimut n'évolue pas en créneaux ou avec des variations brusques, mais que celui-ci évolue bien de façon graduelle à partir de sa valeur initiale}{Opmerking~:\\ Het valt al meteen op dat vertrek- en aankomstazimut van deze navigatie helemaal niet gelijk zijn aan elkaar. De navigatie langsheen de grootcirkel gebeurt langsheen een kromme, zonder hoeken, hetgeen impliceert dat de azimut niet in trappen of met bruuske variaties evolueert tijdens de navigatie, maar dat deze wél gradueel evolueert van de beginwaarde} \degprint{37} \taal{vers sa valeur finale}{naar de eindwaarde} \degprint{143} \taal{}{toe}.
+
+\taal{}{\newpage}
+
+\textbf{\cbl{\taal{Question 6~: Calculez azimut de départ et d'arrivée pour une navigation en grand cercle de $B$ vers}{Vraag 6~: Bereken vertrek- en aankomstazimut voor een grootcirkel-navigatie van $B$ naar} $A$.}}
+
+\taal{En opposition avec la situation qui fût esquissée dans la Figure}{In tegenstelling tot de situatie die werd geschetst in Figuur}~\ref{fig:OefBolkap3ab}, \taal{l'avant de la plateforme en navigation pointe lors de son départ à partir de $B$ plutôt en direction Ouest, et les azimuts sont à interpréter comme sur la Figure}{wijst de voorkant van het navigerende platform bij vertrek uit $B$ nu eerder in Westelijke richting, en zijn de azimutten nu te interpreteren zoals aangeduid in Figuur}~\ref{fig:OefBolkap3ba}.
+
+  \begin{figure}[!ht]
+    \begin{center}
+      \scalebox{1.1}{\input{./FIGS/OefBolkap3BtoA.pdf_t}}
+      \caption{\taal{interprétation des azimuts pour une navigation du point $B$ vers $A$}{interpretatie van azimutten voor navigatie van punt $B$ naar $A$}}
+      \label{fig:OefBolkap3ba}
+    \end{center}
+  \end{figure}
+
+\taal{Donc pour l'azimut de départ de}{Dus voor de vertrekazimut uit} $B$~:
+  \begin{center}
+ $A'_{\mbox{dep,B}} = \degprint{360} - B = \degprint{322.99550} = \dmsprint{322}{59}{43.8}$
+\end{center}
+
+\taal{et pour l'azimut d'arrivée en}{en voor de aankomstazimut in} $A$~:
+  \begin{center}
+ $A'_{\mbox{arr,A}} = A + \degprint{180} = \degprint{217.00450} = \dmsprint{217}{00}{16.2}$
+\end{center}
+
+\taal{Remarque~:\\
+Si on juxtapose les solutions de la \textit{Question 5} et de la \textit{Question 6}, il est plus que clair qu'il est absolument \textbf{vital} de produire une esquisse du triangle sphérique qui donne un rendu de la réalité du problème, quant à la disposition mutuelle des coins du triangle sphérique.\\
+Ceci veut dire~: si (le méridien d')une position $A$ se situe à l'Ouest par rapport (au méridien de) la position $B$, on doit dessiner le triangle sphérique dans ce sens (et pas à l'envers). Sur une esquisse qui ne reflète pas la réalité, il est \textbf{impossible} de rédiger des conclusions correctes pour (par exemple) les azimuts. Il n'y a pourtant toujours qu'un azimut qui peut être le bon, et dans le monde de la navigation il n'y a pas de place pour beaucoup de créativité}{Opmerking~:\\
+Als men de oplossingen van de \textit{Vraag 5} en \textit{Vraag 6} naast elkaar zet, is het meer dan duidelijk dat het absoluut \textbf{vitaal} is om een waarheidsgetrouwe schets te maken van de boldriehoek in kwestie, voor wat betreft de onderlinge schikking van de hoeken van de boldriehoek.\\
+Dit wil zeggen~: indien (de meridiaan van) een positie $A$ zich Westelijk bevindt ten opzichte van (de meridiaan van) positie $B$, moet men de boldriehoek ook in die zin tekenen (en niet omgekeerd). Op een niet-waarheidsgetrouwe schets is het \textbf{onmogelijk} om (bijvoorbeeld) voor de azimutten juiste conclusies te trekken. Er is nochtans steeds maar één azimut die de juiste kan zijn, en in de wereld van de navigatie is er geen ruimte voor veel creativiteit}\dots
+
+
+\textbf{\cbl{\taal{Question 7~: Calculez la latitude la plus nordique qui est atteinte lors de la navigation en grand cercle entre $A$ et}{Vraag 7~: Bereken de meest Noordelijke breedteligging die wordt bereikt bij de grootcirkelnavigatie tussen $A$ en} $B$.}}
+
+\taal{Lors de la déterminaison de l'azimut de départ et d'arrivée pour la navigation en grand cercle de $A$ vers $B$ (voir \textit{Question 5}), nous avons remarqué que l'on commence à suivre un azimut de}{Bij de bepaling van vertrek- en aankomstazimut voor de grootcirkelnavigatie van $A$ naar $B$ (zie \textit{Vraag 5}) hebben we gezien dat er begonnen wordt met het volgen van een azimut van} \degprint{37}, \taal{pour ensuite le voir s'incrémenter jusqu'à un azimut final de}{om dan gradueel deze te zien toenemen tot een eindazimut van} \degprint{143}. \taal{On débute donc avec une navigation qui suit une direction entre le \textsc{N} et le \textsc{NE} ($1^{\mbox{er}}$ quadrant de la boussole) pour finir avec une navigation dans une direction entre le \textsc{SE} et le \textsc{S} ($2^{\mbox{ème}}$ quadrant).\\ Relativement parlant, on commence donc avec un déplacement vers le nord par rapport au point de départ, pour ensuite retourner vers le sud (relativement parlant) vers le point final (remarquez que les points de départ et d'arrivée se situent toujours encore à la même latitude dans cet énoncé)}{Er wordt dus begonnen met een navigatie die een richting volgt tussen het \textsc{N} en het \textsc{NO} ($1^e$ kwadrant van het kompas) om te eindigen met een navigatie in een richting ergens tussen \textsc{ZO} en \textsc{Z} ($2^e$ kwadrant).\\ Relatief gesproken beginnen we dus met ons Noordelijk te verplaatsen ten opzichte van de vertreklocatie, om nadien relatief gesproken opnieuw Zuidelijk te gaan richting eindpunt (merk op dat begin- en eindpunt van de opgave nog steeds op dezelfde breedteligging liggen)}.
+
+\taal{Ceci signifie qu'il doit exister un point en cours de route, où on cesse de naviguer vers le nord, et où on va recommencer à naviguer vers le sud. Ceci représente le point le plus nordique de la navigation en grand cercle. Ceci est la position en route, où nous nous déplaçons de façon tangente par rapport au cercle parallèle de l'endroit, en d'autres mots, l'azimut à cet endroit doit exactement être de}{Dit wil zeggen dat er ergens onderweg een punt moet zijn, waar we ophouden met Noordelijk te navigeren, en opnieuw gaan beginnen Zuidelijk te navigeren. Dit is het meest Noordelijke punt van de grootcirkelnavigatie. Dit is dé positie onderweg, waar we ons rakend voortbewegen ten opzichte van de parallelcirkel van de locatie, met andere woorden, de azimut in deze locatie dient exact} \degprint{90} (\taal{pile \textit{Est}}{pal \textit{Oost}}) \taal{}{te zijn}
+\footnote{\taal{lors d'une navigation dans le sens opposé, ceci sera plutôt un azimut de}{bij een navigatie in tegengestelde zin, zal dit eerder een azimut van}
+ \degprint{270} (
+ \taal{pile \textit{Ouest}, càd \textit{Est}}{pal \textit{West}, ttz \textit{Oost}}
+  $+ \degprint{180}$) \taal{}{zijn}} (\taal{voir Figure}{zie Figuur}~\ref{fig:OefBolkap3an}).
+
+  \begin{figure}[!ht]
+    \begin{center}
+      \scalebox{1.1}{\input{./FIGS/OefBolkap3AtoN.pdf_t}}
+      \caption{\taal{le point le plus nordique lors de la navigation du point $A$ vers le point $B$}{het meest Noordelijke punt bij navigatie van punt $A$ naar $B$}}
+      \label{fig:OefBolkap3an}
+    \end{center}
+ \end{figure}
+
+  \taal{L'emplacement exact de ce point le plus nordique peut être déterminé, en solutionnant un nouveau triangle sphérique. Ce triangle sphérique comprend les coins $A$, le point le plus nordique (qu'on appelera $N$) ainsi que le Pôle Nord $P$}  {De exacte ligging van dit meest Noordelijke punt kan achterhaald worden, mits het oplossen van een nieuwe boldriehoek. Deze boldriehoek heeft nu de hoekpunten $A$, het meest noordelijke punt (dat we $N$ zullen noemen) en de Noordpool $P$}.
+
+   \begin{figure}[!ht]
+    \begin{center}
+      \scalebox{1.1}{\input{./FIGS/OefBolkap3AtoN2.pdf_t}}
+      \caption{\taal{le point le plus nordique lors de la navigation du point $A$ vers le point $B$}{het meest Noordelijke punt bij navigatie van punt $A$ naar $B$}}
+      \label{fig:OefBolkap3an2}
+    \end{center}
+  \end{figure}
+
+  \taal{Dans ce nouveau triangle sphérique (voir Figure}{In deze nieuwe boldriehoek (zie Figuur}~\ref{fig:OefBolkap3an2}) \taal{on a}{geldt}
+ \begin{eqnarray*}
+      % \begin{array}[!ht]{rcl}
+        A_2 & = & A = \degprint{37.00450} = \dmsprint{37}{00}{16.2} \\
+        b_2 & = & b = \degprint{40} \\
+        B_2 & = & \degprint{180} - A'_{\text{N}} = \degprint{180} - \degprint{90} = \degprint{90}
+      % \end{array}
+ \end{eqnarray*}
+
+
+
+\taal{Remarque~: Vu la symétrie du problème posé, on pourrait statuer dans ce nouveau triangle sphérique que}{Opmerking~: Omwille van de symmetrie van het vraagstuk, zou men kunnen stellen dat in de nieuwe boldriehoek} $C_2 = \frac{C}{2}$, \taal{mais ceci ne serait pas valable pour un problème posé avec des points placés arbitrairement sur la Terre. Dans ce qui suit, vous sera présentée une méthode générale qui permet la solution dans tous les cas (non-symétriques)}{maar dit zal bij een vraagstuk met willekeurig geplaatste punten op Aarde niet geldig zijn. In hetgeen volgt, zal een algemene methode worden gevolgd, die in alle (niet-symmetrische) gevallen een oplossing toelaat}.
+
+  \taal{La règle des sinus permet d'écrire}{De sinus-regel laat toe om te stellen dat}
+   \begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+        \displaystyle\frac{\sin a_2}{\sin A_2} & = & \displaystyle\frac{\sin b_2}{\sin B_2} \\ \\
+        \sin a_2 & = & \displaystyle\frac{\sin b_2}{\sin B_2}. \sin A_2 = \frac{\sin \degprint{40}}{\sin \degprint{90}} .\sin \degprint{37.00450} = \sin \degprint{40} .\sin \degprint{37.00450} = \numprint{0.386880}\\ \\
+        %\sin a_2 & = & \frac{\sin \degprint{40}}{\sin \degprint{90}} \sin \degprint{37.00450} \\
+        %\sin a_2 & = & \sin \degprint{40} \sin \degprint{37.00450} \\
+        %\sin a_2 & = & \numprint{0.386880} \\
+        a_2 & = & \degprint{22.76048} = \dmsprint{22}{45}{37.7}\\
+      \end{array}
+  \end{eqnarray*}
+
+\taal{La solution alternative pour}{De alternatieve oplossing voor} $\sin a$ \taal{mène à}{leidt tot}
+
+  \begin{center}
+ $a_2 = \degprint{157.23952} = \dmsprint{157}{14}{22.3}$
+\end{center}
+
+\taal{mais ceci signifierait que le point recherché (vu du Pôle Nord) se situe au sud de l'équateur (vu que}{maar dat zou betekenen dat het gezochte punt (vanuit de Noordpool bekeken) ten Zuiden van de evenaar moet gezocht worden (aangezien} $a_2 > \degprint{90}$), \taal{ce qui n'est pas possible\footnote{en fait, cette solution est tout de même une solution mathématique valable, car cette solution mène à la latitude du point \textbf{le plus au sud} du même grand cercle (au cas où on poursuivrait la navigation au-delà du point $B$), vu que pour ce point-là la condition $B_2=\degprint{90}$ est également remplie}. On peut donc simplement conserver la première des deux solutions}{wat niet kan\footnote{eigenlijk is dit wél een juiste wiskundige oplossing voor het vraagstuk, want deze oplossing leidt tot de breedteligging van het meest \textbf{Zuidelijke} punt van dezelfde grootcirkel (als men deze navigatie voorbij punt $B$ zou blijven volgen), aangezien ook voor dit punt aan de voorwaarde $B_2=\degprint{90}$ is voldaan}. We mogen dus de eerst gevonden oplossing zonder meer weerhouden}.
+
+\taal{Le côté}{De zijde} $a_2$ \taal{mesure le long du méridien à quelle distance du Pôle Nord se situe le point le plus nordique. Si on désire connaître la distance de ce même point (le long du méridien) par rapport à l'équateur, il suffit de considérer la distance}{meet langsheen de meridiaan hoever het meest Noordelijke punt gelegen is vanaf de Noordpool. Als men wil weten hoever ditzelfde punt (langsheen de meridiaan) gelegen is vanaf de evenaar, volstaat het de afstand} $\varphi_{\text{N}} = \degprint{90} - a_2$ \taal{}{te beschouwen}.
+
+  \begin{center}
+ $\varphi_{\text{N}} = \degprint{90} - a_2 = \degprint{67.23952}$ N $= \dmsprint{67}{14}{22.3}$ N
+\end{center}
+
+\taal{Afin de déterminer la longitude (pour le problème le plus général, avec un placement arbitraire des positions sur Terre), on peut se servir de la formule des \textit{4 éléments consécutifs}}{Om (voor het meest algemene probleem, met willekeurig geplaatste posities op Aarde) de lengteligging te bepalen, kan de formule van de \textit{4 opeenvolgende elementen} gebruikt worden}~:
+  \begin{center}
+ $\cot b_2 \sin a_2 - \cot B_2 \sin C_2 = \cos a_2 \cos C_2$
+\end{center}
+
+\taal{dans laquelle}{waarbij} $a_2$, $b_2$ \taal{et}{en} $B_2$ \taal{sont connus. Cela ne semble pas être une expression explicite pour calculer l'inconnue}{gekend zijn. Het lijkt erop dat dit geen expliciete vergelijking is om de onbekende} $C_2$ \taal{, mais vu que}{te berekenen, maar aangezien} $B_2 = \degprint{90}$, \taal{un des termes tombera et cette équation se simplifiera}{zal één van de termen wegvallen en deze vergelijking zichzelf vereenvoudigen}~:
+   \begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+      %\cot b_2 \sin a_2 - \cot B_2 \sin C_2 & = & \cos a_2 \cos C_2 \\
+      \cot b_2 \sin a_2 - \cot \degprint{90} \sin C_2 & = & \cos a_2 \cos C_2 \\
+      \cot b_2 \sin a_2 - 0 . \sin C_2 & = & \cos a_2 \cos C_2 \\
+      \cot b_2 \sin a_2 & = & \cos a_2 \cos C_2 \\ \\
+      \cos C_2 & = & \displaystyle\frac{\cot b_2 \sin a_2}{\cos a_2} = \frac{\tan a_2}{\tan b_2} = \numprint{0.5}\\ \\
+%      \cos C_2 & = & \numprint{0.5} \\
+        C_2 & = & \degprint{60} \\
+      \end{array}
+  \end{eqnarray*}
+
+  \taal{La solution alternative pour}{De alternatieve oplossing voor} $\cos C_2$ \taal{n'a pas de sens dans ce cas-ci, et ne doit donc pas être considérée}{heeft in dit geval geen zin, en moet dus niet worden beschouwd}.
+
+\taal{Vu la symétrie de l'énoncé, il était a priori déjà trivial que ce résultat devait bien être}{Gezien de symmetrie van de opgave, was het a priori al vanzelfsprekend dat dit resultaat} $\frac{C}{2}$ \taal{, mais la méthode ci-dessus permet d'également calculer ceci pour un problème posé avec des positions aléatoires sur Terre}{moest zijn, maar bovenstaande methode laat toe om dit ook te berekenen voor een vraagstuk met willekeurige posities op Aarde}.
+\newpage
+
+\taal{Le}{De berekende} $C_2$ \taal{calculé donne un}{geeft een} $\Delta\lambda$ \taal{(du méridien) de la position la plus nordique par rapport au (méridien du) coin $A$ du triangle sphérique (voir Figure}{weer van de (meridiaan van de) meest Noordelijke positie ten opzichte van (de meridiaan van) het hoekpunt $A$ van de boldriehoek (zie Figuur}~\ref{fig:OefBolkap3an2}).
+\taal{Le point le plus nordique se situe à l'Est par rapport au coin $A$, ce qui nous fait conclure que ce}
+{Het meest Noordelijke punt bevindt zich Oostelijk ten opzichte van het hoekpunt $A$, hetgeen ertoe leidt dat deze} $\Delta\lambda$ \taal{doit être \textbf{additionné} à}{moet \textbf{opgeteld} worden bij} $\lambda_A$ (\taal{et pas soustrait}{en niet afgetrokken})~:
+ \begin{center}
+ $\lambda_{\mbox{N}} = \lambda_{\mbox{A}} + C_2 = \degprint{-120} + \degprint{60} = \degprint{-60} = \degprint{060} W $
+\end{center}
+(\taal{prettez attention au signe \textit{moins} pour}{let op het min-teken bij} $\lambda_{\mbox{A}}$, \taal{dû à la longitude à l'Ouest (de}{te wijten aan de Westelijke lengteligging (t.o.v.)} Greenwich)~!)
+
+\taal{Les coordonnées pour le point le plus nordique de la navigation en grand cercle entre $A$ et $B$ sont donc exactement}{De coördinaten van het meest Noordelijke punt van de grootcirkelnavigatie tussen $A$ en $B$ zijn dus exact}
+   \begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+      \varphi_{\mbox{N}} & = & \dmsprint{67}{14}{22.3} N \\
+      \lambda_{\mbox{N}} & = & \dmsprint{060}{00}{00.0} W \\
+      \end{array}
+  \end{eqnarray*}
+
+ \textbf{\cbl{\taal{Question 8~: Calculez la distance (en km) pour une navigation le long du cercle parallèle entre $A$ et}{Vraag 8~: Bereken de afstand (in km) voor een navigatie langsheen de parallelcirkel tussen A en} $B$ \taal{(au niveau de la mer)}{(op zeeniveau)}.}}
+
+\taal{Remarque importante est, que cette navigation ne se déroule déjà \textbf{sûrement pas} le long d'un arc de grand cercle. Le cercle sur lequel on se trouve (le cercle parallèle à la latitude}{Voorname opmerking is dat deze navigatie al \textbf{zeker niet} op de boog van een grootcirkel verloopt. De cirkel waarop we ons bevinden (de parallelcirkel op breedte} $\varphi = \degprint{50}$) \taal{ne trouve sûrement pas son centre au centre de la sphère, et a par ce fait un rayon inférieur à celui du grand cercle. La question est de déterminer ce rayon (inférieur)}{vindt zijn middelpunt al zeker niet in het middelpunt van de bol, en heeft daardoor een kleinere straal dan deze van een grootcirkel. De vraag is nu hoe men deze (kleinere) straal kan bepalen}.
+
+    \begin{figure}[!ht]
+    \begin{center}
+      %\scalebox{0.5}{\input{./REFSYSTEMS/FIGS/OefBolkap4.pdf_t}}
+      \scalebox{0.6}{\input{./FIGS/OefBolkap4vlak.pdf_t}}
+      \caption{\taal{dimension du cercle parallèle de $A$ et $B$}{afmeting van parallelcirkel van $A$ en $B$}~?}
+      \label{fig:OefBolkap4}
+    \end{center}
+  \end{figure}
+
+\newpage
+\taal{On peut déduire par la coupe de la sphère (représentée par le plan bleu sur la Figure}{Uit de snede doorheen de bol die door het blauwe vlak wordt voorgesteld op Figuur}~\ref{fig:OefBolkap4} \taal{) que}{, kan men afleiden dat}
+
+ \begin{center}
+ $\displaystyle\cos \varphi = \frac{R_{//}}{R_{\oplus}} = \frac{2 \pi R_{//}}{2 \pi R_{\oplus}}$
+\end{center}
+
+\taal{et la circonférence de la Terre}{en de omtrek van de Aarde}\footnote{$=2 \pi R_{\oplus}$} \taal{est de}{bedraagt} $\displaystyle\degprint{360} . \frac{\numprint{60}'}{\degprint{1}} . \frac{\numprint{1} NM}{\numprint{1}'} . \frac{\numprint{1.852} \kilo\meter}{\numprint{1} NM} = \numprint{40003.2} \kilo\meter$
+
+\taal{La part de l'arc du cercle parallèle qui est incluse entre les points $A$ et $B$, est directement exprimée par}{Het aandeel van de boog van de parallelcirkel dat tussen punt $A$ en $B$ ingesloten zit, wordt rechtstreeks uitgedrukt door} $\Delta\lambda$, \taal{donc la distance recherchée le long du cercle parallèle entre $A$ et $B$ est de}{dus de gezochte afstand langsheen de parallelcirkel tussen $A$ en $B$ bedraagt}
+   \begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+ & = & \displaystyle\frac{\Delta\lambda}{\degprint{360}} . 2 \pi R_{//} = \frac{\Delta\lambda}{\degprint{360}} . 2 \pi R_{\oplus} . \cos \varphi\\ \\
+      & = & \displaystyle\frac{\Delta\lambda}{\degprint{360}} . \numprint{40003.2} \kilo\meter . \cos \varphi_A = \numprint{8571.187} \kilo\meter \\
+    %  & = & \numprint{8571.187} \kilo\meter
+      \end{array}
+  \end{eqnarray*}
+
+\taal{ce qui est bien}{hetgeen (wel degelijk)} $\numprint{1053.731} \kilo\meter$ \taal{plus long que la distance (la plus courte) qui fût calculée (dans la \textit{Question 4})}{langer is dan de (korste) afstand die werd berekend (in \textit{Vraag 4})}.
+
+
+\textbf{\cbl{\taal{Question 9~: Quel pourcentage de la sphère est recouvert par la surface du triangle sphérique}{Vraag 9~: Welk percentage van de bol wordt bedekt door het oppervlak van de boldriehoek}~?}}
+
+\taal{Résoudre cette question d'une façon conventionelle géométrique, demanderait l'élaboration et la résolution d'une intégrale très complexe}{Deze vraag op een conventionele meetkundige manier oplossen, zou het opstellen en oplossen van een heel complexe integraal vragen}.
+\taal{Nous avons cependant vu une propriété utile de l'excès sphérique, qui exprimait}{We hebben echter een nuttige eigenschap van het sferisch exces gezien, dat stelde}~:
+
+ \begin{center}
+ $\displaystyle\frac{\epsilon}{4 \pi} = \frac{A + B + C - \pi}{4 \pi} = \frac{S_{\mbox{ABC}}}{S_{\mbox{\taal{sphère}{bol}}}}$
+\end{center}
+
+\taal{Vu le caractère de la formule\footnote{le résultat de la fraction mène à un rapport entre deux surfaces, donc le résultat est adimensionnel, sans unités}, il va de soi que \textbf{tous les angles} doivent être appliqués \textbf{en radians} pour mener à une solution sensée. On obtient (voir $A'$ dans la \textit{Question 3})}
+{Gezien het karakter van de formule\footnote{het resultaat van de breuk leidt tot een verhouding van twee oppervlaktes, dus het resultaat is adimensioneel, zonder eenheden}, spreekt het voor zich dat \textbf{alle hoeken in radialen} dienen te worden toegepast om tot een zinvolle oplossing te komen. We bekomen (zie $A'$ in \textit{Vraag 3})}~:
+   \begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+      A + B + C & = & 3 . A' = 3 . \degprint{74.00900} = \degprint{222.02701} \\
+      \epsilon & = & A + B + C - \degprint{180} = \degprint{42.02701} = \radprint{0.733510} \\ \\
+      \displaystyle\frac{\epsilon}{4 \pi} & = & \numprint{0.05837} = \numprint{5.837} \% \\
+      \displaystyle\frac{S_{ABC}}{S_{sphere}} & = & \numprint{5.837} \% \\
+      \end{array}
+  \end{eqnarray*}

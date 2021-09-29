@@ -1,0 +1,3 @@
+\select@language {french}
+\contentsline {section}{\numberline {0.1}Formules de base de la trigonom\IeC {\'e}trie sph\IeC {\'e}rique}{2}{section.0.1}
+\contentsline {section}{\numberline {0.2}Extension du formulaire}{3}{section.0.2}

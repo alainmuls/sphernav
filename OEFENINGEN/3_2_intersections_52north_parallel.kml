@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://earth.google.com/kml/2.2">
+  <Document>
+    <name>3.2 intersections parallel 52 north</name>
+    <description><![CDATA[intersections parallel 52 north]]></description>
+    <Style id="style1">
+      <IconStyle>
+        <Icon>
+          <href>//maps.google.com/mapfiles/ms/icons/green-dot.png</href>
+        </Icon>
+      </IconStyle>
+    </Style>
+    <Style id="style2">
+      <LineStyle>
+        <color>E60000FF</color>
+        <width>3</width>
+      </LineStyle>
+      <PolyStyle>
+        <color>A600CC33</color>
+        <fill>0</fill>
+        <outline>1</outline>
+      </PolyStyle>
+    </Style>
+    <Style id="style3">
+      <LineStyle>
+        <color>E60000FF</color>
+        <width>15</width>
+      </LineStyle>
+    </Style>
+        <Placemark>
+      <name>4a</name>
+      <description><![CDATA[intersectionpoint 4a]]></description>
+      <styleUrl>#style1</styleUrl>
+      <Point>
+        <coordinates>-0.510444,52,0.000000</coordinates>
+      </Point>
+    </Placemark>
+            <Placemark>
+      <name>4b</name>
+      <description><![CDATA[intersectionpoint 4a]]></description>
+      <styleUrl>#style1</styleUrl>
+      <Point>
+        <coordinates>-44.08047222,52,0.000000</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>

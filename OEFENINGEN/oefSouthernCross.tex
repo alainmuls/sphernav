@@ -1,0 +1,452 @@
+% -*- root: ../SpherNavExercisebook.tex -*-
+
+\section{\taal{Méthodes de construction sur la sphère céleste pour identifier le '\textit{pôle céleste sud}}{Afpassingsmethodes op de hemelsfeer om de \textit{zuidelijke hemelpool} te identificeren}}
+\label{SouthernCross}
+
+ \taal{Sur un site web où l’on retrouve quelques}{Op een website met wat navigatie} \textit{tips and tricks} \taal{dans le domaine de la navigation (voir}{(zie} https://teara.govt.nz/en/diagram/7486/navigating-by-the-southern-cross), \taal{trois méthodes sont décrites qui permettraient de trouver le pôle céleste sud dans le ciel de l’hémisphère sud (et permettant donc de trouver le sud)}{worden drie methodes beschreven die zouden toelaten om in de zuidelijke hemelsfeer de zuidelijke hemelpool te vinden (en dus ook het zuiden)}.\\
+ \taal{Les trois façons décrites sur le site web, sont montrées sur la Figure}{De drie op de website beschreven manieren, worden getoond op Figuur}~\vref{fig:MethodsSouthpole}.
+
+\begin{figure}[!ht]
+  \begin{center}
+    \includegraphics[width=1\textwidth]{./FIGS/MethodsSouthpole}
+%    \vspace{1cm} \scalebox{0.8}{\epsfbox{./TIME/FIGS/timezones}}
+    \caption{ref~: https://teara.govt.nz/en/diagram/7486/navigating-by-the-southern-cross}
+    \label{fig:MethodsSouthpole}
+  \end{center}
+\end{figure}
+
+% \cbl{\taal{But de cet exercice est de déterminer~:}{Doel van deze oefening is te bepalen~:}}
+% \begin{itemize}
+% \item \cbl{\taal{la justesse des méthode (est-ce qu’on atteint bien une approximation du pôle céleste sud~?)}{de juistheid van de methode (bereikt men wel degelijk een benadering van de Zuiderlijke hemelpool~?)}}
+% \item \cbl{\taal{laquelle des trois méthodes approche le mieux le pôle céleste~?}{welke van de drie methodes benadert het best de hemelpool~?}}
+% \end{itemize}
+%\\
+
+\taal{Les étoiles décrites dans le texte appartiennent aux constellations}{De in de tekst beschreven sterren behoren toe aan de constellaties} \textsc{Southern Cross} (\taal{nom scientifique}{wetenschappelijke naam} \textsc{Crux}), \textsc{Centaurus} (\taal{pour les étoiles appelées}{voor wat betreft de sterren die} \textsc{the Pointers}\footnote{\taal{leur nom décrit très bien le rôle que ces étoiles jouent pour trouver le pôle céleste du sud}{de naam beschrijft heel goed de rol die deze sterren spelen om de zuidelijke hemelpool te vinden}}\taal{) et}{ worden genoemd) en} \textsc{Eridanus} (\taal{pour l’étoile}{voor de ster} \textit{Achernar}).\\
+\taal{Chacune de ces constellation compte un nombre plus élevé d’étoiles, mais le Tableau}{Elk van deze constellaties telt een hoger aantal sterren, maar de Tabel}~\vref{tab:SouthernStars} \taal{ne reprend que les coordonnées des étoiles dont on a besoin dans le cadre de cette exercice-ci}{herneemt slechts de coördinaten van de sterren die nodig zijn in het kader van deze oefening}.
+
+\begin{table}[!h]
+  \begin{center}
+    \begin{tabular}[h]{ccc} \hline \rowcolor{black}
+      {\textcolor{white}{\taal{étoile}{ster}}} &
+      {\textcolor{white}{RA ($\alpha$)}} &
+      {\textcolor{white}{DEC ($\delta$)}} \\ 
+      \hline 
+      $\alpha$ Crux & $\hmsprint{12}{26}{35.94}$ & \dmsprint{-63}{05}{56.6} \\
+     $\gamma$ Crux & $\hmsprint{12}{31}{09.93}$ & \dmsprint{-57}{06}{45.2} \\ \hline
+       $\alpha$ Centauri & $\hmsprint{14}{39}{40.90}$ & \dmsprint{-60}{50}{06.5} \\ 
+      $\beta$ Centauri & $\hmsprint{14}{03}{49.40}$ & \dmsprint{-60}{22}{22.7} \\  \hline
+      Achernar Eridani & $\hmsprint{01}{37}{42.75}$ & \dmsprint{-57}{14}{12.0} \\ 
+      \hline
+    \end{tabular}
+    \caption{\taal{coordonnées uranographiques de différentes étoiles nécessaires}{uranografische coördinaten van de verschillende benodigde sterren}}
+    \label{tab:SouthernStars}
+  \end{center}
+\end{table}
+
+% Alpha Centauri
+% RA 14h 39m 40.90s
+% \dmsprint{-60}{50}{06.5}
+
+% Beta Centauri
+% RA 14h 03m 49.4
+% \dmsprint{-60}{22}{22.7}
+
+% Eridanus Achernar 
+% RA 01h37m42.75s
+% \dmsprint{-57}{14}{12.0}
+
+% ACrux 
+% RA 12h 26m 35.94s
+% \dmsprint{-63}{05}{56.6}
+
+% GaCrux
+% RA 12h 31m 09.93s
+% \dmsprint{-57}{06}{45.2}
+
+\taal{Remarque~: Il est tout de suite clair que les étoiles mentionnées appartiennent tous à l’hémisphère céleste sud, vu que toutes les valeurs de}{Opmerking~: Het valt onmiddellijk op dat alle vermelde sterren aan de zuidelijke hemelsfeer toebehoren, aangezien alle waarden van} $\delta_{\star}<\numprint{0}$ (\taal{au contraire des étoiles utilisées lors de l’exercice précédent, dans l’hémisphère nord}{in tegenstelling tot de sterren die in vorige oefening werden gebruikt, in het noordelijk halfrond}).
+
+\taal{La disposition mutuelle des étoiles de}{Welke de onderlinge schikking is tussen de sterren van} \textsc{Crux} \taal{et}{en} \textsc{Centaurus} \taal{est montrée sur la carte stellaire de la Figure}{is terug te vinden op de sterrenkaart van Figuur}~\vref{fig:CruxAndCentaurus}.\\
+\taal{La constellation de}{De constellatie} \textsc{Eridanus} \taal{vous est donné sur la Figure}{wordt u gegeven op Figuur}~\vref{fig:eridanus}.
+
+\taal{Attention~: sur une carte céleste de la sphère céleste du sud, le sens positif de l’\textit{ascension droite} est dans le sens anti-horlogique, en opposition avec ce qui était le cas pour l’hémisphère nord}{Let op~: op een sterrenkaart van de zuidelijke hemelsfeer is de positieve draaizin voor de \textit{rechte klimming} in tegenwijzerszin, en dit in tegenstelling tot wat bij het noordelijk halfrond het geval was}.
+
+\begin{figure}[!ht]
+  \begin{center}
+    \includegraphics[width=.8\textwidth]{./FIGS/crux}
+    \caption{\textsc{Crux} (\textsc{Acrux} \taal{et}{en} \textsc{Gacrux} \taal{font référence à}{verwijzen naar} (resp.) \textsc{$\alpha$ Crux} \taal{et}{en} \textsc{$\gamma$ Crux}) \taal{et}{en} \textsc{Centaurus} (\textsc{Rigil Kentaurus} \taal{et}{en} \textsc{Hadar} \taal{font référence à}{verwijzen naar} (resp.) \textsc{$\alpha$ Centauri} \taal{et}{en} \textsc{$\beta$ Centauri})}
+    \label{fig:CruxAndCentaurus}
+  \end{center}
+\end{figure}
+
+\begin{figure}[!ht]
+  \begin{center}
+    \includegraphics[width=.4\textwidth]{./FIGS/eridanus}
+    \caption{\taal{l’étoile}{de} \textsc{Achernar}\taal{ dans la constellation}{-ster in de} \textsc{Eridanus}\taal{}{-constellatie}}
+    \label{fig:eridanus}
+  \end{center}
+\end{figure}
+
+%\newpage 
+\textbf{\cbl{\taal{Question 1a~: Vérifiez la justesse des trois méthodes (est-ce qu’on atteint bien une approximation du pôle céleste sud~?)}{Vraag 1a~:  Kijk de juistheid van de drie methodes na (bereikt men wel degelijk een benadering van de zuidelijke hemelpool~?)}.}}
+
+\textbf{\cbl{\taal{Méthode 1~: prolongation de la ligne du sommet vers la base de}{Methode 1~: verlenging van de lijn van top naar basis van} \textsc{Crux}.}}
+
+\taal{La prolongation du segment entre les deux étoiles, est une répétition fidèle de la méthode qui était proposé dans l’exercice précédent (voir Figure}{De verlenging van het segment tussen twee sterren, is een getrouwe herhaling van de methode die in vorige oefening werd voorgesteld (zie Figuur}~\vref{fig:OefPolaris1}).
+
+\taal{On peut construire un triangle sphérique de base qui exprime la direction matérialisée par le couple d'étoiles}{We kunnen een boldriehoek bouwen die de richting materialiseert van het sterrenpaar} \emph{Dubhe-Merak}~: \taal{voir (triangle sphérique noir) sur la Figure}{zie (zwarte boldriehoek) op de Figuur}~\vref{fig:OefSouthernCross1}.
+
+\taal{Remarque~: On a choisi pour perspective des triangles sphériques représentés (voir Figure}{Opmerking~: Er is voor de voorgestelde boldriehoeken (zie Figuur}~\vref{fig:OefSouthernCross1}) \taal{celle qui voit l’indicatrice de direction à partir de l’espace inertiel en regardant vers la Terre. Ceci nous donne une ascension droite $\alpha$ qui est orientée positivement vers l’est, comme on l’on toujours fait à travers ce cours.}{gekozen voor een perspectief dat de richtingsindicatrix ziet vanuit de inertiële ruimte naar de Aarde kijkend. Dit levert een rechte klimming $\alpha$ die positief geöriënteerd is naar het oosten toe, zoals steeds in deze cursus werd beschouwd.} 
+
+\taal{Chaque extrapolation devient une variante de ce triangle sphérique de base, qui gonfle chaque fois un peu plus de taille}{Elke extrapolatie wordt een variante van deze basis-boldriehoek, die telkens een beetje aanzwelt qua grootte}.
+
+\begin{figure}[!ht]
+    \begin{center}
+      \scalebox{0.6}{\input{./FIGS/OefSouthernCross1.pdf_t}}
+      \caption{\taal{extrapolation à base des étoiles $\alpha$ et $\beta$ de}{extrapolatie op basis van de sterren $\alpha$ en $\gamma$ van} \textsc{Crux}}
+      \label{fig:OefSouthernCross1}
+    \end{center}
+  \end{figure}
+
+\taal{Le principe est de calculer les éléments $a_1$ et $B_1$ du triangle sphérique de base, permettant d'extrapoler le côté $a_1$ (en en prenant des multiples), et d'étudier en quelle mesure on se rapproche du pôle céleste (point P’). Ce dernier critère se traduit par l'étude de la valeur $b_{1,i}$ qui en resulte à chaque fois}
+{Het principe is om de elementen $a_1$ en $B_1$ van de basis-boldriehoek te berekenen, hetgeen  toelaat de zijde $a_1$ te extrapoleren (door er veelvouden van te nemen), en te bestuderen in welke mate men dichter bij de hemel-pool nadert (punt P’). Dit laatste criterium vertaalt zich in een studie van de waarde van de hier telkens uit resulterende zijde $b_{1,i}$}.
+
+%\newpage
+\taal{Calculons}{Berekenen we} $a_1$, \taal{la \textit{distance} entre les deux étoiles, mesurée sur la sphère céleste}{de \textit{afstand} tussen beide sterren, gemeten op de hemelsfeer}~:
+
+\taal{Application de la règle des cosinus}{Toepassing van de cosinus-regel}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+            \cos a_1 & = & \cos b_1 \cos c_1 + \sin b_1 \sin c_1 \cos A_1 = \numprint{0.994498} \\ \\
+\cbl{a_1} & \cbl{=} & \cbl{\degprint{6.01323} = \dmsprint{6}{00}{47.6}} \\
+      \end{array}
+  \end{eqnarray*}
+
+%\newpage
+  \taal{Application de la règle des cosinus}{Toepassing van de cosinus-regel}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+            \cos b_1 & = & \cos a_1 \cos c_1 + \sin a_1 \sin c_1 \cos B_1 \\ \\
+            \cos B_1 & = & \displaystyle\frac{\cos b_1 - \cos a_1 \cos c_1}{\sin a_1 \sin c_1} = \numprint{-0.99629}\\ \\
+\cbl{B_1} & \cbl{=} & \cbl{\degprint{175.0636} = \dmsprint{175}{03}{48.8}} \\
+      \end{array}
+  \end{eqnarray*}  
+
+\taal{Avec cette base, on peut désormais calculer pour chaque multiple de}{Met deze basis, kan men nu voor elk veelvoud van} $a_1$ (i.e. $a_{1,i} = i.a_1$) \taal{le côté}{de} $b_{1,i}$ \taal{qui en résulte}{berekenen die eruit voortvloeit}~: 
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+      c_{1,i} &=& c_1 \\
+      B_{1,i} &=& B_1 \\
+      a_{1,i} &=& i . a_1 \\ \\
+      \cos b_{1,i} &=& \cos a_{1,i} \cos c_{1,i} + \sin a_{1,i} \sin c_{1,i} \cos B_{1,i} = \cos (i.a_1) \cos c_1 + \sin (i.a_1) \sin c_1 \cos B_1 \\  \\
+      %\sin A_{1,i} &=& \displaystyle\frac{\sin B_{1,i} . \sin a_{1,i}}{\sin b_{1,i}} = \frac{\sin B_1 . \sin (i.a_1)}{\sin b_{1,i}} \\ 
+\cos A_{1,i} & = & \displaystyle\frac{\cos a_{1,i} - \cos b_{1,i} \cos c_{1,i}}{\sin b_{1,i} \sin c_{1,i}} =  \frac{\cos a_{1,i} - \cos b_{1,i} \cos c_1}{\sin b_{1,i} \sin c_1}\\
+      \end{array}
+  \end{eqnarray*}
+
+\taal{On obtient ce qui suit, dans le Tableau}{Men bekomt hetgeen volgt, in Tabel}~\ref{tab:Meth1_Overzicht}.
+
+\begin{table}[!h]
+  \begin{center}
+    \begin{tabular}[h]{cccccc} \hline \rowcolor{black}
+      {\textcolor{white}{$i$}} &
+      {\textcolor{white}{$a_{1,i}$}} &
+      {\textcolor{white}{$b_{1,i}$}} & {\textcolor{white}{$A_{1,i}$}} & {\textcolor{white}{$\delta_i=\degprint{90}-b_{1,i}$}} & {\textcolor{white}{$\alpha_i=\alpha_{\gamma}-A_{1,i}$}}\\ \hline 2 & $\degprint{12.0265}$ & $\degprint{159.0716}$ & $\degprint{2.8772}$ & $\degprint{-69.0716}$ & $\degprint{184.9142}=\hmsprint{12}{19}{39.4}$ \\3 & $\degprint{18.0397}$ & $\degprint{165.0134}$ & $\degprint{5.9148}$ & $\degprint{-75.0134}$ & $\degprint{181.8766}=\hmsprint{12}{07}{30.38}$ \\4 & $\degprint{24.0529}$ & $\degprint{170.8643}$ & $\degprint{12.7618}$ & $\degprint{-80.8643}$ & $\degprint{175.0296}=\hmsprint{11}{40}{07.1}$ \\ 5 & $\degprint{30.0662}$ & $\degprint{176.1805}$ & $\degprint{40.3299}$ & $\degprint{-86.1805}$ & $\degprint{147.4615}=\hmsprint{09}{49}{50.7}$\\ \cbl{\numprint{5.5}} & \cbl{$\degprint{33.0728}$} & \cbl{$\degprint{177.3071}$} & \cbl{$\degprint{91.8720}$} & \cbl{$\degprint{-87.3071}$} & \cbl{$\degprint{95.9194}=\hmsprint{06}{23}{40.6}$} \\6 & $\degprint{36.0794}$ & $\degprint{175.7595}$ & $\degprint{136.7377}$ & $\degprint{-85.7595}$ & $\degprint{51.0537}=\hmsprint{03}{24}{12.9}$ \\
+      \hline
+    \end{tabular}
+   \caption{\taal{calculs pour les différents multiples de $a_1$}{berekeningen voor de verschillende veelvouden van $a_1$}}
+    \label{tab:Meth1_Overzicht}
+  \end{center}
+\end{table}
+
+\taal{On voit donc qu'un ajout de}{Men stelt dus vast dat een toevoeging van} \numprint{4.5} \taal{fois la distance à la distance déjà existante entre les étoiles $\gamma$ et $\alpha$ de}{maal de afstand aan de reeds bestaande afstand tussen de sterren $\gamma$ en $\alpha$ van} \textsc{Centaurus} \taal{mène à une valeure maximale pour $b$, qui aboutit à}{een maximale waarde oplevert voor $b$, die op} \degprint{2.69} \taal{près au pôle sud céleste}{na uitmondt op de hemel-zuidpool}.\\
+\taal{C'est également en observant l'évolution des valeurs de}{Het is eveneens mits de evolutie van} $\alpha_i$ \taal{dans le tableau, qu'on voit que quelque chose de plus ou moins \emph{brutal} (voir évolution des valeurs de $A_i$ et $\alpha_i$) se passe autour de la cinquième/sixième extrapolation. On constate en effet un dépassement du pôle céleste par nos extrapolations (}{in de tabel te observeren, dat men ziet dat er zich rond de vijfde/zesde extrapolatie iets min of meer \emph{brutaal} (zie evolutie van waarden van $A_{1,i}$ en $\alpha_i$) voordoet. Men stelt inderdaad een effect van voorbijsteken van de hemel-pool vast ten gevolge van onze verdere extrapolaties (}\emph{overshoot}, \taal{en anglais) supplémentaires}{in het Engels)}.
+
+\taal{On a également calculé qu'on aboutit exactement au point céleste suivant, en extrapolant la distance existante de \numprint{4.5} fois}{We hebben eveneens berekend dat we exact in hetvolgende hemel-punt uitkomen, door de bestaande afstand \numprint{4.5} keer te extrapoleren}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+      \mbox{RA}_{\mbox{extra}} &=& \alpha_{\mbox{extra}} = \hmsprint{06}{23}{40.6}\\
+      \mbox{DEC}_{\mbox{extra}} &=& \delta_{\mbox{extra}} = -\dmsprint{87}{18}{24.4}
+      \end{array}
+  \end{eqnarray*}
+
+%\newpage 
+\textbf{\cbl{\taal{Méthode 2~: milieu entre une étoile}{Methode 2~: midden tussen een} \textsc{Pointer}\taal{et}{-ster en} \textsc{Achernar}.}}
+
+\taal{La méthode décrite demande l’utilisation de l’étoile la moins brillante parmis les}{De beschreven methode vraagt om de minst fel schijnende ster onder de} \textsc{Pointers}\taal{. Une brève recherche révèle qu’il s’agit de l’étoile}{ te gebruiken. Een korte opzoeking} (\textsc{Wikipedia}) \taal{}{onthult dat dit de ster} $\alpha$ \taal{de la constellation}{van de constellatie betreft}.
+
+\taal{Le problème posé est entièrement le même que dans la \textit{Question 4} de l'Exercice}{Dit vraagstuk is helemaal gelijklopend met wat werd gevraagd in \textit{Vraag 4} van Oefening}~\ref{section:BxlNY}. \taal{On construit donc le triangle sphérique qui correspond, en y inscrivant un deuxième triangle sphérique qui correspond au point à mi-chemin (voir Figure}{We bouwen dus de overeenstemmende boldriehoek op, en een tweede ingeschreven boldriehoek die overeenstemt met het halfweg-punt (zie Figuur}~\vref{fig:OefSouthernCross2}).
+
+\begin{figure}[!ht]
+    \begin{center}
+      \scalebox{0.6}{\input{./FIGS/OefSouthernCross2.pdf_t}}
+      \caption{\taal{recherche du milieu entre}{zoeken van midden tussen} $\alpha$ \textsc{Centauri} \taal{et}{en} \textsc{Achernar} \taal{sur la sphère céleste}{op de hemelsfeer}}
+      \label{fig:OefSouthernCross2}
+    \end{center}
+  \end{figure}
+\taal{Application de la règle des cosinus}{Toepassing van de cosinus-regel}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+            \cos a_2 & = & \cos b_2 \cos c_2 + \sin b_2 \sin c_2 \cos A_2 = \numprint{0.48016} \\ \\
+\cbl{a_2} & \cbl{=} & \cbl{\degprint{61.30416} = \dmsprint{61}{18}{15.0}} \\ \\
+\cbl{a_3} & \cbl{=} & \displaystyle\frac{a_2}{2} = \cbl{\degprint{30.65208} = \dmsprint{30}{39}{07.5}} 
+      \end{array}
+  \end{eqnarray*}
+
+  \taal{Application de la règle des cosinus}{Toepassing van de cosinus-regel}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+            \cos b_2 & = & \cos a_2 \cos c_2 + \sin a_2 \sin c_2 \cos B_2 \\ \\
+            \cos B_2 & = & \displaystyle\frac{\cos b_2 - \cos a_2 \cos c_2}{\sin a_2 \sin c_2} = \numprint{-0.98633}\\ \\
+\cbl{B_2} & \cbl{=} & \cbl{\degprint{170.5149} = \dmsprint{170}{30}{53.7}=B_3} \\
+      \end{array}
+  \end{eqnarray*}  
+
+\taal{Application de la règle des cosinus}{Toepassing van de cosinus-regel}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+            \cos b_3 & = & \cos a_3 \cos c_3 + \sin a_3 \sin c_3 \cos B_3 = \numprint{-0.99627} \\ \\
+\cbl{b_3} & \cbl{=} & \cbl{\degprint{175.0474} = \dmsprint{175}{02}{50.7}} \\
+\cbl{\delta_{\text{MidPt}}} & \cbl{=} & \degprint{90} - b_3 = \cbl{-\degprint{85.0474} = -\dmsprint{85}{02}{50.7}} 
+      \end{array}
+  \end{eqnarray*}
+
+  \taal{Application de la règle des cosinus}{Toepassing van de cosinus-regel}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+            \cos a_3 & = & \cos b_3 \cos c_3 + \sin b_3 \sin c_3 \cos A_3 \\ \\
+            \cos A_3 & = & \displaystyle\frac{\cos a_3 - \cos b_3 \cos c_3}{\sin b_3 \sin c_3} = \numprint{-0.23013}\\ \\
+\cbl{A_3} & \cbl{=} & \cbl{\degprint{103.3048} = \dmsprint{103}{18}{17.3}}\\
+\cbl{\alpha_{\text{MidPt}}} & \cbl{=} & \alpha_{\alpha \text{Centauri}} + A_3 = \cbl{\degprint{323.2252} = \hrprint{21.54835}=\hmsprint{21}{32}{54.1}}
+      \end{array}
+  \end{eqnarray*}  
+
+
+\textbf{\cbl{\taal{Méthode 3~: croisement de la ligne du sommet vers base de}{Methode 3~: kruising tussen de lijn van top naar basis van} \textsc{Crux} \taal{et de la ligne perpendiculaire au milieu des étoiles}{en de middelloodlijn van} \textsc{Pointers}.}}
+
+\taal{On doit de nouveau déterminer le milieu entre deux points sur la sphère céleste (voir Figure}{Hier moet opnieuw eerst het midden tussen twee punten op de hemelsfeer worden bepaald (zie Figuur}~\vref{fig:OefSouthernCross3}).
+
+\begin{figure}[!ht]
+    \begin{center}
+      \scalebox{0.8}{\input{./FIGS/OefSouthernCross3.pdf_t}}
+      \caption{\taal{recherche du point au milieu de $\alpha$ et $\beta$}{zoeken van midden tussen $\alpha$ en $\beta$} \textsc{Centauri} \taal{sur la sphère céleste}{op de hemelsfeer}}
+      \label{fig:OefSouthernCross3}
+    \end{center}
+  \end{figure}
+
+\taal{Application de la règle des cosinus}{Toepassing van de cosinus-regel}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+            \cos a_4 & = & \cos b_4 \cos c_4 + \sin b_4 \sin c_4 \cos A_4 = \numprint{0.997025} \\ \\
+\cbl{a_4} & \cbl{=} & \cbl{\degprint{4.420886} = \dmsprint{4}{25}{15.2}} \\
+\cbl{a_5} & \cbl{=} & \displaystyle\frac{a_4}{2} = \cbl{\degprint{2.210443} = \dmsprint{2}{12}{37.6}} 
+      \end{array}
+  \end{eqnarray*}
+
+  \taal{Application de la règle des cosinus}{Toepassing van de cosinus-regel}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+            \cos b_4 & = & \cos a_4 \cos c_4 + \sin a_4 \sin c_4 \cos B_4 \\ \\
+            \cos B_4 & = & \displaystyle\frac{\cos b_4 - \cos a_4 \cos c_4}{\sin a_4 \sin c_4} = \numprint{0.036237}\\ \\
+\cbl{B_4} & \cbl{=} & \cbl{\degprint{87.92333} = \dmsprint{87}{55}{24.0}=B_5} \\
+      \end{array}
+  \end{eqnarray*}  
+
+\taal{Application de la règle des cosinus}{Toepassing van de cosinus-regel}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+            \cos b_5 & = & \cos a_5 \cos c_5 + \sin a_5 \sin c_5 \cos B_5 = \numprint{-0.87189} \\ \\
+\cbl{b_5} & \cbl{=} & \cbl{\degprint{150.6791} = \dmsprint{150}{40}{44.6}} \\
+\cbl{\delta_{\text{MidPt}}} & \cbl{=} & \degprint{90} - b_5 = \cbl{-\degprint{60.6791} = -\dmsprint{60}{40}{44.6}} 
+      \end{array}
+  \end{eqnarray*}
+
+  \taal{Application de la règle des cosinus}{Toepassing van de cosinus-regel}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+            \cos a_5 & = & \cos b_5 \cos c_5 + \sin b_5 \sin c_5 \cos A_5 \\ \\
+            \cos A_5 & = & \displaystyle\frac{\cos a_5 - \cos b_5 \cos c_5}{\sin b_5 \sin c_5} = \numprint{0.996898}\\ \\
+\cbl{A_5} & \cbl{=} & \cbl{\degprint{4.514446} = \dmsprint{4}{30}{52.0}}\\
+\cbl{\alpha_{\text{MidPt}}} & \cbl{=} & \alpha_{\alpha \text{Centauri}} - A_5 = \cbl{\degprint{215.406} = \hrprint{14.3604}=\hmsprint{14}{21}{37.4}}
+      \end{array}
+  \end{eqnarray*} 
+
+\taal{Sur la Figure}{Op Figuur}~\vref{fig:OefSouthernCross3} \taal{la ligne en tirets rouge représente le ligne perpendiculaire au milieu entre}{stelt de rode streepjeslijn de middelloodlijn voor tussen} $\alpha$ \taal{et}{en} $\beta$ \textsc{Centauri}. \taal{Cette nouvelle direction sur la sphère céleste coupe le cercle horaire du point du milieu avec un angle}{Deze nieuwe richting op de hemelsfeer snijdt de uurcirkel van het middelpunt met een hoek} $D_5$. \taal{Il est nécessaire de déterminer cet angle pour calculer plus tard la position du point d’intersection}{Het is noodzakelijk om deze hoek te bepalen om later de positie van het snijpunt te berekenen}.
+
+    \taal{Application de la règle des cosinus}{Toepassing van de cosinus-regel}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+            \cos c_5 & = & \cos a_5 \cos b_5 + \sin a_5 \sin b_5 \cos C_5 \\ \\
+            \cos C_5 & = & \displaystyle\frac{\cos c_5 - \cos a_5 \cos b_5}{\sin a_5 \sin b_5} = \numprint{-0.10481}\\ \\
+\cbl{C_5} & \cbl{=} & \cbl{\degprint{96.01627} = \dmsprint{96}{00}{58.6}}\\
+\cbl{D_5} & \cbl{=} &  C_5 - \degprint{90} = \cbl{\degprint{6.01627} = \dmsprint{6}{00}{58.6}}
+      \end{array}
+  \end{eqnarray*} 
+
+\taal{Si on combine les informations des Figures}{Als we de informatie van Figuren}~\vref{fig:OefSouthernCross1} \taal{et}{en}~\vref{fig:OefSouthernCross3}\taal{, on obtient la situation comme représentée sur la Figure}{ combineren, vinden we de situatie zoals afgebeeld op Figuur}~\vref{fig:OefSouthernCross4}.
+
+\taal{On a maintenant deux endroits connus sur la sphère céleste, d’où on voit partir des directions orthodromes, avec des angles connus par rapport aux cercles horaires locaux. Ceci est exactement le même problème que dan}{We hebben nu twee gekende locaties op de hemelsfeer, van waaruit we orthodrome richtingen zien vertrekken, met gekende hoeken ten opzichte van de lokale uurcirkels. Dit is exact dezelfde probleemstelling als bij}~\vref{section:CrossOrthos}, \taal{sauf qu’on l’applique maintenant sur la sphère céleste au lieu de la surface terrestre}{alleen dat het nu toegepast is op de hemelsfeer, in plaats van op het aardoppervlak}.
+
+  \begin{figure}[!ht]
+    \begin{center}
+      \scalebox{0.8}{\input{./FIGS/OefSouthernCross4.pdf_t}}
+      \caption{\taal{les deux segments (en \crd{rouge}) dont on cherche l’intersection}{de twee segmenten (in het \crd{rood}) waar we het snijpunt van zoeken}}
+      \label{fig:OefSouthernCross4}
+    \end{center}
+  \end{figure}
+
+\taal{L’information des angles au départ ne semble pas exploitable sous cette forme-ci, mais si on étudie d’abord le triangle sphérique bleu de la Figure}{De hoekinformatie bij vertrek lijkt in deze vorm niet exploiteerbaar, maar indien eerst de blauwe boldriehoek van de Figuur}~\vref{fig:OefSouthernCross4}, \taal{cela peut potentiellement être mis en contexte d’une façon utile pour tout de même travailler avec les angles de départ}{kan dit wellicht op een zinvolle manier in contekst worden geplaatst om met de hoekinformatie bij vertrek wél aan de slag te kunnen}.
+
+\taal{Application de la règle des cosinus}{Toepassing van de cosinus-regel}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+            \cos a_6 & = & \cos b_6 \cos c_6 + \sin b_6 \sin c_6 \cos A_6 = \numprint{0.967773}\\
+\cbl{a_6} & \cbl{=} & \cbl{\degprint{14.58547} = \dmsprint{14}{35}{07.7}} \\
+      \end{array}
+  \end{eqnarray*}
+
+%\newpage
+%\taal{}{\newpage}
+\taal{Application de la règle des cosinus\footnote{Remarquez que l’application de la règle des sinus dans ce cas-ci aurait constitué une méthode plus risquée pour déterminer l’inconnue, vu que le résultat primaire de l’arc-sinus se serait trouvé dans le quadrant I, tandis que la règle des cosinus nous montre bien que le résultat correct se situe dans le quadrant II}}{Toepassing van de cosinus-regel\footnote{Merk op dat de toepassing van de sinus-regel in dit geval een meer riskante methode zou geweest zijn om de onbekende te bepalen, aangezien het primaire resultaat van de boogsinus zich in kwadrant I zou bevonden hebben, terwijl de cosinus-regel ons wel degelijk toont dat het correcte resultaat in kwadrant II ligt}}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+            \cos b_6 & = & \cos a_6 \cos c_6 + \sin a_6 \sin c_6 \cos B_6 \\ \\
+            \cos B_6 & = & \displaystyle\frac{\cos b_6 - \cos a_6 \cos c_6}{\sin a_6 \sin c_6} = \numprint{-0.43304}\\ \\
+\cbl{B_6} & \cbl{=} & \cbl{\degprint{115.6609} = \dmsprint{115}{39}{39.2}} \\
+      \end{array}
+  \end{eqnarray*}
+
+\taal{Application de la règle des cosinus}{Toepassing van de cosinus-regel}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+            \cos c_6 & = & \cos a_6 \cos b_6 + \sin a_6 \sin b_6 \cos C_6 \\ \\
+            \cos C_6 & = & \displaystyle\frac{\cos c_6 - \cos a_6 \cos b_6}{\sin a_6 \sin b_6} = \numprint{0.032866}\\ \\
+%\cos C & = & \numprint{0.633295} \\
+\cbl{C_6} & \cbl{=} & \cbl{\degprint{88.11656} = \dmsprint{88}{06}{59.6}} \\
+      \end{array}
+  \end{eqnarray*}
+
+\taal{Récapitulation sur les résultats obtenu pour le triangle sphérique de base}{Herneming van de voor de basis-boldriehoek bekomen resultaten}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+a_6 & = & \degprint{14.58547} = \dmsprint{14}{35}{07.7} \\
+B_6 & = &  \degprint{115.6609} = \dmsprint{115}{39}{39.2} \\
+C_6 & = &  \degprint{88.11656} = \dmsprint{88}{06}{59.6} 
+      \end{array}
+  \end{eqnarray*}
+
+\taal{On continue à construire sur le côté $a_6$ de la Figure}{We bouwen verder op de zijde $a_6$ van Figuur}~\vref{fig:OefSouthernCross4}, \taal{pour aller rechercher à partir de là le point d’intersection des deux segments rouges. Le triangle sphérique qui en résulte est représenté sur la Figure}{om van daaruit naar het snijpunt te zoeken tussen beide rode segmenten. Deze resulterende nieuwe boldriehoek is voorgesteld op Figuur}~\vref{fig:OefSouthernCross5}.
+  \begin{figure}[!ht]
+    \begin{center}
+      \scalebox{0.8}{\input{./FIGS/OefSouthernCross5.pdf_t}}
+      \caption{\taal{triangle sphérique permettant de caractériser le point d’intersection}{boldriehoek die het kenmerken van het snijpunt toelaat}}
+      \label{fig:OefSouthernCross5}
+    \end{center}
+  \end{figure}
+
+\taal{pour ce nouveau triangle sphérique}{voor deze nieuwe boldriehoek}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+a_7 & = &  a_6 = \degprint{14.58547} = \dmsprint{14}{35}{07.7} \\
+B_7 & = &  \degprint{360}-B_1- B_6 = \degprint{69.27555} =\dmsprint{69}{16}{32.0} \\
+C_7 & = &  \degprint{180}-D_5 - C_6 = \degprint{85.86717}=\dmsprint{85}{52}{01.8} 
+      \end{array}
+  \end{eqnarray*}
+
+\taal{Application de la formule des \emph{4 éléments consécutifs}}
+{Toepassing van de formule van de \emph{4 opeenvolgende elementen}}~:
+ \begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+%       \cot b_7 \sin a_7 - \cot B_7 \sin C_7 &=& \cos a_7 \cos C_7 \\ \\
+% \cot b_7 &=& \displaystyle\frac{\cos a_7 \cos C_7+\cot B_7 \sin C_7}{\sin a_7} \\ \\ 
+% \tan b_7 &=& \displaystyle\frac{\sin a_7}{\cos a_7 \cos C_7+\cot B_7 \sin C_7} = \numprint{0.563215}\\ \\
+% \cbl{b_7} &\cbl{=}& \cbl{\degprint{29.38885} = \dmsprint{29}{23}{19.9}} 
+      \cot c_7 \sin a_7 - \cot C_7 \sin B_7 &=& \cos a_7 \cos B_7 \\ \\
+\cot c_7 &=& \displaystyle\frac{\cos a_7 \cos B_7+\cot C_7 \sin B_7}{\sin a_7} \\ \\ 
+\tan c_7 &=& \displaystyle\frac{\sin a_7}{\cos a_7 \cos B_7+\cot C_7 \sin B_7} = \numprint{0.614128}\\ \\
+\cbl{c_7} &\cbl{=}& \cbl{\degprint{31.55525} = \dmsprint{31}{33}{18.9}} 
+      \end{array}
+  \end{eqnarray*}
+
+\taal{Avec les données qu’on vient de calculer, on peut construire un nouveau triangle sphérique, notamment (par exemple) le triangle de position qui relie}{Met de zonet berekende gegevens, kan er een nieuwe boldriehoek worden gebouwd, namelijk (bvb) de positiedriehoek die} $\gamma$ \textsc{Crux} \taal{au point d’intersection recherché (voir Figure}{met het gezochte snijpunt verbindt (zie Figuur}~\vref{fig:OefSouthernCross6}). \taal{Dans ce nouveau triangle}{In deze nieuwe driehoek geldt}~:
+\begin{figure}[!ht]
+    \begin{center}
+      \scalebox{1.0}{\input{./FIGS/OefSouthernCross6.pdf_t}}
+      \caption{\taal{dernier triangle sphérique, pour trouver les coordonnées demandés}{laatste boldriehoek, om de gevraagde coördinaten te vinden}}
+      \label{fig:OefSouthernCross6}
+    \end{center}
+  \end{figure}
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+a_8 & = &  c_7 = \degprint{31.55525} = \dmsprint{31}{33}{18.9} \\
+c_8 & = &  c_1 = \degprint{147.1126} =\dmsprint{147}{06}{45.2} \\
+B_8 & = &  B_1  = \degprint{175.0636} = \dmsprint{175}{03}{48.8}
+      \end{array}
+  \end{eqnarray*}
+\taal{Application de la règle des cosinus}{Toepassing van de cosinus-regel}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+            \cos b_8 & = & \cos a_8 \cos c_8 + \sin a_8 \sin c_8 \cos B_8 = \numprint{-0.99868}\\ \\
+\cbl{b_8} & \cbl{=} & \cbl{\degprint{177.0510} = \dmsprint{177}{03}{03.5}} \\
+      \end{array}
+  \end{eqnarray*}
+  \begin{center}
+\cbl{$\delta_{\mbox{Intersection}} = \degprint{90} - b_8 = -\dmsprint{87}{03}{03.5} =-\dmsprint{87}{03}{03.5}$}
+\end{center}
+\taal{Application de la règle des cosinus}{Toepassing van de cosinus-regel}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+            \cos a_8 & = & \cos b_8 \cos c_8 + \sin b_8 \sin c_8 \cos A_8 \\ \\
+            \cos A_8 & = & \displaystyle\frac{\cos a_8 - \cos b_8 \cos c_8}{\sin b_8 \sin c_8} = \numprint{0.48358}\\ \\
+\cbl{A_8} & \cbl{=} & \cbl{\degprint{61.0805} = \dmsprint{61}{04}{49.8}} \\
+      \end{array}
+  \end{eqnarray*}
+  \begin{center}
+\cbl{$\alpha_{\mbox{Intersection}} = \delta_{\gamma\mbox{\small{ Crux}}} - A_8 = +\dmsprint{126}{42}{39.1}=\hmsprint{08}{26}{50.6}$}
+\end{center}
+
+\taal{Remarque~: On aurait évidemment également pu travailler avec l’autre triangle de position, en prenant soin de d’abord déterminer $b_7$ (Figure }{Opmerking~: Men had natuurlijk evengoed met de andere positiedriehoek kunnen werken, mits dan eerst $b_7$ te bepalen (Figuur} ~\vref{fig:OefSouthernCross5}), \taal{en appliquant (par exemple) la règle des cosinus}{mits (bvb) toepassing van de cosinus-regel}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+            \cos b_7 & = & \cos a_7 \cos c_7 + \sin a_7 \sin c_7 \cos B_7 \\ \\
+\cbl{b_7} & \cbl{=} & \cbl{\degprint{29.38885} = \dmsprint{29}{23}{19.9}} \\
+      \end{array}
+  \end{eqnarray*}
+
+\taal{Ce faisant, on doit bien évidemment trouver exactement la même solution (\cbl{à faire éventuellement comme exercice supplémentaire})}{Op die tweede manier, moeten we uiteraard exact dezelfde oplossing vinden (\cbl{eventueel als bijkomende oefening te maken})}.
+
+
+\textbf{\cbl{\taal{Question 1b~: Laquelle des trois méthodes approche le mieux le pôle céleste}{Vraag ~1b:  Welke van de drie methodes benadert het best de hemelpool}~?}}
+
+\taal{La Méthode 1 donne une approximation du pôle céleste du sud jusqu’à}{Methode 1 benadert de zuidelijke hemelpool tot op} $\degprint{2.6929}$, \taal{suivi de près par la Méthode 3 jusqu’à}{van dichtbij gevolgd door Methode 3 die benadert tot op} $\degprint{2.949}$ \taal{et la Méthode 2 pour finir jusqu’à}{en Methode 2 die tenslotte benadert tot op} $\degprint{4.9526}$.
+
+
+\textbf{\cbl{\taal{Question 2~: Evaluez les différentes méthodes pour ce qui concerne les restrictions en latitude et/ou saisonnières qui sont liées à la construction imaginaire décrite sur la sphère celeste (du sud)}{Vraag 2~:  Evalueer de verschillende methodes voor wat betreft breedteligging- en/of seizoensgebonden beperkingen die verbonden zijn aan de beschreven denkbeeldige constructie op de (zuidelijke) hemelsfeer}~?}}
+
+% \taal{Pour ce faire, nou reprenons les critères consolidés dans}{Hierbij hernemen we de in}~\vref{section:polaris}\taal{, plus en particulier les critères repris dans}{ vastgestelde criteria, meer in het bijzonder de criteria hernomen in}~\vref{tab:zichtbaarheidsterren2}.
+
+\taal{Chacune des méthode utilise au moins une étoile avec un}{Elk van de methodes beroept zich tenminste op een ster met een} $\delta_{\star}$ \taal{autour des}{rond de} $\degprint{-57}$ \taal{comme étoile la plus pénalisante en ce qui concerne la visibilité (spatiale).\\ Cela veut dire que les trois méthodes auront plus ou moins les mêmes restrictions pour cette aspect de la visibilité. En ce qui concerne le visibilité saisonière, on devra peut-être affiner cela en une deuxième phase}{als meest penaliserende ster voor wat betreft de (ruimtelijke) zichtbaarheid.\\ Dit wil zeggen dat de drie methodes dan ook zowat dezelfde beperkingen gaan kennen voor dit aspect van de zichtbaarheid. Voor wat betreft de seizoensgebonden zichtbaarheid, moeten we dit misschien in een tweede fase verfijnen}.
+
+\taal{On applique les critères du Tableau}{We passen de criteria van de Tabel}~\vref{tab:zichtbaarheidsterren2} \taal{sur ce}{op deze} $\delta_{\star}=-\degprint{57}$ \taal{~:}{toe~:}
+
+\begin{table}[!h]
+  \begin{center}
+    \begin{tabular}[h]{|c|c|} \hline \rowcolor{black}
+        {\textcolor{white}{\taal{toujours}{steeds} $z_{\star}<\degprint{90}$}} & {\textcolor{white}{\taal{jamais}{nooit} $z_{\star}<\degprint{90}$}} \\ \hline  \crd{$\varphi>\degprint{90}-(-\degprint{57})=+\degprint{147}$} & \cgr{$\varphi>-\degprint{57}+\degprint{90}=+\degprint{33}$}  \\ \hline
+       \cgr{$\varphi<-\degprint{90}-(-\degprint{57})=-\degprint{33}$} &
+       \crd{$\varphi<-\degprint{57}-\degprint{90}=-\degprint{147}$}  \\ 
+      \hline
+    \end{tabular}
+    %\caption{\taal{aperçu de la visibilité d’une étoile (au-dessus de l’horizon) en fonction des latitudes}{overzicht van de zichtbaarheid van een ster (boven de horizon) in functie van de breedteligging}}
+    %\label{tab:zichtbaarheidsterren3}
+  \end{center}
+\end{table}
+\taal{Les critères indiqués en rouge n’ont pas de domaine réel, vu qu’ils se situent en dehors de la portée normale de}{De in het rood aangeduide bekomen criteria hebben geen reëel domein, aangezien ze buiten het normale bereik van} $\varphi$\taal{. On ne retient donc que les deux critères indiqués en vert}{ liggen. We houden dus enkel de twee groen aangeduide criteria over}.
+
+\cbl{\taal{Vu que seuls des observateurs dans l’hémisphère sud peuvent observer le pôle céleste sud, on peut conclure que l’utilisation des étoiles auxiliaires et possible en permanence pour des observateurs avec}{Aangezien enkel waarnemers in het zuidelijk halfrond de zuidelijke hemelpool kunnen waarnemen, kunnen we tot de conclusie komen dat het gebruik van de nodige hulpsterren permanent kan voor waarnemers met} $\varphi < -\degprint{33}$, \taal{que c’est possible temporairement (spatialement) pour des observateurs pour qui}{dat het (ruimtelijk) tijdelijk kan voor waarnemers voor wie} $ -\degprint{33} < \varphi < \degprint{0}$.}
+
+
+\taal{Ce dernier de façon optimale dans la période autour du \textsc{28 mars}}{Dit laatste dan nog op een optimale manier in de periode rond \textsc{28 Maart}} \taal{(notamment pour un}{(namelijk voor een} $\alpha_{\odot}$  \taal{avoisinant les}{in de buurt van} $\hrprint{12.5}-\hrprint{12}=\hrprint{0.5}$, \taal{c.à.d. à une fraction d’année de}{t.t.z. op een jaarfractie van} $\frac{0.5}{24}$ \taal{après la date du 21 mars}{na de datum van 21 Maart}).
+
+\end{document}
+\crd{ANTWOORD DIVERSIFIEREN IFV METHODE ?}

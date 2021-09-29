@@ -1,0 +1,23 @@
+\begin{picture}(0,0)%
+\includegraphics{OefSingular1.pdf}%
+\end{picture}%
+\setlength{\unitlength}{4144sp}%
+%
+\begingroup\makeatletter\ifx\SetFigFont\undefined%
+\gdef\SetFigFont#1#2#3#4#5{%
+  \reset@font\fontsize{#1}{#2pt}%
+  \fontfamily{#3}\fontseries{#4}\fontshape{#5}%
+  \selectfont}%
+\fi\endgroup%
+\begin{picture}(5679,3553)(4339,-5219)
+\put(5041,-2806){\makebox(0,0)[rb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}$b=\degprint{90}-\varphi_{\mbox{A}}=\degprint{106}$}%
+}}}}
+\put(9181,-2491){\makebox(0,0)[lb]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}$a=\degprint{90}-\varphi_{\mbox{B}}=\degprint{74}$}%
+}}}}
+\put(4456,-5146){\makebox(0,0)[b]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}\small{S $\degprint{16}$ , W $\degprint{059}$} }%
+}}}}
+\put(9946,-3886){\makebox(0,0)[b]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}\small{N $\degprint{16}$ , E $\degprint{121}$} }%
+}}}}
+\put(7336,-2536){\makebox(0,0)[b]{\smash{{\SetFigFont{12}{14.4}{\familydefault}{\mddefault}{\updefault}{\color[rgb]{0,0,0}$C=\Delta\lambda=\degprint{180}$}%
+}}}}
+\end{picture}%

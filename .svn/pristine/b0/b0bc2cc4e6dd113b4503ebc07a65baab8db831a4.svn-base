@@ -1,0 +1,825 @@
+% -*- root: SpherNavExerciseSlidesmaster.tex -*-
+
+\section{\taal{Indicateur de direction}{Richtingsindicatoren}}
+
+
+
+% \begin{frame}
+%   \frametitle{ \taal{La sphère céleste}{De hemelsfeer}}
+
+%   \begin{block}
+%     { \taal{Définition~: la sphère céleste}{Definitie~: de
+%         hemelsfeer}}
+
+%     \taal{est une sphère de rayon indéterminé et dont le centre est
+%       choisi en fonction du problème à traiter}{is de bol met
+%       onbepaalde straal waarvan het centrum wordt gekozen in functie
+%       van het te behandelen probleem}
+
+%   \end{block}
+
+%   \begin{itemize}
+%   \item \taal{la sphère céleste \cgr{héliocentrique},
+%       \cgr{géocentrique} \ldots{}}{de \cgr{geocentrische},
+%       \cgr{heliocentrische}, \ldots{} hemelsfeer}
+%   \item \taal{sert comme \cgr{indicateur de direction}}{dient als
+%       \cgr{richtingsindicator}}
+%   \item \taal{les indicateurs de directions les plus utilisés}{de
+%       meest gebruikte richtingsindicatoren}
+%     \begin{itemize}
+%     \item \visible<2->{\taal{les \cbl{coordonnées géographiques} astronomiques et
+%         géodésiques}{de astronomische en geodetische \cbl{geografische
+%           coördinaten}} \hfill{} $(\lambda',\varphi')$ \taal{et}{en}
+%       $(\lambda,\varphi)$}
+%     \item \visible<3->{\taal{les \cbl{coordonnées uranographiques}}{de
+%         \cbl{uranografische coördinaten}} \hfill{} $(\alpha,\delta)$}
+%     \item\visible<4->{\taal{les \cbl{coordonnées horizontales}}{de
+%         \cbl{horizontale coördinaten}} \hfill{} $(A',z)$}
+%     \item\visible<5->{\taal{les \cbl{coordonnées horaires}}{de
+%         \cbl{uurcoördinaten}} \hfill{} $(\LHA,\delta)$.}
+%     \end{itemize}
+%   \end{itemize}
+
+% \end{frame}
+
+% \begin{frame}
+%   \frametitle{ \taal{Définitions indicateurs de directions
+%       2D}{Definities 2D richtingsindicatoren}}
+
+%   \begin{itemize}
+%   \item \taal{Indicatrix de direction sphérique}{Sferisch
+%       richtingsindicator}
+
+%   \begin{block}
+%     { \taal{Définition~: un \crd{indicatrix de direction
+%           sphérique}}{Definitie~: een \crd{Sferisch
+%           richtingsindicator}}}
+
+%     \taal{un système de coordonnées dans lequel on peut indiquer la
+%       position d'un corps céleste ou exprimer le mouvement de ce
+%       corps}{is een coördinatensysteem in het welke men de richting of
+%       de verplaatsing van een hemellichaam kan uitdrukken}
+%   \end{block}
+
+% \item <2-> \taal{sphère céleste géocentrique \pointer{} \cgr{2
+%       directions principales}}{geocentrische hemelsfeer \pointer{}
+%     \cgr{2 hoofdrichtingen} onderscheiden}
+
+%   \begin{itemize}[<3->]
+%   \item \taal{\cbl{l'axe de rotation} ($PP'$), définit par la
+%       rotation diurne de la Terre}{de \cbl{rotatieas} (PP') bepaald
+%       door de dagelijkse rotatieas van de aarde}
+%   \item \taal{\cbl{la verticale} en relation directe avec les
+%       observations faites par un observateur}{de \cbl{verticaal}
+%       die rechtstreeks in verband staat met de metingen verricht door
+%       een waarnemer}
+%   \end{itemize}
+% \end{itemize}
+
+% \end{frame}
+
+
+
+
+% \begin{frame}
+%   \frametitle{\taal{Définitions indicateurs de directions
+%       2D}{Definities 2D richtingsindicatoren}}
+
+%   \begin{itemize}
+%   \item \taal{Définitions en rapport l'axe de rotation de la sphère
+%       céleste}{Definities in verband met de rotatieas van de hemelsfeer}
+
+%     \visible<2->{
+%       \begin{center}
+%         \scalebox{0.7}{\input{./REFSYSTEMS/FIGS/hemelsfeerrotatieas.pdf_t}}
+%       \end{center}
+%     }
+
+
+%   \end{itemize}
+
+
+% \end{frame}
+
+
+
+% \begin{frame}
+%   \frametitle{\taal{Définitions indicateurs de directions
+%       2D}{Definities 2D richtingsindicatoren}}
+
+%   \begin{itemize}
+%   \item \taal{Définitions se rapportant à la verticale}{Definities in verband met de verticaal}
+
+%     \visible<2->{
+%       \begin{center}
+%         \scalebox{0.7}{\input{./REFSYSTEMS/FIGS/hemelsfeervertikale.pdf_t}}
+%       \end{center}
+%     }
+
+
+%   \end{itemize}
+
+
+% \end{frame}
+
+
+
+% \begin{frame}
+%   \frametitle{\taal{Définitions indicateurs de directions
+%       2D}{Definities 2D richtingsindicatoren}}
+
+%   \begin{itemize}
+%   \item \taal{Définitions se rapportant à la verticale et à l'axe de
+%   rotation}{Definities in verband met de rotatieas en de verticaal}
+
+%     \visible<2->{
+%       \begin{center}
+%         \scalebox{0.6}{\input{./REFSYSTEMS/FIGS/hemelsfeerrotatievertikale.pdf_t}}
+%       \end{center}
+%     }
+
+
+%   \end{itemize}
+
+
+% \end{frame}
+
+
+
+
+
+
+% \begin{frame}
+%   \frametitle{\taal{Définitions indicateurs de directions
+%       2D}{Definities 2D richtingsindicatoren}}
+
+%   \begin{itemize}
+%   \item \taal{Les composantes d'un indicateur de direction}{De
+%       componenten van een sferische richtingsindicator}
+
+%     \visible<2->{
+%       \begin{center}
+%         \scalebox{1.5}{\input{./REFSYSTEMS/FIGS/sferischsysteem.pdf_t}}
+%       \end{center}
+%     }
+%   \end{itemize}
+% \end{frame}
+
+
+\subsection*{$\left( \lambda, \varphi \right)$}
+
+
+
+
+
+% \begin{frame}
+%   \frametitle{\taal{Définitions indicateurs de directions
+%       2D}{Definities 2D richtingsindicatoren}}
+
+%   \begin{itemize}
+%   \item \taal{L'indicateur de direction des coordonnées
+%       géographiques}{De richtingsindicator van de geografische
+%       coördinaten}
+
+%     \begin{itemize}[<+->]
+%     \item \taal{Composantes}{Componenten}
+
+%       \taal{ \begin{itemize}[<+->]
+%         \item le centre $A$ est le \cgr{géocentre $G_{\oplus}$}
+%         \item l'axe $a$ est \cgr{l'axe de rotation $PP'$} de la Terre,
+%           orienté positivement vers le pôle nord $P$
+%         \item le plan de référence $\beta$ est \cgr{le plan de
+%             l'équateur}
+%         \item le demi-plan origine $\alpha$ est \cgr{le plan méridien
+%             de \textsc{Greenwich}}. \aspol{Ce plan méridien est soit
+%             le plan méridien supérieur \cgr{astronomique}, soit le
+%             plan méridien supérieur \cgr{géodésique}}{
+%             %% NOT IN AS002
+%           }
+%         \item le sens de rotation est \cgr{le sens direct}.
+%         \end{itemize}
+%       }{ \begin{itemize}[<+->]
+%         \item het centrum $A$ is het \cgr{geocentrum $G_{\oplus}$}
+%         \item de as $a$ is \cgr{de rotatieas $PP'$} van de aarde,
+%           positief georiënteerd naar de noordpool $P$
+%         \item het referentievlak $\beta$ is \cgr{het vlak van de
+%             evenaar}
+%         \item het halve oorsprongsvlak $\alpha$ is \cgr{het
+%             bovenmeridiaanvlak van \textsc{Greenwich}}. \aspol{Volgens
+%             het weerhouden model van de aarde kiest men het
+%             \cgr{astronomisch} of \cgr{geodetisch} bovenmeridiaanvlak}
+%           {
+%             %% NIET IN AS002
+%           }
+%         \item de rotatiezin is \cgr{rechtstreeks}
+%         \end{itemize}
+%       }
+
+%     \end{itemize}
+
+%   \end{itemize}
+
+% \end{frame}
+
+
+
+% \begin{frame}
+%   \frametitle{\taal{Définitions indicateurs de directions
+%       2D}{Definities 2D richtingsindicatoren}}
+
+%   \begin{itemize}
+%   \item \taal{L'indicateur de direction des coordonnées
+%       géographiques}{De richtingsindicator van de geografische
+%       coördinaten}
+
+%     \begin{itemize}[<+->]
+%     \item \taal{coordonnées géographiques \aspol{géodésique}{
+%           %% NOT IN SSMW AS002
+%         }}{\aspol{geodetisch} {
+%           %% NOT IN SSMW AS002
+%         } geografische coördinaten}
+
+%       \setlength{\MiniPageLeft}{0.35\textwidth}
+%       \setlength{\MiniPageRight}{\textwidth}
+%       \addtolength{\MiniPageRight}{-\MiniPageLeft}
+%       \addtolength{\MiniPageRight}{-.1\textwidth{}}
+%       \begin{minipage}{\MiniPageLeft}
+%         \visible<2->{ \begin{center}
+%             \scalebox{0.35}{\input{./REFSYSTEMS/FIGS/geodgeografischecoord.pdf_t}}
+%           \end{center}
+%         }
+%       \end{minipage}%
+%       \begin{minipage}{\MiniPageRight}
+%         \taal{\begin{itemize}
+%           \item \cgr{la longitude \aspol{géodésique}{
+%                 %% NOT IN SSMW AS002
+%               } $\lambda'$} comptée sur l'équateur de \degprint{0} à
+%             \degprint{360} à partir du méridien origine de
+%             \textsc{Greenwich}. La longitude \aspol{géodésique}{
+%               %% NOT IN SSMW AS002
+%             } est comptée positivement dans le sens direct (vers
+%             l'Est), négativement dans le sens rétrograde (vers
+%             l'Ouest).
+%           \item \cgr{la latitude \aspol{géodésique}{
+%                 %% NOT IN SSMW AS002
+%               } $\varphi'$} comptée sur le méridien
+%             \aspol{géodésique}{
+%               %% NOT IN SSMW AS002
+%             } du lieu à partir de l'équateur positivement vers le pôle
+%             nord $P$ de \degprint{0} à \degprint{90}, négativement
+%             vers le pôle sud $P'$ de
+%             \degprint{0} à \degprint{-90} \\
+%             \hfill{} \cbl{colatitude~: $\theta = \degprint{90} -
+%               \varphi$}
+%           \end{itemize}}{
+
+%           \begin{itemize}
+%           \item \cgr{de \aspol{geodetisch} {
+%                 %% NOT IN SSMW AS002
+%               } lengte $\lambda$} gemeten op de evenaar vanaf de
+%             oorsprongsmeridiaan tot de bovenmeridiaan van het
+%             waarnemingsstation. Zij wordt positief geteld in de
+%             rechtstreekse zin (naar het oosten) en is begrepen tussen
+%             \degprint{0} tot \degprint{360}
+%           \item \cgr{de \aspol{geodetisch} {
+%                 %% NOT IN SSMW AS002
+%               } breedte $\varphi$} wordt gemeten op de bovenmeridiaan
+%             van het waarnemingsstation vanaf de evenaar volgens het
+%             kortste boogsegment. Zij is positief (van \degprint{0} tot
+%             \degprint{+90}) naar de noordpool toe en negatief in het
+%             zuidelijk halfrond (van
+%             \degprint{0} tot \degprint{-90}) \\
+%             \hfill{} \cbl{co-breedte~: $\theta = \degprint{90} -
+%               \varphi$}
+%           \end{itemize}
+%         }
+%       \end{minipage}%
+
+%     \end{itemize}
+
+%   \end{itemize}
+
+% \end{frame}
+
+
+\begin{frame}
+  \frametitle{\taal{Exercise triangle sphérique sur Terre}{Oefening
+      boldriehoek op Aarde}}
+
+  \begin{itemize}
+  \item \taal{\cbl{Données~:} trois coordonnées sur Terre (fascicule exercise 3.1),
+        notamment}{\cbl{Gegevens~:} drie coördinaten op Aarde (bundel oefening 3.1), namelijk}
+
+      \setlength{\MiniPageLeft}{0.5\textwidth}
+      \setlength{\MiniPageRight}{\textwidth}
+      \addtolength{\MiniPageRight}{-\MiniPageLeft}
+      \begin{minipage}{\MiniPageLeft}
+
+        \begin{itemize}
+  \item A~: $\varphi = \degprint{50}N$ , $\lambda = \degprint{120} W$
+  \item B~: $\varphi = \degprint{50}N$ , $\lambda = \degprint{000} E$
+  \item C~: $\varphi = \degprint{50}N$ , $\lambda = \degprint{120} E$
+  \end{itemize}
+
+
+      \end{minipage}%
+      \begin{minipage}{\MiniPageRight}
+      \only<1-2>{
+        \scalebox{0.25}{
+            \input{./FIGS/OefBolkap.pdf_t}}
+      }
+      \only<3->{
+        \scalebox{0.25}{
+            \input{./FIGS/OefBolkap2.pdf_t}}
+      }
+
+      \end{minipage}%
+
+  \item <2->\cbl{ \taal{Questions}{Vragen}}
+
+\only<2->{
+ \begin{itemize}
+  \item <2-> \taal{Peut-on en faire un triangle sphérique~? Quel aspect aura-t-il}{Kan men hiermee een boldriehoek construeren~? Hoe ziet deze eruit}~?
+  \end{itemize}
+}
+
+    \end{itemize}
+\end{frame}
+
+
+\begin{frame}
+  \frametitle{\taal{Exercise triangle sphérique sur Terre}{Oefening
+      boldriehoek op Aarde}}
+
+  \begin{itemize}
+  \item \taal{\cbl{Reflexion~:} pourquoi la version de droite, et non celle de gauche (2 raisons)}{\cbl{Bedenking~:} waarom de rechtse versie, en niet de linkse (2 redenen)}~?
+
+  \scalebox{0.35}{
+            \input{./FIGS/OefBolkap2wrong.pdf_t}}
+         \only<1>{   \scalebox{0.35}{
+            \input{./FIGS/OefBolkap2.pdf_t}}
+}
+\only<2>{   \scalebox{0.35}{
+            \input{./FIGS/OefBolkap2withcircle.pdf_t}}
+            }
+
+  \item <2>\cbl{\taal{Raisons}{Redenen}}
+
+\visible<2>{
+ \begin{itemize}
+  \item \taal{Conditions (définissantes) d'un triangle sphérique}{(Definiërende) voorwaarden van een boldriehoek}~:  $0 \leq A,B,C \leq \pi$
+
+  \item \taal{}{Redenering van definitie van een grootcirkel}.
+  \end{itemize}
+}
+
+    \end{itemize}
+\end{frame}
+
+
+\begin{frame}
+  \frametitle{\taal{Exercise triangle sphérique sur Terre}{Oefening
+      boldriehoek op Aarde}}
+
+  \begin{itemize}
+  \item \taal{\cbl{Données~:} trois coordonnées sur Terre,
+        notamment}{\cbl{Gegevens~:} drie coördinaten op Aarde, namelijk}
+
+      \setlength{\MiniPageLeft}{0.5\textwidth}
+      \setlength{\MiniPageRight}{\textwidth}
+      \addtolength{\MiniPageRight}{-\MiniPageLeft}
+      \begin{minipage}{\MiniPageLeft}
+
+        \begin{itemize}
+  \item A~: $\varphi = \degprint{50}N$ , $\lambda = \degprint{120} W$
+  \item B~: $\varphi = \degprint{50}N$ , $\lambda = \degprint{000} E$
+  \item C~: $\varphi = \degprint{50}N$ , $\lambda = \degprint{120} E$
+  \end{itemize}
+      \end{minipage}%%
+      \begin{minipage}{\MiniPageRight}
+ % \only<1>{
+        \scalebox{0.25}{
+            \input{./FIGS/OefBolkap2.pdf_t}}
+  %    }
+   %   \only<2->{
+    %    \scalebox{0.20}{
+     %       \input{./REFSYSTEMS/FIGS/OefBolkap2posntriangle.pdf_t}}
+      %      \scalebox{0.45}{
+   %         \input{./REFSYSTEMS/FIGS/OefBolkap3.pdf_t}}
+    %  }
+      \end{minipage}%
+ 
+  \item \cbl{ \taal{Questions}{Vragen}}
+
+ \begin{itemize}  
+  \item \taal{Solutionnez le triangle sphérique}{Los de boldriehoek op}.  
+
+
+  \end{itemize}
+
+    \end{itemize}
+\end{frame}
+
+
+
+\begin{frame}
+  \frametitle{\taal{Exercise triangle sphérique sur Terre}{Oefening
+      boldriehoek op Aarde}}
+
+ %\begin{itemize}
+  % \item \taal{\cbl{Données~:} trois coordonnées sur Terre,
+  %       notamment}{\cbl{Gegevens~:} drie coördinaten op Aarde, namelijk}
+
+      \setlength{\MiniPageLeft}{0.5\textwidth}
+      \setlength{\MiniPageRight}{\textwidth}
+      \addtolength{\MiniPageRight}{-\MiniPageLeft}
+      \begin{minipage}{\MiniPageLeft}
+    \scalebox{0.5}{
+            \input{./FIGS/OefBolkap3.pdf_t}}
+      \end{minipage}%%
+      \begin{minipage}{\MiniPageRight}
+        \scalebox{0.25}{
+            \input{./FIGS/OefBolkap2.pdf_t}}
+      \end{minipage}%
+
+\begin{itemize}
+  \item \only<1>{\cbl{\taal{Questions}{Vragen}}}\visible<2->{\taal{Solution triangle(s) sphérique(s)}{Oplossing boldriehoek(en)}}
+
+ \begin{itemize}
+  \item \only<1>{\taal{Solutionnez le triangle sphérique}{Los de boldriehoek op}.}\only<2->{\cbl{$C=\degprint{120}$}}
+\item \visible<3->{\cbl{$c=\degprint{67.65169}=\dmsprint{67}{39}{06.1}$} (\taal{ou}{of} $\degprint{292.34831}$ (cos))}
+\item \visible<4->{\cbl{$A=B=\degprint{37.00450}=\dmsprint{37}{00}{16.2}$} (\taal{ou}{of} $\degprint{142.99550}$ (sin))}
+  \end{itemize}
+
+ \begin{itemize}
+\item \visible<5->{\cbl{$a’=b’=c’=c=\degprint{67.65169}=\dmsprint{67}{39}{06.1}$}}
+\item \visible<6>{\cbl{$A’=B’=C’=2.A=\degprint{74.00900}=\dmsprint{74}{00}{32.1}$}}
+  \end{itemize}
+
+    \end{itemize}
+\end{frame}
+
+
+\begin{frame}
+  \frametitle{\taal{Exercise triangle sphérique sur Terre}{Oefening
+      boldriehoek op Aarde}}
+  % \begin{itemize}
+  % \item \taal{\cbl{Données~:} trois coordonnées sur Terre,
+  %       notamment}{\cbl{Gegevens~:} drie coördinaten op Aarde, namelijk}
+
+      \setlength{\MiniPageLeft}{0.5\textwidth}
+      \setlength{\MiniPageRight}{\textwidth}
+      \addtolength{\MiniPageRight}{-\MiniPageLeft}
+      \begin{minipage}{\MiniPageLeft}
+    \scalebox{0.5}{
+            \input{./FIGS/OefBolkap3.pdf_t}}
+      \end{minipage}%%
+      \begin{minipage}{\MiniPageRight}
+        \scalebox{0.25}{
+            \input{./FIGS/OefBolkap2.pdf_t}}
+      \end{minipage}%
+
+  \begin{itemize}
+  \item \cbl{ \taal{Questions}{Vragen}}
+
+ \begin{itemize}
+  \item \taal{Calculez la distance (en km) le long du grandcercle entre A et B}{Bereken de afstand (in km) langsheen de grootcirkel tussen A en B}.   \\ \cbl{\visible<2->{$c’=$\degprint{67.65169}}\visible<3->{$=$\numprint{4059.101}’}\visible<4->{$=$\numprint{4059.101} NM}\visible<5->{$=$\numprint{7517.456} \kilo\meter}}
+  % \item <6-> \taal{Calculez azimut de départ et d'arrivée pour une navigation de A vers B}{Bereken vertrek- en aankomstazimut voor een navigatie van A naar B}.
+  % \item <7-> \taal{Calculez azimut de départ et d'arrivée pour une navigation de B vers A}{Bereken vertrek- en aankomstazimut voor een navigatie van B naar A}.
+  % \item <4-> \taal{Calculez la distance pour une navigation le long du cercle parallèle}{Bereken de afstand voor een navigatie langsheen de parallelcirkel}.
+  % \item <5-> \taal{Quel pourcentage de la sphère est recouvert par la surface du triangle sphérique}{Welk percentage van de bol wordt bedekt door het oppervlak van de boldriehoek}~?
+  \end{itemize}
+
+    \end{itemize}
+\end{frame}
+
+
+\begin{frame}
+  \frametitle{\taal{Exercise triangle sphérique sur Terre}{Oefening
+      boldriehoek op Aarde}}
+  % \begin{itemize}
+  % \item \taal{\cbl{Données~:} trois coordonnées sur Terre,
+  %       notamment}{\cbl{Gegevens~:} drie coördinaten op Aarde, namelijk}
+
+      \setlength{\MiniPageLeft}{0.5\textwidth}
+      \setlength{\MiniPageRight}{\textwidth}
+      \addtolength{\MiniPageRight}{-\MiniPageLeft}
+      \begin{minipage}{\MiniPageLeft}
+      \only<1>{\scalebox{0.5}{
+            \input{./FIGS/OefBolkap3.pdf_t}}}\only<2-6>{\scalebox{0.5}{
+            \input{./FIGS/OefBolkap3AtoB.pdf_t}}}\visible<7->{\scalebox{0.5}{
+            \input{./FIGS/OefBolkap3BtoA.pdf_t}}}
+      \end{minipage}%%
+      \begin{minipage}{\MiniPageRight}
+        \scalebox{0.25}{
+            \input{./FIGS/OefBolkap2.pdf_t}}
+      \end{minipage}%
+
+  \begin{itemize}
+  \item \cbl{ \taal{Questions}{Vragen}}
+
+ \begin{itemize}
+  \item \taal{Calculez azimut de départ et d'arrivée pour une navigation de A vers B}{Bereken vertrek- en aankomstazimut voor een navigatie van A naar B}.\begin{center} \cbl{\visible<3->{$A’_{dep,A}=A=\degprint{37,00450}=\degprint{37}$} \visible<4->{\\$A’_{arr,B}=$}\visible<5->{$\degprint{180}-B=\degprint{142.99550}=\degprint{143}$}}\end{center}
+  \item <6-> \taal{Calculez azimut de départ et d'arrivée pour une navigation de B vers A}{Bereken vertrek- en aankomstazimut voor een navigatie van B naar A}.\begin{center} \cbl{\visible<8->{$A’_{dep,B}=\degprint{360}-B=\degprint{322.99550}=\degprint{323}$} \visible<9->{\\$A’_{arr,A}=$}\visible<10->{$A+\degprint{180}=\degprint{217.00450}=\degprint{217}$}}\end{center}
+  % \item <4-> \taal{Calculez la distance pour une navigation le long du cercle parallèle}{Bereken de afstand voor een navigatie langsheen de parallelcirkel}.
+  % \item <5-> \taal{Quel pourcentage de la sphère est recouvert par la surface du triangle sphérique}{Welk percentage van de bol wordt bedekt door het oppervlak van de boldriehoek}~?
+  \end{itemize}
+
+    \end{itemize}
+\end{frame}
+
+
+\begin{frame}
+  \frametitle{\taal{Exercise triangle sphérique sur Terre}{Oefening
+      boldriehoek op Aarde}}
+      \setlength{\MiniPageLeft}{0.5\textwidth}
+      \setlength{\MiniPageRight}{\textwidth}
+      \addtolength{\MiniPageRight}{-\MiniPageLeft}
+      \begin{minipage}{\MiniPageLeft}
+    \only<1>{\scalebox{0.5}{
+            \input{./FIGS/OefBolkap3.pdf_t}}}\visible<2->{\scalebox{0.5}{
+            \input{./FIGS/OefBolkap3AtoN.pdf_t}}}
+      \end{minipage}%%
+      \begin{minipage}{\MiniPageRight}
+        \scalebox{0.25}{
+            \input{./FIGS/OefBolkap2.pdf_t}}
+      \end{minipage}%
+  \begin{itemize}
+  \item \cbl{\taal{Questions}{Vragen}}
+ \begin{itemize}
+  \item \taal{Calculez la latitude la plus nordique qui est atteinte lors de la navigation le long du grandcercle entre A et B}{Bereken de meest Noordelijke breedteligging doe wordt bereikt bij de grootcirkelnavigatie tussen A en B}.  
+\begin{eqnarray*}
+%       \begin{array}[!ht]{rcl}
+ \visible<3->{A_2 & = & A = \degprint{37.00450} = \dmsprint{37}{00}{16.2} \\
+        b_2 & = & b = \degprint{40} \\
+        B_2 & = & \degprint{180} - A'_{\text{N}} = \degprint{180} - \degprint{90} = \degprint{90} \\}
+\visible<4->{a_2 & = & \degprint{22.76048} = \dmsprint{22}{45}{37.7} \\}
+\visible<5->{\varphi_{\text{N}} & = & \degprint{90} - a_2 = \degprint{67.23952} \text{N}= \dmsprint{67}{14}{22.3} \text{N}}
+ %      \end{array}
+ \end{eqnarray*}
+  \end{itemize}
+    \end{itemize}
+\end{frame} 
+
+
+
+\begin{frame}
+  \frametitle{\taal{Exercise triangle sphérique sur Terre}{Oefening
+      boldriehoek op Aarde}}
+
+
+      \setlength{\MiniPageLeft}{0.5\textwidth}
+      \setlength{\MiniPageRight}{\textwidth}
+      \addtolength{\MiniPageRight}{-\MiniPageLeft}      
+      \begin{minipage}{\MiniPageLeft}
+    \visible<2->{\scalebox{0.25}{
+            \input{./FIGS/OefBolkap4vlak.pdf_t}}}
+      \end{minipage}%%
+      \begin{minipage}{\MiniPageRight}
+        \scalebox{0.25}{
+            \input{./FIGS/OefBolkap2.pdf_t}}
+      \end{minipage}%
+
+
+ \begin{itemize}
+  \item \cbl{ \taal{Questions}{Vragen}}
+
+ \begin{itemize}
+  \item \taal{Calculez la distance pour une navigation le long du cercle parallèle}{Bereken de afstand voor een navigatie langsheen de parallelcirkel}.
+  \item <3-> \taal{Quel pourcentage de la sphère est recouvert par la surface du triangle sphérique}{Welk percentage van de bol wordt bedekt door het oppervlak van de boldriehoek}~?
+  \end{itemize}
+
+    \end{itemize}
+\end{frame}
+%\subsection*{$\left( \alpha, \delta \right)$}
+
+
+
+
+
+% \begin{frame}
+%   \frametitle{\taal{Définitions indicateurs de directions
+%       2D}{Definities 2D richtingsindicatoren}}
+
+%   \begin{itemize}
+%   \item \taal{L'indicateur de direction des coordonnées
+%       uranographiques}{De richtingsindicator van de uranografische
+%       coördinaten}
+
+%     \begin{itemize}[<+->]
+%     \item \taal{coordonnées uranographiques}{uranografische
+%         coördinaten}
+
+%       \setlength{\MiniPageLeft}{0.35\textwidth}
+%       \setlength{\MiniPageRight}{\textwidth}
+%       \addtolength{\MiniPageRight}{-\MiniPageLeft}
+%       \addtolength{\MiniPageRight}{-.1\textwidth{}}
+%       \begin{minipage}{\MiniPageLeft}
+%         \visible<2->{ \begin{center}
+%             \scalebox{0.35}{\input{./REFSYSTEMS/FIGS/uranografischecoord.pdf_t}}
+%           \end{center}
+%         }
+%       \end{minipage}%
+%       \begin{minipage}{\MiniPageRight}
+%         \taal{ \begin{itemize}
+%           \item \cgr{l'ascension droite $\alpha$} comptée sur
+%             l'équateur de \hrprint{0} à \hrprint{24} à partir du
+%             point vernal $\gamma$ dans le sens direct vers le cercle
+%             horaire
+%             de l'étoile. \\
+%             \hfill{} \cbl{Sideral Hour Angle~:$\SHA = \hrprint{24} -
+%               \alpha$}
+%           \item \cgr{la déclinaison $\delta$} mesurée suivant un arc
+%             de grand cercle sur le cercle horaire à partir de
+%             l'équateur vers l'étoile.  La déclinaison est positive
+%             vers le pôle nord $P$ (de \degprint{0} à \degprint{+90})
+%             et négative dans l'hémisphère sud (de \degprint{0} à
+%             \degprint{-90}) \\
+%             \hfill{} \cbl{distance polaire~: $\delta'=\degprint{90}
+%               - \delta$}
+%           \end{itemize} }{
+%           \begin{itemize}
+%           \item \cgr{de rechte klimming $\alpha$} gemeten op de
+%             evenaar vanaf het lenteequinox $\gamma$ in rechtstreekse
+%             zin tot de uurcirkel van de ster. De rechte klimming
+%             wordt meestal uitgedrukt in uren van
+%             \hrprint{0} tot \hrprint{24}. \\
+%             \hfill{} \cbl{Sideral Hour Angle~:$\SHA = \hrprint{24} -
+%               \alpha$}
+%           \item \cgr{de declinatie $\delta$} gemeten volgens het
+%             kortste boogsegment op de uurcirkel van de ster vanaf de
+%             evenaar. Zij is positief voor een ster in het noordelijk
+%             halfrond (van \degprint{0} tot \degprint{+90}) naar de
+%             noordpool toe en negatief in het zuidelijk halfrond
+%             (van \degprint{0} tot \degprint{-90}). \\
+%             \hfill{} \cbl{poolafstand $\delta'=\degprint{90} -
+%               \delta$}.
+%           \end{itemize} }
+%       \end{minipage}%
+
+%     \end{itemize}
+
+%   \end{itemize}
+
+% \end{frame}
+
+
+%\subsection*{$\left( \LHA, \delta \right)$}
+
+
+
+
+
+% \begin{frame}
+%   \frametitle{\taal{Définitions indicateurs de directions
+%       2D}{Definities 2D richtingsindicatoren}}
+
+%   \begin{itemize}
+%   \item \taal{L'indicateur de direction des coordonnées
+%       horaires}{De richtingsindicator van de uurcoördinaten}
+
+%     \begin{itemize}[<+->]
+%     \item \taal{coordonnées horaires}{uurcoördinaten}
+
+%       \setlength{\MiniPageLeft}{0.35\textwidth}
+%       \setlength{\MiniPageRight}{\textwidth}
+%       \addtolength{\MiniPageRight}{-\MiniPageLeft}
+%       \addtolength{\MiniPageRight}{-.1\textwidth{}}
+%       \begin{minipage}{\MiniPageLeft}
+%         \visible<2->{ \begin{center}
+%             \hspace*{-10mm}\scalebox{0.75}{\input{./REFSYSTEMS/FIGS/uurcoord.pdf_t}}
+%           \end{center}
+%         }
+%       \end{minipage}%
+%       \begin{minipage}{\MiniPageRight}
+%         \taal{ \begin{itemize}
+%           \item \cgr{l'angle horaire local ou \emph{Local Hour
+%                 Angle} (LHA)} compté sur l'équateur de \hrprint{0} à
+%             \hrprint{24} dans le sens rétrograde à partir du méridien
+%             supérieur du lieu vers le méridien supérieur de l'astre
+%             \hfill{} \cbl{GHA}
+%           \item \cgr{la déclinaison $\delta$} comptée sur le cercle
+%             horaire de l'astre de \degprint{0} à \degprint{+90} à
+%             partir de l'équateur positivement vers le pôle nord $P$,
+%             négativement dans l'hémisphère sud. \\
+%             \hfill{} \cbl{distance polaire $\delta'$ de \degprint{0} à
+%               \degprint{180}}
+%           \end{itemize} }{
+%           \begin{itemize}
+%           \item \cgr{de lokale uurhoek of \emph{Local Hour Angle}
+%               (LHA)} gemeten op de evenaar vanaf de bovenmeridiaan van
+%             het waarnemingsstation tot de uurcirkel van het
+%             hemellichaam in onrechtstreekse zin. De uurhoek wordt
+%             uitgedrukt in uren van \hrprint{0} tot \hrprint{24}
+%             \hfill{} \cbl{GHA}
+%           \item \cgr{de declinatie $\delta$} geteld op de uurhoek
+%             van het hemellichaam vanaf de evenaar volgens het kortste
+%             boogsegment. De declinatie wordt positief geteld in het
+%             noordelijke halfrond van \degprint{0} tot \degprint{+90}
+%             en negatief in het zuidelijk halfrond van \degprint{0} tot
+%             \degprint{-90}  \\
+%             \hfill{} \cbl{poolafstand \degprint{0} tot
+%               \degprint{-90}}
+%           \end{itemize} }
+%       \end{minipage}%
+
+%     \end{itemize}
+
+%   \end{itemize}
+
+% \end{frame}
+
+
+
+%\subsection*{$\left( A, h \right)$}
+
+
+
+
+% \begin{frame}
+%   \frametitle{\taal{Définitions indicateurs de directions
+%       2D}{Definities 2D richtingsindicatoren}}
+
+%   \begin{itemize}
+%   \item \taal{L'indicateur de direction des coordonnées
+%       horizontales}{De richtingsindicator van de horizontale coördinaten}
+
+%     \begin{itemize}[<+->]
+%     \item \taal{coordonnées horizontales}{horizontale coördinaten}
+
+%       \setlength{\MiniPageLeft}{0.35\textwidth}
+%       \setlength{\MiniPageRight}{\textwidth}
+%       \addtolength{\MiniPageRight}{-\MiniPageLeft}
+%       \addtolength{\MiniPageRight}{-.1\textwidth{}}
+%       \begin{minipage}{\MiniPageLeft}
+%         \visible<2->{ \begin{center} \hspace*{-10mm}\scalebox{0.75}{
+%               \input{./REFSYSTEMS/FIGS/horizontalecoord.pdf_t}}
+%           \end{center}
+%         }
+%       \end{minipage}%
+%       \begin{minipage}{\MiniPageRight}
+%         \taal{ \begin{itemize}
+%           \item \cgr{l'azimut $A'$ ou $A$} compté sur l'horizon
+%             (topocentrique ou géocentrique) de \degprint{0} à
+%             \degprint{360} dans le sens rétrograde à partir du
+%             méridien nord du lieu vers le cercle vertical de l'astre
+%           \item \cgr{la hauteur $h$} comptée sur le cercle vertical
+%             de l'astre de \degprint{0} à \degprint{+90} à partir de
+%             l'horizon géocentrique ($h_1$) ou topocentrique ($h_2$),
+%             positif au-dessus de l'horizon et négatif en dessous de
+%             celui-ci. \\
+%             \hfill{}\cbl{la distance zénithale $z =\degprint{90} - h$}
+%           \end{itemize} }{
+%           \begin{itemize}
+%           \item \cgr{het azimut $A'$ ou $A$} gemeten op de horizon
+%             (topocentrisch of geocentrisch) vanaf de noordelijke
+%             meridiaan in onrechtstreekse zin tot de verticaalcirkel
+%             van het hemellichaam. Het azimut wordt gemeten in
+%             onrechtstreekse zin en varieert van \degprint{0} tot
+%             \degprint{360}
+%           \item \cgr{de hoogtehoek $h$} gemeten op de
+%             verticaalcirkel van het hemellichaam vanaf de horizon
+%             volgens het kortste boogsegment. De hoogtehoek varieert
+%             van \degprint{0} tot \degprint{+90} voor een hemellichaam
+%             boven de horizon en van \degprint{0} tot \degprint{-90}
+%             voor een hemellichaam beneden de
+%             horizon. \\
+%             \hfill{}\cbl{zenitale afstand $z=\degprint{90} -
+%               h$} \end{itemize} }
+%       \end{minipage}%
+
+%     \end{itemize}
+
+%   \end{itemize}
+
+% \end{frame}
+
+
+
+%\subsection*{$\left( \Lambda, \Phi \right)$}
+
+
+
+
+
+%\subsection*{ \taal{triangle de position}{positiedriehoek}}
+
+
+% \begin{frame}
+%   \frametitle{\taal{Définitions indicateurs de directions
+%       2D}{Definities 2D richtingsindicatoren}}
+
+%   \begin{itemize}
+%   \item \taal{le triangle de position}{De positiedriehoek}
+%     \visible<2->{ \begin{center}
+%         \scalebox{0.8}{\input{./REFSYSTEMS/FIGS/positiedriehoek.pdf_t}}
+%       \end{center}
+%     }
+
+%     \visible<3->{$$ \mbox{LHA} + \alpha = \mbox{GST} + \lambda' \qquad
+%       \Rightarrow \qquad \lambda' = \alpha + \mbox{LHA} -
+%       \mbox{GST} $$}
+
+%   \end{itemize}
+
+% \end{frame}

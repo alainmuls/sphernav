@@ -1,0 +1,164 @@
+% -*- root: SpherNavFormulaire.tex -*-
+
+\documentclass[12pt,a4paper,twoside,a4paper]{book}
+
+\usepackage[dutch,french]{babel}
+\usepackage[dutch]{linguabe} %%
+\usepackage[dutch]{varioref} %
+% \usepackage[french]{linguabe} %%
+% \usepackage[french]{varioref}
+
+\newcommand{\cursusnummer}{Royal Military Academy--SE115/SC021 (\emph{\taal{Version}{Versie} 10/2020})} %
+\newcommand{\cursusauteur}{Peter Fardeau, Ir} %
+
+\usepackage{kmspackage} %
+\usepackage{hyphenationnl} %
+\usepackage[asssmw]{course} %
+
+\usepackage[dutch,tight]{minitoc} %
+%\usepackage[french,tight]{minitoc}
+
+\usepackage[utf8]{inputenc} %
+
+\usepackage{rotating} %
+\usepackage{parskip} %
+\setlength{\parskip}{6mm} %
+
+\usepackage{bookmark} %
+\usepackage{verbatimbox} %
+\usepackage{fancyvrb} %
+
+\usepackage[usenames,dvipsnames]{xcolor}
+
+\vrefwarning %
+
+\DeclareGraphicsExtensions{.pdf,.png,.eps,.jpg,.gif} %
+
+\graphicspath{ %
+  {./FIGS/}, %
+} %
+
+
+\hypersetup{
+    colorlinks,
+    linkcolor={red!50!black},
+    citecolor={blue!50!black},
+    urlcolor={blue!80!black}
+}
+\newpage
+\begin{document}
+
+
+
+%\include{./tablemaster}
+
+
+
+
+
+
+% \section{\taal{Formules de base de la trigonométrie sphérique}{Basisformules van de boldriehoeksmeetkunde}}
+% \label{section:BasisFormules}
+
+% \taal{Les formule de la trigonométrie sphérique du cours théorique sont repris ci-dessous. On ne démontre plus ici d’où proviennent ces formules de base (voir cours)}{Hieronder worden de formules van de boldriehoeksmeetkunde uit de theoretische cursus hernomen. Waar deze basisformules vandaan komen, wordt hier niet meer aangetoond (zie cursus)}.
+
+  \textbf{\taal{3 côtés et 1 angle}{3
+            zijden en 1 hoek}}
+    \begin{eqnarray*}
+      \cos a = \cos b \; \cos c + \sin b \; \sin c \; \cos A \\
+      \cos b = \cos c \; \cos a + \sin c \; \sin a \; \cos B \\
+      \cos c = \cos a \; \cos b + \sin a \; \sin b \; \cos C
+    \end{eqnarray*}
+
+  \textbf{\taal{3 angles et 1 côté}{3
+            hoeken en 1 zijde}}
+    \begin{eqnarray*}
+      \cos A = - \cos B \; \cos C + \sin B \; \sin C \; \cos a \\
+      \cos B = - \cos C \; \cos A + \sin C \; \sin A \; \cos b \\
+      \cos C = - \cos A \; \cos B + \sin A \; \sin B \; \cos c
+    \end{eqnarray*}
+%\newpage
+  \textbf{\taal{2 angles et 2 côtés}{2
+            hoeken en 2 zijden}}
+    \begin{eqnarray*}
+      \frac{\sin a}{\sin A} = \frac{\sin b}{\sin B} = \frac{\sin c}{\sin C}
+    \end{eqnarray*}
+
+  \textbf{\taal{4 éléments
+            consécutifs}{4 opeenvolgende elementen}}
+    \begin{eqnarray*}
+      \cot b \; \sin c - \cot B \; \sin A = \cos c \; \cos A \\
+      \cot c \; \sin b - \cot C \; \sin A = \cos b \; \cos A \\
+      \cot a \; \sin c - \cot A \; \sin B = \cos c \; \cos B \\
+      \cot c \; \sin a - \cot C \; \sin B = \cos a \; \cos B \\
+      \cot a \; \sin b - \cot A \; \sin C = \cos b \; \cos C \\
+      \cot b \; \sin a - \cot B \; \sin C = \cos a \; \cos C
+    \end{eqnarray*}
+
+\textbf{\taal{3 côtés et 2 angles}{3
+            zijden en 2 hoeken}}
+    \begin{eqnarray*}
+      \sin a \; \cos B = \sin c \; \cos b - \sin b \; \cos c \; \cos A \\
+      \sin a \; \cos C = \sin b \; \cos c - \sin c \; \cos b \; \cos A \\
+      \sin b \; \cos A = \sin c \; \cos a - \sin a \; \cos c \; \cos B \\
+      \sin b \; \cos C = \sin a \; \cos c - \sin c \; \cos a \; \cos B \\
+      \sin c \; \cos A = \sin b \; \cos a - \sin a \; \cos b \; \cos C \\
+      \sin c \; \cos B = \sin a \; \cos b - \sin b \; \cos a \; \cos C
+    \end{eqnarray*}
+
+  \textbf{\taal{3 angles et 2 côtés}{3
+            hoeken en 2 zijden}}
+    \begin{eqnarray*}
+      \sin A \; \cos b = \sin C \; \cos B + \sin B \; \cos C \; \cos a \\
+      \sin A \; \cos c = \sin B \; \cos C + \sin C \; \cos B \; \cos a \\
+      \sin B \; \cos a = \sin C \; \cos A + \sin A \; \cos C \; \cos b \\
+      \sin B \; \cos c = \sin A \; \cos C + \sin C \; \cos A \; \cos b \\
+      \sin C \; \cos a = \sin B \; \cos A + \sin A \; \cos B \; \cos c \\
+      \sin C \; \cos b = \sin A \; \cos B + \sin B \; \cos A \; \cos c
+    \end{eqnarray*}
+
+
+% \section{\taal{Extension du formulaire}{Uitbreiding van formularium}}
+% \label{section:ExtraFormules}
+
+
+%\begin{center}
+\textbf{\taal{Extension du formulaire~: 3 côtés et 2 angles}{Uitbreiding van formularium~: 3 zijden en 2 hoeken}}
+%\end{center}
+
+\begin{center}
+$\displaystyle\cos a = \frac{\cos b \cos c -  \sin b \sin c \cos B \cos C}{1 - \sin b \sin c \sin B \sin C}$
+\end{center}
+\begin{center}
+$\displaystyle\cos b = \frac{\cos a \cos c -  \sin a \sin c \cos A \cos C}{1 - \sin a \sin c \sin A \sin C}$
+\end{center}
+\begin{center}
+$\displaystyle\cos c = \frac{\cos a \cos b -  \sin a \sin b \cos A \cos B}{1 - \sin a \sin b \sin A \sin B}$
+\end{center}
+
+%   \begin{eqnarray*}
+%      \begin{array}[!ht]{rcl}
+% \cos a & = & \frac{\cos b \cos c -  \sin b \sin c \cos B \cos C}{1 - \sin b \sin c \sin B \sin C}  \\
+% \cos b & = & \frac{\cos a \cos c -  \sin a \sin c \cos A \cos C}{1 - \sin a \sin c \sin A \sin C}  \\
+% \cos c & = & \frac{\cos a \cos b -  \sin a \sin b \cos A \cos B}{1 - \sin a \sin b \sin A \sin B}  \\
+%      \end{array}
+%  \end{eqnarray*}
+
+% \begin{center}
+\textbf{\taal{Extension du formulaire~: 3 angles et 2 côtés}{Uitbreiding van formularium~: 3 hoeken en 2 zijden}}
+% \end{center}
+
+\begin{center}
+$\displaystyle\cos A = \frac{\sin B \sin C \cos b \cos c - \cos B \cos C}{1 - \sin B \sin C \sin b \sin c}$
+\end{center}
+\begin{center}
+$\displaystyle\cos B = \frac{\sin A \sin C \cos a \cos c - \cos A \cos C}{1 - \sin A \sin C \sin a \sin c}$
+\end{center}
+\begin{center}
+$\displaystyle\cos C = \frac{\sin A \sin B \cos a \cos b - \cos A \cos B}{1 - \sin A \sin B \sin a \sin b}$
+\end{center}
+
+
+
+
+\end{document}

@@ -1,0 +1,354 @@
+% -*- root: ../SpherNavExercisebook.tex -*-
+
+\section{\taal{Point de rencontre entre deux navigations orthodromes}{Ontmoetingspunt tussen twee orthodrome navigaties}}
+\label{section:CrossOrthos}
+
+% \taal{Deux navigations orthodromes (à une vitesse constante de}{ Twee orthodrome navigaties (aan een constante snelheid van} 30 \taal{\textsc{noeuds}) sont entamées simultanément, notamment}{\textsc{knopen}) worden tegelijk opgestart, namelijk}
+
+% \taal{une première avec un azimut de départ de}{een eerste met een vertrekazimut van} \degprint{212} \taal{à partir de}{vanaf} \textsc{Lagos (Nigeria)} \taal{(port), donné par le coordonnées}{(haven), gegeven door coördinaten}
+% \begin{center}
+%  $\hdmsprint{N}{06}{23}{26}$ , $\hdmsprint{E}{003}{24}{15}$
+% \end{center}
+% \taal{une deuxième avec un azimut de départ de}{een tweede met een vertrekazimut van} \degprint{057} \taal{à partir de}{vanaf} \textsc{Punta del Este (Uruguay) }\taal{(port), donné par les coordonnées}{(haven), gegeven door coördinaten}
+% \begin{center}
+%  $\hdmsprint{S}{35}{00}{04}$ , $\hdmsprint{W}{054}{56}{05}$
+% \end{center}
+
+\taal{Deux navigations orthodromes (à une vitesse constante de}{ Twee orthodrome navigaties (aan een constante snelheid van} 30 \taal{\textsc{noeuds}) sont entamées simultanément, notamment}{\textsc{knopen}) worden tegelijk opgestart, namelijk}
+
+\taal{une première avec un azimut de départ de}{een eerste met een vertrekazimut van} \degprint{194.73} \taal{à partir de}{vanaf} \textsc{Karachi (Pakistan)} \taal{(port), donné par le coordonnées}{(haven), gegeven door coördinaten}
+\begin{center}
+ $\hdmsprint{N}{24}{47}{26}$ , $\hdmsprint{E}{066}{59}{05}$
+\end{center}
+%\newpage 
+\taal{une deuxième avec un azimut de départ de}{een tweede met een vertrekazimut van} \degprint{266.06} \taal{à partir de}{vanaf} \textsc{Perth (Western Australia) }\taal{(port), donné par les coordonnées}{(haven), gegeven door coördinaten}
+\begin{center}
+ $\hdmsprint{S}{32}{03}{16}$ , $\hdmsprint{E}{115}{44}{02}$
+\end{center}
+
+%\newpage 
+\textbf{\cbl{\taal{Question 1~: Calculez les coordonnées géographiques de l’endroit où le deux navigations se croisent}{Vraag 1~: Bereken de geografische coördinaten van de plaats waar beide navigaties elkaar kruisen}.}}
+
+\taal{La Figure}{De Figuur}~\vref{fig:OefCrossOrthos1} \taal{est une représentation du problème posé. On recherche l’intersection entre les deux navigations orthodromes (lignes en tirets bleus sur la figure).}{is een voorstelling van het gestelde probleem. Het snijpunt tussen beide orthodrome navigaties (blauwe streepjeslijnen op de figuur) wordt gezocht.}
+\begin{figure}[!ht]
+    \begin{center}
+      \scalebox{1.0}{\input{./FIGS/OefCrossOrthos1.pdf_t}}
+      \caption{\taal{situation de l’énoncé}{situatie van de opgave}}
+      \label{fig:OefCrossOrthos1}
+    \end{center}
+  \end{figure}
+
+\taal{L’information d’azimut au départ ne semble pas exploitable sous cette forme-ci, mais si on étudie d’abord le triangle sphérique \textit{Pôle Nord}}{De azimut-informatie bij vertrek lijkt in deze vorm niet exploiteerbaar, maar indien eerst de boldriehoek \textit{Noordpool}-}\textit{Karachi-Perth}\taal{ (voir Figure}{ wordt bestudeerd (zie Figuur}~\vref{fig:OefCrossOrthos2}), \taal{cela peut potentiellement être mis en contexte d’une façon utile pour tout de même travailler avec les azimuts de départ}{kan dit wellicht op een zinvolle manier in contekst worden geplaatst om met de vertrekazimutten wél aan de slag te kunnen}.
+\begin{figure}[!ht]
+    \begin{center}
+      \scalebox{1.0}{\input{./FIGS/OefCrossOrthos2.pdf_t}}
+      \caption{\taal{partir de la résolution de triangle sphérique de base entre les deux endroits}{vertrekken vanaf de oplossing van de basis-boldriehoek tussen beide plaatsen}}
+      \label{fig:OefCrossOrthos2}
+    \end{center}
+  \end{figure}
+
+\taal{Application de la règle des cosinus}{Toepassing van de cosinus-regel}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+            \cos a_1 & = & \cos b_1 \cos c_1 + \sin b_1 \sin c_1 \cos A_1 \\
+\cos a_1 & = & \numprint{0.284801} \\
+\cbl{a_1} & \cbl{=} & \cbl{\degprint{73.4530} = \dmsprint{73}{27}{11}} \\
+      \begin{array}[!ht]{lcl}
+\mbox{\taal{ou}{of}}\\
+      \end{array}
+&=& \degprint{286.5470} = \dmsprint{286}{32}{49}
+      \end{array}
+  \end{eqnarray*}
+\taal{(ce dernier ne doit pas être retenu)}{(deze laatste hoeven we niet te weerhouden)}
+
+\taal{Application de la règle des cosinus}{Toepassing van de cosinus-regel}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+            \cos b_1 & = & \cos a_1 \cos c_1 + \sin a_1 \sin c_1 \cos B_1 \\ \\
+            \cos B_1 & = & \displaystyle\frac{\cos b_1 - \cos a_1 \cos c_1}{\sin a_1 \sin c_1} = \numprint{0.702145}\\ \\
+%\cos B & = & \numprint{0.364746} \\
+\cbl{B_1} & \cbl{=} & \cbl{\degprint{45.4007} = \dmsprint{45}{24}{02}} \\
+      \begin{array}[!ht]{lcl}
+\mbox{\taal{ou}{of}}\\
+      \end{array}
+&=& \degprint{314.5993} = \dmsprint{314}{35}{58}
+      \end{array}
+  \end{eqnarray*}
+\taal{(ce dernier ne doit pas être retenu)}{(deze laatste hoeven we niet te weerhouden)}
+
+\taal{Application de la règle des cosinus\footnote{Remarquez que l’application de la règle des sinus dans ce cas-ci aurait constitué une méthode plus risquée pour déterminer l’inconnue, vu que le résultat primaire de l’arc-sinus se serait trouvé dans le quadrant I, tandis que la règle des cosinus nous montre bien que le résultat correct se situe dans le quadrant II}}{Toepassing van de cosinus-regel\footnote{Merk op dat de toepassing van de sinus-regel in dit geval een meer riskante methode zou geweest zijn om de onbekende te bepalen, aangezien het primaire resultaat van de boogsinus zich in kwadrant I zou bevonden hebben, terwijl de cosinus-regel ons wel degelijk toont dat het correcte resultaat in kwadrant II ligt}}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+            \cos c_1 & = & \cos a_1 \cos b_1 + \sin a_1 \sin b_1 \cos C_1 \\ \\
+            \cos C_1 & = & \displaystyle\frac{\cos c_1 - \cos a_1 \cos b_1}{\sin a_1 \sin b_1} = \numprint{-0.747076}\\ \\
+%\cos C & = & \numprint{0.633295} \\
+\cbl{C_1} & \cbl{=} & \cbl{\degprint{138.3377} = \dmsprint{138}{20}{16}} \\
+      \begin{array}[!ht]{lcl}
+\mbox{\taal{ou}{of}}\\
+      \end{array}
+&=& \degprint{221.6623} = \dmsprint{221}{39}{44}
+      \end{array}
+  \end{eqnarray*}
+\taal{(ce dernier ne doit pas être retenu)}{(deze laatste hoeven we niet te weerhouden)}
+
+\taal{Récapitulation sur les résultats obtenu pour le triangle sphérique de base}{Herneming van de voor de basis-boldriehoek bekomen resultaten}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+a_1 & = &  \degprint{73.4530} =\dmsprint{73}{27}{11} \\
+B_1 & = &  \degprint{45.4007} =\dmsprint{45}{24}{02} \\
+C_1 & = &  \degprint{138.3377}=\dmsprint{138}{20}{16} 
+      \end{array}
+  \end{eqnarray*}
+
+\taal{Si on combine maintenant les situations des Figures}{Als we nu de situaties van Figuren}~\vref{fig:OefCrossOrthos1} \taal{et}{en} ~\vref{fig:OefCrossOrthos2}\taal{, le contexte des deux azimuts de départs peut en effet être rempli. On obtient la situation de la Figure}{ combineren, kan de contekst van beide vertrekazimutten inderdaad worden ingevuld. We bekomen de situatie van Figuur}~\vref{fig:OefCrossOrthos3}, \taal{qui mène à la définition d’un nouveau triangle sphérique (en \crd{rouge} sur la figure), qui n’est cette fois-ci plus un triangle de position (vu qu’il ne contient plus le pôle (nord) comme troisième coin)}{die leidt tot de definitie van een nieuwe boldriehoek (in het \crd{rood} op de figuur), die ditmaal geen positiedriehoek meer is (want deze bevat niet meer de (noord)pool als derde hoekpunt)}.
+\begin{figure}[!ht]
+    \begin{center}
+      \scalebox{1.0}{\input{./FIGS/OefCrossOrthos3.pdf_t}}
+      \caption{\taal{nouveau triangle sphérique, en \crd{rouge} (qui n’est plus du type \textit{triangle de position})}{nieuwe boldriehoek in het \crd{rood} (die niet meer van het type \textit{positiedriehoek} is)}}
+      \label{fig:OefCrossOrthos3}
+    \end{center}
+  \end{figure}
+
+\taal{pour ce nouveau triangle sphérique}{voor deze nieuwe boldriehoek}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+a_2 & = &  a_1 = \degprint{73.4530} =\dmsprint{73}{27}{11} \\
+B_2 & = &  \degprint{360}-A’_{\text{dept,Perth}} - B_1 = \degprint{48.5393} =\dmsprint{48}{32}{22} \\
+C_2 & = &  A’_{\text{dept,Karachi}} - C_1 = \degprint{56.3923}=\dmsprint{56}{23}{32} 
+      \end{array}
+  \end{eqnarray*}
+
+\taal{Application de la formule des \emph{4 éléments consécutifs}}
+{Toepassing van de formule van de \emph{4 opeenvolgende elementen}}~:
+ \begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+      \cot b_2 \sin a_2 - \cot B_2 \sin C_2 &=& \cos a_2 \cos C_2 \\ \\
+
+\cot b_2 &=& \displaystyle\frac{\cos a_2 \cos C_2+\cot B_2 \sin C_2}{\sin a_2} \\ \\ 
+\tan b_2 &=& \displaystyle\frac{\sin a_2}{\cos a_2 \cos C_2+\cot B_2 \sin C_2} = \numprint{1.072890}\\ \\
+\cbl{b_2} &\cbl{=}& \cbl{\degprint{47.013941} = \dmsprint{47}{00}{50.19}} 
+      \end{array}
+  \end{eqnarray*}
+%\crd{\taal{pour ce nouveau triangle sphérique}{voor deze nieuwe boldriehoek}~:}
+
+% \begin{eqnarray*}
+%       \begin{array}[!ht]{rcl}
+% b_2 & = &   \degprint{47.0139} =\dmsprint{47}{99}{99} \\
+% c_2 & = &  \degprint{54.3865} =\dmsprint{54}{99}{99} \\
+% A_2 & = &   \degprint{100.8781}=\dmsprint{100}{99}{99} 
+%       \end{array}
+%   \end{eqnarray*}
+\taal{Avec les données qu’on vient de calculer, on peut construire un nouveau triangle sphérique, notamment (par exemple) le triangle de position qui relie}{Met de zonet berekende gegevens, kan er een nieuwe boldriehoek worden gebouwd, namelijk (bvb) de positiedriehoek die} \textsc{Karachi} \taal{au point de rencontre recherché (voir Figure}{met de gezochte ontmoetingsplaats verbindt (zie Figuur}~\vref{fig:OefCrossOrthos4}). \taal{Dans ce nouveau triangle}{In deze nieuwe driehoek geldt}~:
+\begin{figure}[!ht]
+    \begin{center}
+      \scalebox{1.0}{\input{./FIGS/OefCrossOrthos4.pdf_t}}
+      \caption{\taal{dernier triangle sphérique, pour trouver les coordonnées géographiques demandés}{laatste boldriehoek, om de gevraagde geografische coördinaten te vinden}}
+      \label{fig:OefCrossOrthos4}
+    \end{center}
+  \end{figure}
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+a_3 & = &  b_2 = \degprint{47.013941} =\dmsprint{47}{00}{50} \\
+b_3 & = &  b_1 = \dmsprint{65}{12}{34} \\
+C_3 & = &  \degprint{360} - A’_{\text{dept,Karachi}}  = \degprint{165.27}
+      \end{array}
+  \end{eqnarray*}
+\taal{Application de la règle des cosinus\footnote{Remarquez que l’application de la règle des sinus dans ce cas-ci aurait constitué une méthode plus risquée pour déterminer l’inconnue, vu que le résultat primaire de l’arc-sinus se serait trouvé dans le quadrant I, tandis que la règle des cosinus nous montre bien que le résultat correct se situe dans le quadrant II}}{Toepassing van de cosinus-regel\footnote{Merk op dat de toepassing van de sinus-regel in dit geval een meer riskante methode zou geweest zijn om de onbekende te bepalen, aangezien het primaire resultaat van de boogsinus zich in kwadrant I zou bevonden hebben, terwijl de cosinus-regel ons wel degelijk toont dat het correcte resultaat in kwadrant II ligt}}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+            \cos c_3 & = & \cos a_3 \cos b_3 + \sin a_3 \sin b_3 \cos C_3 = \numprint{-0.356393}\\ \\
+\cbl{c_3} & \cbl{=} & \cbl{\degprint{110.8788} = \dmsprint{110}{52}{44}} \\
+      \end{array}
+  \end{eqnarray*}
+  \begin{center}
+\cbl{$\varphi_{\mbox{\taal{point de rencontre}{ontmoetingsplaats}}} = \degprint{90} - c_3 = -\dmsprint{20}{52}{43.742} =$ S $\dmsprint{20}{52}{44}$}
+\end{center}
+\taal{Application de la règle des cosinus}{Toepassing van de cosinus-regel}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+            \cos a_3 & = & \cos b_3 \cos c_3 + \sin b_3 \sin c_3 \cos A_3 \\ \\
+            \cos A_3 & = & \displaystyle\frac{\cos a_3 - \cos b_3 \cos c_3}{\sin b_3 \sin c_3} = \numprint{0.979985}\\ \\
+\cbl{A_3} & \cbl{=} & \cbl{\degprint{11.4826} = \dmsprint{11}{28}{58}} \\
+      \end{array}
+  \end{eqnarray*}
+  \begin{center}
+\cbl{$\lambda_{\mbox{\taal{point de rencontre}{ontmoetingsplaats}}} = \lambda_{\mbox{\small{Karachi}}} - A_3 = +\dmsprint{055}{30}{07.474}=\hdmsprint{E}{055}{30}{07}$}
+\end{center}
+
+% \begin{eqnarray*}
+%       \begin{array}[!ht]{rcl}
+% A_3 & = &   \degprint{11.4826} =\dmsprint{11}{28}{57} \\
+% c_3 & = &  \degprint{110.8788}
+%       \end{array}
+%   \end{eqnarray*}
+\taal{Si on recherche les coordonnées calculés en}{Als men de berekende coördinaten opzoekt in} \textsc{Google Maps}, \taal{on trouve le port}{vindt men de haven} \textsc{Saint-Denis} \taal{au nord de l’île de}{in het noorden van het eiland} \textsc{La Réunion}, \taal{dans l’Océan Indien (voir Figure}{in de Indische Oceaan (zie Figuur}~\vref{fig:saintdenis}).
+\begin{figure}[!ht]
+    \begin{center}
+        \includegraphics[width=.5\textwidth]{./FIGS/saintdenis}
+      \caption{\taal{endroit du point de rencontre (voir}{locatie van de ontmoetingsplaats (zie} \textit{Red Pindrop})}
+      \label{fig:saintdenis}
+    \end{center}
+  \end{figure}
+
+%\crd{-20.881898,55.501912, Saint-Denis, La Réunion}
+\taal{Remarque~: On aurait évidemment également pu travailler avec l’autre triangle de position, notamment celui qui relie}{Opmerking~: Men had natuurlijk evengoed met de andere positiedriehoek kunnen werken, namelijk deze die} \textsc{Perth} \taal{avec le point de rencontre recherché, prenant soin de d’abord déterminer $c_2$ (Figure}{met de gezochte ontmoetingsplaats verbindt, mits dan eerst $c_2$ te bepalen (Figuur}~\vref{fig:OefCrossOrthos3}), \taal{en appliquant (par exemple) la règle des cosinus}{mits (bvb) toepassing van de cosinus-regel}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+            \cos c_2 & = & \cos a_2 \cos b_2 + \sin a_2 \sin b_2 \cos C_2 = \numprint{0.582314}\\ \\
+\cbl{c_2} & \cbl{=} & \cbl{\degprint{54.386527} = \dmsprint{54}{23}{11.50}} \\
+      \end{array}
+  \end{eqnarray*}
+
+\taal{Ce faisant, on doit bien évidemment trouver exactement la même solution (\cbl{à faire éventuellement comme exercice supplémentaire})}{Op die tweede manier, moeten we uiteraard exact dezelfde oplossing vinden (\cbl{eventueel als bijkomende oefening te maken})}.
+
+
+\textbf{\cbl{\taal{Question 2~: Calculez pour ces deux navigations les azimuts d’arrivée en ce point de rencontre}{Vraag 2~: Bereken voor beide navigaties welke de aankomstazimut bedraagt in dit ontmoetingspunt}.}}
+
+\taal{Afin de déterminer ces azimuts d’arrivée, nous  avons besoin des angles $B_3$ (Figure}{Om deze aankomstazimutten te bepalen, hebben we de hoeken $B_3$ nodig (Figuur}~\vref{fig:OefCrossOrthos4}) \taal{et $A_2$ (Figure}{en $A_2$ (Figuur}~\vref{fig:OefCrossOrthos3}).
+
+  \taal{Application de la règle des cosinus}{Toepassing van de cosinus-regel}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+            \cos b_3 & = & \cos a_3 \cos c_3 + \sin a_3 \sin c_3 \cos B_3 \\ \\
+            \cos B_3 & = & \displaystyle\frac{\cos b_3 - \cos a_3 \cos c_3}{\sin a_3 \sin c_3} = \numprint{0.969001}\\ \\
+\cbl{B_3} & \cbl{=} & \cbl{\degprint{14.3033} = \dmsprint{14}{18}{12}} \\
+      \end{array}
+  \end{eqnarray*}  \taal{Application de la règle des cosinus\footnote{Remarquez que l’application de la règle des sinus dans ce cas-ci aurait constitué une méthode plus risquée pour déterminer l’inconnue, vu que le résultat primaire de l’arc-sinus se serait trouvé dans le quadrant I, tandis que la règle des cosinus nous montre bien que le résultat correct se situe dans le quadrant II}}{Toepassing van de cosinus-regel\footnote{Merk op dat de toepassing van de sinus-regel in dit geval een meer riskante methode zou geweest zijn om de onbekende te bepalen, aangezien het primaire resultaat van de boogsinus zich in kwadrant I zou bevonden hebben, terwijl de cosinus-regel ons wel degelijk toont dat het correcte resultaat in kwadrant II ligt}}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+            \cos a_2 & = & \cos b_2 \cos c_2 + \sin b_2 \sin c_2 \cos A_2 \\ \\
+            \cos A_2 & = & \displaystyle\frac{\cos a_2 - \cos b_2 \cos c_2}{\sin b_2 \sin c_2} = \numprint{-0.188721}\\ \\
+\cbl{A_2} & \cbl{=} & \cbl{\degprint{100.8782} = \dmsprint{100}{52}{41}} \\
+      \end{array}
+  \end{eqnarray*}
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+\cbl{A’_{\mbox{\taal{arrivée de}{aankomst uit} Karachi}}} & \cbl{=} & B_3 + \degprint{180} = \dmsprint{194}{18}{12.052} = \cbl{+\degprint{194.3}}\\
+\cbl{A’_{\mbox{\taal{arrivée de}{aankomst uit} Perth}}} & \cbl{=}& B_3 + A_2 + \degprint{180} = \dmsprint{295}{10}{53.467} = \cbl{+\degprint{295.2}}
+      \end{array}
+  \end{eqnarray*}
+
+\begin{vertbar}
+\taal{La fonction}{De functie} \textbf{GeodSolve -l} \taal{permet de nouveau de vérifier les solutions trouvées (pour le modèle de la sphère parfaite). On effectue les deux navigations orthodromes, en rentrant les coordonnées initiales de (respectivement)}{laat opnieuw toe de gevonden oplossingen (voor het model van de volmaakte bol) na te kijken. We voeren beide orthodrome navigaties uit, mits ingeven van de begincoördinaten van (respectievelijk)} \textsc{Karachi} \taal{et}{en} \textsc{Perth}, \taal{les azimuts de départ (resp.), et les longueurs de navigation (resp.)}{de (resp.) beginazimutten, en de in \emph{Vraag 1} gevonden lengtes voor de navigaties (resp.)} $b_2$ \taal{et}{en} $c_2$\taal{ trouvées dans la \emph{Question 1}.}{.}\\ \taal{L’output de la fonction nous montre deux fois les mêmes coordonnées d’arrivée (à une distance près de moins d’un mètre), qui correspond au coordonnées géographiques trouvées dans la \emph{Question 1}, ainsi que les azimuts d’arrivée trouvés ci-juste dans la \emph{Question 2}}{De output van de functie toont ons twee maal dezelfde aankomstcoördinaten (op een afstand van minder dan een meter na), die overeenstemmen met de in \emph{Vraag 1} gevonden geografische coördinaten, alsook de zonet in \emph{Vraag 2} gevonden aankomstazimutten}.
+
+\begin{figure}[htbp]
+  \begin{center}
+    \includegraphics[width=0.95\textwidth]{./FIGS/GeodSolve_3_7_vraag1en2}
+    \caption{\taal{Effectuer les deux orthodromies calculées (respectivement) à partir de}{Uitzetten van de twee berekende orthodromieën (respectievelijk) vanuit} \textsc{Karachi} \taal{et}{en} \textsc{Perth}, \taal{sur les longueurs d’arc calculées (resp.)}{over de berekende booglengtes (resp.)} $b_2$ \taal{et}{en} $c_2$ (\taal{voir Figure}{zie Figuur}~\ref{fig:OefCrossOrthos3}) \taal{dans leur expression angulaire (par l’option}{in hun hoekuitdrukking (via optie} \textbf{-a})}
+    \label{fig:GeodSolve_3_7_vraag1en2}
+  \end{center}
+\end{figure}
+% \cbl{$A’_{\mbox{\taal{arrivée de}{aankomst uit} Karachi}} = B_3 + \degprint{180} = +\degprint{194.3}$}\\
+% \cbl{$A’_{\mbox{\taal{arrivée de}{aankomst uit} Perth}} = B_3 + A_2 + \degprint{180} = +\degprint{295.2}$}
+\end{vertbar}
+
+
+\textbf{\cbl{\taal{Question 3~: Lequel des deux navires atteint le point de rencontre en premier, et avec combien de temps d’avance}{\newpage Vraag 3~: Hetwelke van beide schepen bereikt als eerste het ontmoetingspunt, en met een voorsprong van welke tijdsduur}~?}}
+
+\taal{Il suffit de comparer $b_2$ et $c_2$ (Figure}{Het volstaat om $b_2$ en $c_2$ (Figuur}~\vref{fig:OefCrossOrthos3})\taal{~:}{ te vergelijken~:}
+ \begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+b_2 &=& \degprint{47.013941} = \numprint{2820.84}’=\numprint{2820.84} \text{NM}\\
+c_2 & = & \degprint{54.386527} = \numprint{3263.19}’=\numprint{3263.19} \text{NM}
+      \end{array}
+  \end{eqnarray*}
+\taal{A une vitesse de \numprint{30} noeuds, cela correspond (respectivement) à}{Aan een snelheid van \numprint{30} knopen stemt dit (respectievelijk) overeen met} \hrprint{94.028} \taal{et}{en} \hrprint{108.773}, \taal{c.à.d.}{t.t.z.} \hmsprint{94}{01}{40} \taal{et}{en} \hmsprint{108}{46}{23}.
+
+\cbl{\taal{Le navire à partir de}{Het schip vanuit} \textsc{Karachi} \taal{atteint donc en premier le point de rencontre, et ceci avec une avance de}{bereikt dus als eerste het ontmoetingspunt, en dit met een voorsprong van} \hmsprint{14}{44}{43}.}
+
+
+\textbf{\cbl{\taal{Question 4~: [UNIQUEMENT POUR POLYTECHNIQUE] Dans le cas où la navigation à partir de}{Vraag 4~: [ENKEL VOOR POLYTECHNIEK] In het geval de vaart vanuit} \textsc{Perth} \taal{décrit un loxodrome, le long de quel azimut est-ce qu’elle a lieu, et de combien est l’avance de l’autre navire (dans le temps)}{een loxodroom beschrijft, volgens welke azimut verloopt deze dan, en hoeveel bedraagt dan de voorsprong van het andere schip (in de tijd)}~?}}
+
+\taal{Les deux équations de la loxodromie, sont}{De twee vergelijkingen van de loxodromie zijn}
+\begin{eqnarray}
+  \label{eq:loxo2}ln
+  \left[
+    \tan
+    \left(
+      \frac{\varphi}{2} + \frac{\pi}{4}
+    \right)
+  \right] &=& \frac{\lambda}{\tan A'} + \mbox{C}\\
+    s_{AB} &=& \frac{R_{\oplus}}{\cos A'}
+  \left|
+    \varphi_B - \varphi_A
+  \right|
+\end{eqnarray}
+
+\taal{L'équation}{De vergelijking}~\vref{eq:loxo2} \taal{est valable dans n'importe quel point de la navigation loxodrome, ce qui fait qu'on peut écrire}{geldt voor eender welk punt doorheen de loxodrome navigatie, hetgeen ons toelaat om te schrijven}
+\begin{eqnarray*}
+  ln
+  \left[
+    \tan
+    \left(
+      \frac{\varphi_{\mbox{\small{Perth}}}}{2} + \frac{\pi}{4}
+    \right)
+  \right] &=& \frac{\lambda_{\mbox{\small{Perth}}}}{\tan A'} + \mbox{C}\\
+    ln
+  \left[
+    \tan
+    \left(
+      \frac{\varphi_{\mbox{\small{meeting}}}}{2} + \frac{\pi}{4}
+    \right)
+  \right] &=& \frac{\lambda_{\mbox{\small{meeting}}}}{\tan A'} + \mbox{C}
+\end{eqnarray*}
+
+\taal{et si on soustrait la deuxième expression de la première, on obtient}{en als men de tweede uitdrukking aftrekt van de eerste, bekomt men}
+\begin{eqnarray*}
+  ln
+  \left[
+    \tan
+    \left(
+      \frac{\varphi_{\mbox{\small{Perth}}}}{2} + \frac{\pi}{4}
+    \right)
+  \right] - ln
+  \left[
+    \tan
+    \left(
+      \frac{\varphi_{\mbox{\small{meeting}}}}{2} + \frac{\pi}{4}
+    \right)
+  \right] &=& \frac{\lambda_{\mbox{\small{Perth}}}}{\tan A'} - \frac{\lambda_{\mbox{\small{meeting}}}}{\tan A'}\\
+     ln
+  \left[ \frac{\tan
+    \left(
+      \frac{\varphi_{\mbox{\small{Perth}}}}{2} + \frac{\pi}{4}
+    \right)}{\tan
+    \left(
+      \frac{\varphi_{\mbox{\small{meeting}}}}{2} + \frac{\pi}{4}
+    \right)}
+  \right]&=& \frac{\lambda_{\mbox{\small{Perth}}}-\lambda_{\mbox{\small{meeting}}}}{\tan A'} \\
+  \tan A' &=& \numprint{-4.81325}
+%  A' &=& \degprint{79.3157} \mbox{\taal{ou }{of }} \degprint{259.3157}
+\end{eqnarray*}
+
+\taal{ce qui nous arrange bien, vu que cela fait disparaître la constante d'intégration (inconnue), et nous obtenons une équation qui permet d'isoler et de calculer}{hetgeen ons goed uitkomt, want dit doet de (onbekende) integratieconstante verdwijnen, en we bekomen zodoende een vergelijking die toelaat om} $\tan A'$\taal{.}{ te isoleren en te berekenen.} \taal{}{}$\tan A'$ \taal{ne détermine que l'azimut à}{bepaalt slechts de azimut op} $\degprint{180}$ \taal{près, mais cela ne pose pas de problème, vu que la courbe sur laquelle on navigue est unique et que la solution à retenir ne dépend donc que du sens dans lequel la dite navigation est parcourue}{na, maar dat stelt geen probleem, want de kromme langsheen dewelke we navigeren is uniek en dat de oplossing dus enkel afhangt van de zin waarmee de bedoelde navigatie wordt gevolgd}.\\
+\taal{Ceci mène à}{Dit leidt tot}
+\begin{eqnarray*}
+ % \tan A' &=& \numprint{5.30033}\\
+  \cbl{A'} & \cbl{=} & \degprint{101.7367957} \mbox{\taal{ou }{of }} \cbl{\degprint{281.7367957} (= \dmsprint{281}{44}{12,465})}
+\end{eqnarray*}
+
+\taal{Il est clair que pour une navigation de \textsc{Perth} vers le point de rencontre}{Het is duidelijk dat we voor een navigatie van \textsc{Perth} naar het ontmoetingspunt}, \taal{c'est bien la deuxième solution qu'il y a lieu de retenir}{wel degelijk de tweede oplossing moeten weerhouden}.
+
+\taal{Remarque~: Comparez cet azimut (constant) avec l’azimut orthodrome qui de son côté évoluait graduelement de plus ou moins}{Opmerking~: Vergelijk deze (constante) azimut met de orthodrome azimut die op zijn beurt gradueel evolueerde van om en bij de} $\degprint{266}$ \taal{vers}{naar} $\degprint{295}$ (\taal{voir l’énoncé et la}{zie opgave en} \emph{\taal{Question}{Vraag} 2}).
+
+%\newpage 
+\taal{Pour ce qui est de la distance loxodrome entre les deux points, on trouve}{Voor de loxodrome afstand tussen beide punten, vinden we}
+\begin{center}
+$s_{\mbox{\small{Perth-meeting}}}= \numprint{3296.38404}$ NM $=\numprint{6104.90324}\kilo\meter$
+\end{center}
+
+\taal{ce qui est bien}{hetgeen wel degelijk} $\numprint{33.19}$ NM \taal{plus long que la distance orthodrome $c_2$ calculée dans la \emph{Question 3}}{langer is dan de in \emph{Vraag 3} berekende orthodrome afstand $c_2$}, \taal{ou}{of} \hmsprint{1}{06}{23} \taal{plus lent que le déplacement orthodrome étudié antérieurement}{trager dan de eerder bestudeerde orthodrome verplaatsing}.
+
+\cbl{\taal{L’autre navire augmente donc son avance jusqu’à}{De voorsprong van het andere schip loopt dus uit tot} \hmsprint{15}{51}{06}.}
+
+\begin{vertbar}
+\taal{La fonction}{De functie} \textbf{RhumbSolve -i} \taal{permet de vérifier le loxodrome entre}{laat toe de loxodroom na te kijken tussen} \textsc{Perth} \taal{et le point final de la navigation, comme calculé dans la \emph{Question 1}. On retrouve pour la sphère parfaite exactement l’azimut loxodrome qu’on vient de trouver, et également la distance (en}{en het eindpunt van de navigatie, zoals dit berekend werd in \emph{Vraag 1}. We vinden voor de volmaakte bol exact de zonet gevonden loxodrome azimut terug, alsook de afstand (in} $\kilo\meter$). \taal{La faute angulaire commise pour l’azimut par rapport à}{De hoekfout voor de azimut ten opzichte van} \textsc{WGS84} \taal{est une faible fraction du degré, tandis que la faute en distance est de plus ou moins}{bedraagt een kleine fractie van een graad, terwijl de afstandsfout om en bij de} $\numprint{0.2}\%$\taal{.}{ ligt.}
+
+\begin{figure}[htbp]
+  \begin{center}
+    \includegraphics[width=.75\textwidth]{./FIGS/RhumbSolve_3_7_vraag4}
+    \caption{\taal{Calcul du loxodrome entre}{Berekening van de loxodroom tussen} \textsc{Perth} \taal{et le point final de la navigation, calculé dans la \emph{Question 1}, d’abord pour la sphère parfaite, ensuite sur}{en het in \emph{Vraag 1} berekende eindpunt van de navigatie, eerst voor de volmaakte bol, en dan op} \textsc{WGS84}}
+    \label{fig:RhumbSolve_3_7_vraag4}
+  \end{center}
+\end{figure}
+\end{vertbar}

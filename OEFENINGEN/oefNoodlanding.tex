@@ -1,0 +1,283 @@
+% -*- root: ../SpherNavExercisebook.tex -*-
+
+%\taal{\newpage}{}
+\section{\taal{Atterrissage de détresse d'un avion}{Noodlanding van een vliegtuig}}
+\label{sec:NoodLanding}
+%\textbf{\crd{TITEL VERANDEREN?}}
+
+\textbf{\taal{Partie 1 de l'énoncé}{Deel 1 van de opgave}}
+
+
+ \taal{Un avion décolle à exactement}{Een vliegtuig stijgt stipt op om} \hmprint{17}{00} \taal{ (heure locale) d'une latitude de}{ (lokale tijd) vanop een breedteligging} N $\dmsprint{06}{21}{20}$ \taal{et commence une navigation en grand cercle, avec un azimut de départ de}{en volgt een grootcirkelnavigatie, met een azimut bij vertrek} $A'_{dep} = \degprint{240}$. \\
+\taal{L'avion vole à une vitesse constante de}{Het vliegtuig vliegt aan een constante snelheid van} $\numprint{700} \frac{\kilo\meter}{\hour}$, \taal{et maintient une altitude de}{en houdt een hoogte aan van} $10 \kilo\meter$ ASL\footnote{\textit{Above Sea Level}~: i.e. \taal{au-dessus du niveau (moyen) de la mer ; l’altitude renseignée est considérée comme étant strictement valable pour la durée entière du vol (donc on ne doit pas tenir compte d’un quelconque profil de décollage ou atterrissage)}{boven het (gemiddeld) zeeniveau ; de gegegven hoogte is verondersteld geldig te blijven gedurende strikt de volledige vluchtduur (dus er moet geen rekening gehouden worden met één of ander opstijg- of landingsprofiel)}}.
+ \taal{L'avion effectue un atterrissage de détresse, exactement}{Het vliegtuig voert een noodlanding uit, exact} $\hrprint{6.5}$ \taal{après son départ}{na vertrek}.
+
+
+\textbf{\cbl{\taal{Question 1~: A quelle précision cette position (latitude) vous est-elle donnée}{Vraag 1~: Met welke nauwkeurigheid wordt deze positie (breedteligging) u gegeven}~?}}
+
+\taal{La latitude vous est donnée à la \emph{seconde} (partie de la \emph{minute}, partie du \emph{degré}) près. La \emph{seconde} est un soixantième de la \emph{minute} et cette dernière forme la définition du mille nautique sur un arc de grand cercle (au niveau de la mer). \\Le mille nautique est de}
+{De breedteligging wordt u op de \emph{seconde} (deel van de \emph{minuut}, deel van de \emph{graad}) na gegeven. De \emph{seconde} is een zestigste deel van de \emph{minuut} en deze laatste vormt de definitie van de zeemijl op een boog van een grootcirkel (op zeeniveau). \\De zeemijl stemt overeen met} $\numprint{1.852}\kilo\meter$, \taal{donc la précision d'une \emph{seconde} correspond à}{dus de nauwkeurigheid van een \emph{seconde} stemt overeen met} $\frac{\numprint{1.852}\kilo\meter}{60}=\cbl{\numprint{30.9}\meter}$
+
+%\newpage
+\textbf{\cbl{\taal{Question 2~: Calculez la distance naviguée le long de l'orthodrome (en NM et en \kilo\meter)}{Vraag 2~: Bereken de langsheen de orthodroom genavigeerde afstand (in NM en in \kilo\meter)}}}.
+
+\taal{On effectue un vol de}{Men voert een vlucht van} $\hrprint{6.5}$ \taal{à une vitesse constante de}{uit, aan een constante snelheid van} $\numprint{700}\frac{\kilo\meter}{\hour}$ \taal{ce qui mène à une distance parcourue de}{hetgeen leidt tot een afgelegde afstand van} $\cbl{\numprint{4550}\kilo\meter}$.\\
+\taal{La conversion en NM donne }{De omzetting in NM geeft }\cbl{\numprint{2456.8} NM}.
+
+\taal{Remarquons que la navigation ne s'effectue pas au niveau de la mer, mais à une altitude de}{Merk op dat de navigatie niet op zeeniveau plaatsgrijpt, maar wel op een hoogte van} $\numprint{10}\kilo\meter$, \taal{ce qui entrera en compte plus loin}{hetgeen verderop in rekening zal worden gebracht}.
+
+
+\textbf{\cbl{\taal{Question 3~: Calculez le temps local théorique\footnote{la notion de \emph{temps local (théorique)} est introduit dans ce fascicule pour décrire le décalage horaire, \textbf{purement} dû à la différence en longitude entre deux endroits sur terre~: un décalage de deux endroits en longitude d’exactement \degprint{15} donnera lieu à un décalage en temps local (théorique) d’exactement \hrprint{1}, un décalage en longitude de \degprint{1} donnera un décalage en temps local (théorique) d’exactement $4^{\mbox{m}}$, etc.} (à la minute près) lors de l'atterrissage de détresse et pour l'endroit de cet atterrissage}{Vraag 3~: Bereken de theoretische lokale tijd\footnote{het begrip \textit{(theoretische) lokale tijd} wordt in deze bundel ingevoerd om een tijdsverschil te beschrijven, dat \textbf{zuiver} berust op een verschil in lengteligging tussen twee locaties op aarde~: een verschil in lengteligging tussen twee locaties van exact $\degprint{15}$ zal een exact (theoretisch) lokaal tijdsverschil van $\hrprint{1}$ opleveren, een verschil in lengteligging van $\degprint{1}$ zal een (theoretisch) lokaal tijdsverschil geven van exact $4^{\mbox{m}}$, enz.} (op de minuut na) bij de noodlanding, en dit voor de plaats van deze landing}}}.
+
+\taal{Le décalage en temps local qui existe entre deux endroits sur Terre, est exprimé de façon directe par le}{Het tijdsverschil tussen twee plaatsen op Aarde, wordt rechtstreeks uitgedrukt door de} $\Delta\lambda$ \taal{qui existe entre ces deux endroits. Le sens dans lequel a lieu ce}{die bestaat tussen deze twee plaatsen. De zin waarin deze} $\Delta\lambda$ \taal{(vers l’est ou vers l’ouest) détermine si un endroit est (respectivement) \textit{en avance} ou \textit{en retard} par rapport à l'autre}{plaatsgrijpt (oostelijk of westelijk), bepaalt of een plaats (respectievelijk) \textit{voorstaat} of \textit{achterloopt} op de andere plaats}.
+
+\taal{On peut construire le triangle sphérique qui exprime les données de l'énoncé (Figure}{We kunnen de boldriehoek opbouwen die de gegevens vertaalt (Figuur}~\ref{fig:OefNoodldg1}), \taal{où}{waarbij} $A_1=\Delta\lambda$ \taal{est notre inconnue}{onze onbekende is}.
+\begin{figure}[!ht]
+    \begin{center}
+      \scalebox{0.8}{\input{./FIGS/OefNoodldg1.pdf_t}}
+      \caption{\taal{triangle sphérique qui traduit l'énoncé}{boldriehoek die de opgave vertaalt}}
+      \label{fig:OefNoodldg1}
+    \end{center}
+  \end{figure}
+
+\taal{Il suffit encore d'exprimer le côté}{Het volstaat nog om de zijde} $a_1$ \taal{comme un angle. C'est ici qu'on doit bien faire attention à tenir en compte que l'avion effectue sa navigation à une certaine altitude (}{uit te drukken als een hoek. Het is hier dat men goed moet opletten om rekening te houden met het feit dat het vliegtuig zijn navigatie op een bepaalde hoogte uitvoert (}$\neq 0$).
+
+\taal{Calculons d'abord le rayon de la Terre (au niveau de la mer), nous basant sur la définition du mille nautique}{Berekenen we eerst de straal van de Aarde (op zeeniveau), ons baserend op de definitie van de zeemijl}~:
+ \begin{center}
+      $R_{\oplus}=\displaystyle\frac{1}{2\pi}.(1\mbox{NM}.\frac{60'}{\degprint{1}}.\frac{\degprint{360}}{\mbox{\taal{circonférence}{omtrek}}})=\frac{1}{2\pi}.\numprint{1.852}\kilo\meter.\frac{60'}{\degprint{1}}.\frac{\degprint{360}}{\mbox{\taal{circonférence}{omtrek}}}=\numprint{6366.707}\kilo\meter$
+ \end{center}
+
+\taal{Considérons maintenant une sphère fictive, qui a un rayon gonflé de}{Beschouwen we nu een fictieve bol, die qua straal} $\numprint{10}\kilo\meter$ \taal{par rapport à la sphère terrestre de référence, ce qui nous donne le rayon}{opgezwollen is ten opzichte van de referentie-aardbol, hetgeen een straal} $R_{\mbox{\taal{vol}{vlucht}}}$ \taal{; cette nouvelle sphère correspond alors à la \textit{surface} imaginaire le long de laquelle la navigation volée a lieu}{oplevert ; deze nieuwe bol stemt dan overeen met het denkbeeldig \textit{oppervlak} waarlangs de gevlogen navigatie plaatsgrijpt}.
+
+ \begin{center}
+      $ R_{\mbox{\taal{vol}{vlucht}}}= R_{\oplus} + \numprint{10}\kilo\meter = \numprint{6366.707}\kilo\meter + \numprint{10}\kilo\meter = \numprint{6376.707}\kilo\meter$
+ \end{center}
+
+%\end{document}
+\taal{Pour déterminer le côté}{Om de zijde} $a_1$ \taal{(exprimé comme angle) il faut maintenant calculer quelle fraction de la circonférence du grand cercle est couverte par la navigation}{(uitgedrukt als hoek) te bepalen, dienen we nu te berekenen welke fractie van de omtrek van de grootcirkel wordt overspannen door de navigatie}\footnote{\taal{à travers cet exercice, la précision des éléments des triangles sphériques sera à certains endroits (exceptionnellement) étendue de 2 chiffres significatifs (donc à}{doorheen deze oefening wordt de precisie van de elementen van de boldriehoek op een aantal plaatsen (uitzonderlijk) uitgebreid met 2 beduidende cijfers (dus tot op} $10^{-6}$ ° \taal{et à}{en tot op} $\numprint{0.01}''$\taal{ prés) pour pouvoir effectuer une comparaison précise avec ce que}{) om de resultaten met accuraatheid te kunnen vergelijken met wat} \textbf{GeodSolve} \taal{livrera}{zal opleveren}}~:
+%\cgr{
+\begin{center}
+$a_1=\displaystyle\frac{\numprint{4550}\kilo\meter}{2\pi.R_{\mbox{\taal{vol}{vlucht}}}}.\frac{\degprint{360}}{\mbox{\taal{circonférence}{omtrek}}}=\frac{\numprint{4550}\kilo\meter}{\numprint{40066.03}\kilo\meter}.\frac{\degprint{360}}{\mbox{\taal{circonférence}{omtrek}}}=\degprint{40.882511}=\dmsprint{40}{52}{57.04}$ 
+\end{center}
+%}
+
+%\cgr{
+\taal{Si vous n'aviez pas effectué la correction sur le rayon du grand cercle (continuant à travailler au niveau de la mer), vous auriez obtenu}{Als u de correctie op de straal van de grootcirkel niet zou hebben toegepast (werkende op het zeeniveau), dan zou u bekomen hebben}~: $a_1=\degprint{40.946724}$ 
+%}
+
+\taal{Connaissant désormais $a_1$ (comme angle), déterminons $A_1$. Une des formules des \emph{4 éléments consécutifs} nous permet de le calculer en une étape}
+{$a_1$ nu kennende (als hoek), bepalen we $A_1$. Eén van formules van de \emph{4 opeenvolgende elementen} laat toe om de berekening in één stap uit te voeren}~:
+ \begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+      \cot a_1 \sin c_1 - \cot A_1 \sin B_1 &=& \cos c_1 \cos B_1 \\ \\
+\cot A_1 &=& \displaystyle\frac{\cot a_1 \sin c_1 - \cos c_1 \cos B_1}{\sin B_1} \\ \\ 
+\tan A_1 &=& \displaystyle\frac{\sin B_1}{\cot a_1 \sin c_1 - \cos c_1 \cos B_1} = \numprint{0.719653}\\ \\
+A_1 &=& \degprint{35.740782} =  \dmsprint{35}{44}{26.81} = \hrprint{02.3827} = \hmsprint{02}{22}{58}
+      \end{array}
+  \end{eqnarray*}
+
+%\cgr{
+(\taal{la solution alternative pour $A_1$ (notamment}{de alternatieve oplossing voor $A_1$ (namelijk} \degprint{215.7408}) \taal{ne doit pas être considérée, vu le type de navigation de l'énoncé}{moet niet worden beschouwd, gezien het type navigatie van de opgave})
+%}
+
+\taal{Pour connaître le temps local demandé, on prend l'heure de départ, à laquelle on ajoute le temps de parcours du vol, et on \textbf{soustrait} (vu qu'on s'est déplacé vers l'ouest par rapport au point de départ) le $\Delta$t exprimé par $A_1$}{Om de gevraagde lokale tijd te kennen, nemen we het vertrekuur, waarbij de vluchtduur wordt opgeteld, en waarvan men de $\Delta$t \textbf{aftrekt} (omdat we ons westwaarts hebben verplaatst ten opzichte van de vertrekplaats)}~:
+\begin{center}
+$\cbl{t_{\text{landing}}}=\hmprint{17}{00}+\hmprint{6}{30}-\hmprint{2}{23}\cbl{=\hmprint{21}{07}}$
+\end{center}
+
+\taal{Remarque~: la différence temporelle calculée est une légère surestimation de la réalité. Pour une exactitude stricte, il faut effectuer une correction d'environ}{Opmerking~: het berekende tijdsverschil is een lichte overschatting van de realiteit. Voor een strikt corrrecte oplossing, moet er een correctie van om en bij de} \numprint{0.3}\%\footnote{\taal{voir \vref{section:DagLengte}, Question 8}{zie \vref{section:DagLengte}, Vraag 8}} \taal{sur la différence temporelle. Dans ce cas-ci, cela donne lieu à une correction d'un vingtaine de secondes}{worden doorgevoerd op het tijdsverschil. In dit geval geeft dit aanleiding tot een correctie van een twintigtal seconden}.
+
+\textbf{\cbl{\taal{Question 4~: Quel est l'azimut lors de l'atterrissage de détresse}{Vraag 4~: Welke is de azimut bij de noodlanding}}}~?
+
+\taal{Ceci nécessite le calcul de}{Dit vraagt de berekening van} $C_1$. \taal{Vu le type de navigation, on peut s'attendre à un résultat pour}{Gezien het type navigatie, kan men zich voor} $C_1$ \taal{dans le \emph{quadrant I}, donc on se contente de l'application de la règle des sinus pour trouver}{verwachten aan een resultaat binnen het \emph{kwadrant I}, dus we kunnen ons beperken tot de toepassing van de sinus-regel voor het vinden van} $C_1$~:
+\begin{eqnarray*}
+      \displaystyle\frac{\sin C_1}{\sin c_1} &=& \displaystyle\frac{\sin A_1}{\sin a_1} \\ \\
+      \sin C_1 &=& \displaystyle\frac{\sin A_1 \sin c_1}{\sin a_1} = \numprint{0.886967} \\ \\
+      C_1 &=& \degprint{62.494619} = \dmsprint{62}{29}{40.63} \\ \\
+      \cbl{A'_{\text{landing}}}&=&C_1+\degprint{180}= \dmsprint{242}{29}{40.63}\cbl{= \degprint{242}} \\
+  \end{eqnarray*}
+
+\taal{En cas de doute, le résultat peut être vérifié en se servant d’une autre formule de la trigonométrie sphérique}{Bij twijfel kan het resultaat worden nagekeken worden aan de hand van een andere formule van de boldriehoeksmeetkunde}.
+
+
+\textbf{\cbl{\taal{Question 5~: Imaginons une navigation alternative pour rejoindre la position de l'atterrissage à partir du point de départ, ne suivant qu'une portion de cercle parallèle et une portion de cercle méridien (ou l'inverse).\\ Est-ce que la navigation \emph{méridien-après-parallèle} est la plus courte des deux, ou bien \emph{parallèle-après-méridien}~? Calculez la longueur de cette (la plus courte des deux possibilités) navigation alternative}
+{\newpage Vraag 5~: Veronderstel een alternatieve navigatie om de landingsplaats te bereiken vanuit de vertrekplaats, door slechts één parallelcirkel-segment te volgen en slechts één meridiaancirkel-segment (of het omgekeerde).\\ Is ofwel de \emph{meridiaan-na-parallel}-navigatie de kortste van beiden, ofwel de \emph{parallel-na-meridiaan}-navigatie~? Bereken de lengte van deze (de kortste mogelijkheid van beide) alternatieve navigatie}.}}
+
+\taal{Sur la Figure}{Op de Figuur}~\vref{fig:OefNoodldg3}, \taal{la première solution proposée (dans l'énoncé) est en \crd{rouge}, tandis que la deuxième option est en \cbl{bleu}}{wordt de eerste voorgestelde oplossing (in de opgave) in het \crd{rood} voorgesteld, terwijl de tweede optie in het \cbl{blauw} wordt aangegeven}.
+\begin{figure}[!ht]
+    \begin{center}
+      \scalebox{1.0}{\input{./FIGS/OefNoodldg3.pdf_t}}
+      \caption{\taal{deux navigations alternatives pour aller du point de départ vers le point d'atterrissage}{twee alternatieve navigaties die toelaten om van vertrek- naar landingspositie te gaan}}
+      \label{fig:OefNoodldg3}
+    \end{center}
+  \end{figure}
+\taal{Dans les deux scénarios, les portions le long des méridiens ont la même longueur, vu que dans les deux cas on navigue le long de grands cercles (avec un même rayon) et entre les deux même cercles parallèles (les méridiens sont bien évidemment perpendiculaires sur les cercles parallèles). La différence en distance parcourue entre les deux navigations se situe donc dans les portions le long des cercles parallèles}{In de twee scenario's hebben de segmenten langsheen de meridianen dezelfde lengte, aangezien er in beide gevallen langsheen grootcirkels genavigeerd wordt (met eenzelfde straal) et dat dit gebeurt tussen dezelfde parallelcirkels (de meridianen staan uiteraard in beide gevallen loodrecht op de parallelcirkels). Het verschil in afgelegde afstand tussen beide navigaties is dus te vinden in de segmenten langsheen de parallelcirkels}.
+
+\taal{Les portions de cercles parallèles parcourues sont dans les deux cas entre les deux même méridiens (l'angle de l'arc décrit dans chacun des cercles parallèles reste donc le même), mais les rayons des cercles parallèles sont fonction de la latitude~: le plus éloigné qu'est le cercle parallèle de l'équateur, le plus petit qu'il devient}
+{De stukken parallelcirkel die worden doorlopen zijn in beide gevallen tussen dezelfde meridianen gelegen (de hoek van de boog die wordt beschreven bij elke parallelcirkel blijft dus onveranderd), maar de stralen van de parallelcirkels zijn functie van de breedtegraad~: hoe verder een parallelcirkel gelegen is van de evenaar, hoe kleiner deze wordt}.\\
+\taal{La navigation la plus courte des deux sera donc caractérisée par celle avec le cercle parallèle le plus éloigné de l'équateur. Pour pouvoir déterminer ceci, il faut connaître}{De kortste navigatie van beiden zal dus gekenmerkt worden door de parallelcirkel die zich het verst van de evenaar bevindt. Om dit te kunnen bepalen, moet men} $\varphi_{\text{landing}}$\taal{.}{ kennen.}
+
+\taal{Cette latitude inconnue peut être déterminé en calculant $b_1$ dans le triangle sphérique de la Figure}{Deze onbekende breedteligging kan bepaald worden door $b_1$ te berekenen in de boldriehoek van Figuur}~\vref{fig:OefNoodldg1}. \taal{L'application de la règle des cosinus\footnote{Remarquez que l’application de la règle des sinus dans ce cas-ci aurait constitué une méthode plus risquée pour déterminer l’inconnue, vu que le résultat primaire de l’arc-sinus se serait trouvé dans le quadrant I, tandis que la règle des cosinus nous montre bien que le résultat correct se situe dans le quadrant II} nous donne}{De toepassing van de cosinusregel\footnote{Merk op dat de toepassing van de sinus-regel in dit geval een meer riskante methode zou geweest zijn om de onbekende te bepalen, aangezien het primaire resultaat van de boogsinus zich in kwadrant I zou bevonden hebben, terwijl de cosinus-regel ons wel degelijk toont dat het correcte resultaat in kwadrant II ligt} levert ons hetvolgende op}~:
+  \begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+            \cos b_1 & = & \cos a_1 \cos c_1 + \sin a_1 \sin c_1 \cos B_1 = \numprint{-0.241550} \\ \\
+\cbl{b_1} & \cbl{=} & \cbl{\degprint{103.978049} = \dmsprint{103}{58}{40.98}} \\
+      \end{array}
+  \end{eqnarray*}
+  \taal{(le choix de quadrant alternatif ne doit pas être considéré, vu qu'il ne satisfait pas aux propriétés définissantes d'un triangle sphérique\footnote{et avec un angle qui dépasse les quadrants I et II on passe d’ailleurs outre le pôle sud, ce qui n’a aucun sens})}{(de alternatieve kwadrantkeuze hoeven we niet te beschouwen, want deze voldoet niet aan de definiërende eigenschappen van een boldriehoek\footnote{en met een hoek voorbij kwadranten I en II schieten we trouwens voorbij de zuidpool, hetgeen geen zin heeft})}.
+%(\taal{la solution alternative n'a pas de sens}{de alternatieve oplossing heeft geen zin})
+
+\cgr{\taal{Remarquez que des côtés de triangle sphérique tel que}{Merk op dat zijden van een boldriehoek, zoals} $b_1$ (\taal{voir Figure}{zie Figuur}~\vref{fig:OefNoodldg1}) \taal{(c.à.d. partant du pôle nord et longeant un méridien) ne doivent pas se limiter à un intervalle de}{(t.t.z. vertrekkend uit de noordpool en een meridiaan volgend) zich niet hoeven te beperken tot een interval} [\degprint{0},\degprint{90}], \taal{mais peuvent également parfaitement se situer dans le deuxième quadrant, ce qui traduit une latitude dans l’hémisphère sud}{maar eveneens perfect kunnen liggen in het tweede kwadrant, hetgeen een breedtegraad in het zuidelijk halfrond vertaalt}.}
+
+\cgr{\taal{L’avantage est donc que l’application de la formule}{Het voordeel is dus dat de toepassing van de formule} $b=\degprint{90}-\varphi$ \taal{peut être maintenue à tout temps, même pour des latitudes dans l’hémisphère sud. Ceci grâce à la convention de signe qui a été introduite lors de la définition de la latitude}{ten allen tijde kan gehandhaafd worden, zelfs voor breedteliggingen in het zuidelijk halfrond. Dit dankzij de tekenconventie zoals ze werd ingevoerd bij de definitie van de breedtegraad}\footnote{\taal{une latitude négative donne automatiquement lieu à un côté $b$ qui dépasse les \degprint{90}, donc en partant du pôle nord on suit le méridien durant plus de \degprint{90}, ce qui nous fait bien dépasser l’équateur, pour aboutir dans l’hémisphère sud}{een negatieve breedtegraad levert automatisch een zijde $b$ op die voorbij de \degprint{90} ligt, dus vanaf de noordpool wordt de meridiaan voor meer dan \degprint{90} gevolgd, hetgeen ons wel degelijk de evenaar laat kruisen, om te eindigen in het zuidelijk halfrond}}.}
+
+\taal{D'où}{Vanwaar}
+\begin{center}
+$\cbl{\varphi_{\text{landing}}}=\degprint{90}-b_1 = \degprint{-13.978049} = -\dmprint{13}{58.683} \cbl{=\hdmsprint{S}{13}{58}{40.98}}$
+\end{center}
+
+\taal{On peut en conclure que le point d'atterrissage se trouve plus loin de l'équateur que le point de départ (voir énoncé), et c'est donc la navigation \emph{parallèle-après-méridien} qui sera la plus courte des deux options proposées}
+{We kunnen hieruit afleiden dat het landingspunt zich verder van de evenaar bevindt dan het vertrekpunt (zie opgave), en het is dus de \emph{parallel-na-meridiaan}-navigatie die de kortste zal zijn van beide voorgestelde opties}.
+
+%\cgr{
+\taal{Calculons désormais la longueur des deux portions de navigation. Le déplacement le long du méridien couvre un arc de}{Berekenen we nu de lengte van de twee navigatie-segmenten. De verplaatsing langsheen de meridiaan overspant een boog van} $\Delta\varphi=\degprint{20.3336}$, \taal{donc}{dus}
+%}
+\begin{center}
+$\cbl{d_{\text{merid}}}=\displaystyle\frac{\degprint{20.3336}}{\degprint{360}}.2\pi.R_{\text{\taal{vol}{vlucht}}}\cbl{=\numprint{2263.0}\kilo\meter}$
+\end{center}
+
+%\newpage
+%\cgr{
+\taal{La portion de navigation le long du cercle parallèle recouvre un arc de}{\newpage Het navigatie-segment langsheen de parallelcirkel overspant een boog van} $\Delta\lambda=A_1=\degprint{35.7408}$ \taal{et le rayon du cercle parallèle du point d'atterrissage est de}{en de straal van de parallelcirkel op de landingspositie is}
+%}
+\begin{center}
+$R_{//\text{landing}}=R_{\text{\taal{vol}{vlucht}}}.\cos \varphi_{\text{landing}}=\numprint{6187.9}\kilo\meter$
+\end{center}
+\taal{donc}{dus}
+\begin{center}
+$\cbl{\mbox{d}_{//\text{landing}}}=\displaystyle\frac{\degprint{35.7408}}{\degprint{360}}.2\pi.R_{//\text{landing}}\cbl{=\numprint{3860.0}\kilo\meter}$
+\end{center}
+\taal{ce qui nous donne au total une navigation alternative de}{hetgeen ons in totaal een alternatieve navigatie oplevert van} \cbl{$\numprint{6123.0}\kilo\meter$}.
+
+\cbl{\taal{Exercice supplémentaire~: Répéter le calcul pour la navigation alternative la plus longue (i.e. \emph{méridien-après-parallèle}), et ce-faisant, confirmer que celle-ci est bien plus longue que celle que l'on vient de calculer}{Bijkomende oefening~: Herhaal de berekening voor de langste (i.e. \emph{meridiaan-na-parallel}) navigatie, en bevestig zodoende dat deze wel degelijk langer is dan deze die zonet werd berekend}.}
+
+\begin{vertbar}
+\taal{La fonction}{De functie} \textbf{GeodSolve -l} \taal{permet de nouveau de contrôler l’une et autre chose pour la sphère parfaite. Pour la position de départ, seule la latitude est connue, et non la longitude. En rentrée de la fonction la longitude inconnue est mise sur}{laat opnieuw toe het één en ander na te kijken voor de volmaakte bol. Van de vertekpositie is enkel de breedteligging gekend, niet de lengteligging. In de invoer voor de functie is de onbekende lengteligging op} $\hdegprint{E}{000}$\taal{, car a priori ce n’est initialement que la différence en longitude qui nous intéresse (notamment l’angle}{ gezet, want a priori is het enkel het verschil in lengteligging dat hier initieel relevant is (namelijk hoek} $A_1$ \taal{dans le triangle sphérique de la Figure}{in de boldriehoek van Figuur}~\vref{fig:OefNoodldg1}).\\ \taal{L’application de l’option}{De toepassing van de optie} \emph{-a} \taal{permet de rentrer la distance parcourue le long de l’orthodrome, non en mesures de distance, mais en mesures d’angle de l’arc, ce qui permet de rentrer directement l’expression angulaire pour le côté}{laat toe van de gevolgde afstand over de orthodroom niet in afstandsmaten in te geven, maar als hoekuitdrukking van de boog, zodat we rechtstreeks de hoekuitdrukking voor de zijde} $a_1$ (\taal{voir \textit{Question 3}) ; on aurait également pu travailler avec l’expression en distance, à condition d’appliquer la sphère avec un rayon adapté (}{zie \textit{Vraag 3}) kunnen ingeven ; we hadden eveneens kunnen werken met de afstandsuitdrukking, op voorwaarde dat de bol met een aangepaste straal (}$\numprint{10}\kilo\meter$ \taal{plus grand)}{groter) wordt toegepast}.\\ \taal{On reconnaît clairement dans l’output le}{We herkennen in de output duidelijk de} $\varphi_{\mbox{landing}}$, \taal{qu’on a obtenu juste avant, et également la différence en longitude en direction ouest (voir}{die we zonet hierboven vonden, alsook het verschil in lengteligging in westelijke ligging (zie} $A_1$ \taal{dans la \textit{Question 3}) et l’azimut d’arrivée comme calculé dans la \textit{Question 4}}{in \textit{Vraag 3}) en de aankomstazimut zoals deze werd berekend in \textit{Vraag 4}}.
+
+\begin{figure}[htbp]
+  \begin{center}
+    \includegraphics[width=.95\textwidth]{./FIGS/GeodSolve_3_3_vraag3en4}
+    \caption{\taal{Calcul des coordonnées et azimut d’arrivée obtenu en suivant l’orthodrome à partir du point de départ (longitude}{Berekening van de coördinaten en aankomstazimut die men bekomt mits vanaf het beginpunt (lengteligging} $\hdegprint{E}{000}$ \taal{supposée) avec un azimut initial de}{verondersteld) de orthodroom met beginazimut} $\degprint{240}$ \taal{sur une distance de}{te volgen over een afstand} $a_1=\degprint{40.882511}$, \taal{complété avec les mêmes résultats en \textit{degrés-minutes-secondes} (par l’option}{aangevuld met dezelfde resultaten in \textit{graden-minuten-seconden} (via de optie} \textit{-d})}
+    \label{fig:GeodSolve_3_3_vraag3en4}
+  \end{center}
+\end{figure}
+
+\cgr{\taal{Remarquez que l’application de la fonction (sans l’option}{Merk op dat de toepassing van de functie (zonder de optie} \textbf{-d}) \taal{fournit une valeur négative pour l’azimut, ce qu’on ne va \textbf{jamais} accepter comme navigateur ; un azimut utilisable doit vraiment être une valeur dans l’intevalle}{een negatieve waarde oplevert voor de azimut, hetgeen we als navigator \textbf{nooit} gaan aanvaarden ; een bruikbare azimut moet echt een waarde zijn binnen het interval} $[\degprint{0};\degprint{360}[$. \taal{L’utilisation de l’option}{Het gebruik van de optie} \textbf{-d} \taal{nous donne bien une valeur dans l’intervalle demandé}{levert wél een waarde op binnen het gevraagde interval}.}
+\end{vertbar}
+
+
+%\newpage 
+\textbf{\taal{Partie 2 de l'énoncé}{Deel 2 van de opgave}}
+
+\taal{Au site de l'atterrissage, le pilote effectue une observation astronomique à}{De piloot voert op de landingssite een astronomische waarneming uit op tijdstip} GST \hmsprint{18}{37}{41} \taal{vers la constellation}{naar de constellatie} \textsc{Centaurus} (RA$=\alpha=\hmsprint{13}{25}{27.8}$, DEC$=\delta=\dmsprint{-43}{00}{48}$\footnote{\cgr{\taal{On se souvient que la définition de la \emph{déclinaison}}{We herinneren ons dat de definitie van de \emph{declinatie}} $\delta$ \taal{était très similaire à celle de la \emph{latitude}}{heel gelijklopend was met de definitie van de \emph{breedteligging}} $\varphi$ ; \taal{remarquez cependant que l’hémisphère concernée pour}{merk echter op dat het betrokken halfrond voor} $\delta$ \taal{est \textbf{toujours} indiquée par un signe, tandis que pour}{\textbf{steeds} wordt aangeduid met een teken, terwijl dat voor} $\varphi$ \taal{celle-ci est indiquée traditionellement par un préfixe}{traditiegetrouw wordt aangeduid door een voorafgaande} $N$ \taal{ou}{of} $S$. \taal{Ne confondez surtout \textbf{jamais} ces conventions de notation}{Haal vooral deze notitie-conventies \textbf{nooit} door elkaar}~!}}), \taal{et détermine l'azimut de l'observation comme étant}{en bepaalt de azimut van de waarneming, namelijk} $A'_{\mbox{obs}}=\degprint{224}$.
+
+
+\textbf{\cbl{\taal{\newpage Question 6~: Déterminez les coordonnées géographiques du point de départ et du point de l'atterrissage de détresse}{Vraag 6~: Bepaal de geografische coordinaten van het vertrek- en noodlandingspunt}}}.
+
+\taal{Les deux latitudes sont connues}{De twee breedteliggingen zijn gekend} ($\varphi_{\text{landing}}$ \taal{fût déterminé juste avant dans la \emph{Question 5}), donc il ne reste plus qu'à déterminer les longitudes. Pour ce qui est des longitudes, étudions le triangle sphérique qui exprime l'observation effectuée au site du crash~: voir Figure}{ werd zonet in \emph{Vraag 5} bepaald), dus er rest ons enkel nog de lengteliggingen te bepalen. Voor wat betreft de lengteliggingen, bestuderen we de boldriehoek die de op de crashsite uitgevoerde waarneming vertaalt~: zie Figuur}~\ref{fig:OefNoodldg2}.
+\begin{figure}[!ht]\newpage 
+    \begin{center}
+      \scalebox{0.8}{\input{./FIGS/OefNoodldg2.pdf_t}}
+      \caption{\taal{triangle sphérique de l'observation vers}{boldriehoek van de waarneming naar} \textsc{Centaurus} \taal{à partir du site d’atterrissage}{vanaf de landingssite}}
+      \label{fig:OefNoodldg2}
+    \end{center}
+  \end{figure}
+
+\taal{Remarque~: dans ce triangle sphérique, l'angle (positif) $A_2$ est bien égal au LHA (avec son signe, positif dans ce cas-ci)}{Opmerking~: in deze boldriehoek is de (positieve) hoek $A_2$ wel degelijk gelijk aan LHA (met zijn teken, positief in dit geval)}.
+
+%\newpage 
+\taal{Rappelons-nous également que la coupe équatoriale nous donnait la relation suivante entre les différents systèmes de coordonnées}{Herinneren we ons eveneens aan het feit dat de evenaarsdoorsnede ons volgend verband opleverde tussen de verschillende coördinaatsystemen}~:
+\begin{center}
+$\alpha +$ LHA $= \lambda +$ GST
+\end{center}
+\taal{dans laquelle ici on connaît $\alpha$ et GST, donc il suffit de déterminer LHA pour pouvoir calculer $\lambda$}{waarin we hier $\alpha$ en GST kennen, dus het volstaat om LHA te bepalen om $\lambda$ te kunnen berekenen}.
+
+\taal{Il n'y a dans le formulaire (classique) pas de formule qui permet une expression explicite de $A_2$ en fonction des $b_2$, $c_2$ et $B_2$ connus du triangle sphérique. Si nous déterminons d'abord $C_2$, nous pourrons toutefois appliquer une des formules supplémentaires de \ref{section:ExtraFormules}}
+{Er is in het (klassiek) formularium geen formule die toelaat om $A_2$ expliciet uit te drukken in functie van de gekende $b_2$, $c_2$ en $B_2$ van de boldriehoek. Als we eerst $C_2$ bepalen, kunnen we echter één van de bijkomende formules van \ref{section:ExtraFormules} toepassen}.
+%\newpage
+\taal{Vu le type d'observation nous nous attendons à un $C_2$ se trouvant dans le \emph{quadrant I}, donc on se contente de l'application de la règle des sinus}{Gezien de aard van de waarneming, kunnen we ons verwachten aan een $C_2$ die zich in \emph{kwadrant I} bevindt, dus we kunnen in dit geval (!) tevreden zijn met het zonder meer toepassen van de sinusregel}~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+      \displaystyle\frac{\sin C_2}{\sin c_2} &=& \displaystyle\frac{\sin B_2}{\sin b_2} \\ \\
+      \sin C_2 &=& \displaystyle\frac{\sin B_2 \sin c_2}{\sin b_2} = \numprint{0.921900} \\ \\
+      C_2 &=& \degprint{67.2054} = \dmsprint{67}{12}{19}
+      \end{array}
+  \end{eqnarray*}
+
+\taal{Comme déjà annoncé, le seul moyen de pouvoir continuer la résolution, est d’appliquer une des formules supplémentaires de \ref{section:ExtraFormules}, notamment}{Zoals reeds aangekondigd, kunnen we nu enkel verder, mits één van de aanvullende formules van \ref{section:ExtraFormules} toe te passen, namelijk}
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+      \displaystyle\cos A_2 &=& \displaystyle\frac{\sin B_2 \sin C_2 \cos b_2 \cos c_2 - \cos B_2 \cos C_2}{1 - \sin B_2 \sin C_2 \sin b_2 \sin c_2} = \numprint{0.704205} \\ \\
+      A_2 &=& \cbl{\degprint{45.2347} = \dmsprint{45}{14}{05} = \mbox{ LHA}} \\ \\
+      \cbl{\lambda_{\text{landing}}}&=& \alpha_{\star} + \mbox{ LHA} - { GST} =\degprint{-032.8203}=\dmsprint{-032}{49}{13} \cbl{=\hdmsprint{W}{032}{49}{13}}
+      \end{array}
+  \end{eqnarray*}
+
+\taal{Pour calculer la longitude}{Om de lengteligging} $\lambda_{\text{dept}}$ \taal{du point de départ, il faut retourner vers le $A_1$ qu'on a déterminé dans le premier triangle sphérique (voir \emph{Question 3})}{van het vertrekpunt te berekenen, moeten we terugkeren naar de $A_1$ die we in de eerste boldriehoek bepaalden (zie \emph{Vraag 3})}~: $A_1 = \degprint{35.7409}$. \taal{Le point de départ se trouve à l'est par rapport au}{Het vertrekpunt bevindt zich ten oosten van} $\lambda_{\text{landing}}$ \taal{(dont on dispose déjà), donc il faudra \textbf{ajouter} ce}{(waar we reeds over beschikken), dus we moeten deze} $\Delta\lambda$ \taal{}{\textbf{toevoegen}} \taal{à}{aan} $\lambda_{\text{landing}}$~:
+\begin{eqnarray*}
+      \cbl{\lambda_{\text{dept}}}&=& \lambda_{\text{landing}} + A_1 =\degprint{+002.9204}=\dmsprint{+002}{55}{14} \cbl{= \hdmsprint{E}{002}{55}{14}}
+  \end{eqnarray*}
+
+\taal{Les coordonnées géographiques du point de départ de la navigation et de l’endroit de l’atterrissage de détresse sont désormais connus, notamment un point de départ à plus ou moins 40 km à l’est de}{De geografische coördinaten van zowel het vertrekpunt van de navigatie als van de locatie van de noodlanding zijn nu gekend, namelijk een vertrekplaats op zowat 40 km ten oosten van} \textsc{Cotonou} (\textsc{Benin}), \taal{et un site d’atterrissage quelque part devant la côte du \textsc{Brésil} (Figure}{en een noodlanding ergens voor de kust van \textsc{Brazilië} (Figuur}~\ref{fig:Nav_3_3}).
+\begin{figure}[!ht]\newpage 
+    \begin{center}
+      \scalebox{0.65}{\input{./FIGS/Nav_3_3_withDot.pdf_t}}
+      \caption{\taal{Point initial de la navigation et endroit de l’atterrissage de detresse sont désormais connus}{Beginpunt van navigatie en locatie van noodlanding zijn nu gekend}}
+      \label{fig:Nav_3_3}
+    \end{center}
+  \end{figure}
+
+
+%\taal{}{\newpage}
+\textbf{\cbl{\taal{Question 7~: Sous quel angle avec l'horizon a-t-on observé l'étoile}{\newpage Vraag 7~: Onder welke hoek ten opzichte van de horizon heeft men de ster waargenomen}~?}}
+
+\taal{Il suffit de déterminer}{Het volstaat} $a_2$  ($=z_{\star}=\degprint{90}-h_{\star}$) \taal{dans le triangle sphérique de la Figure}{te bepalen in de boldriehoek van Figuur}~\vref{fig:OefNoodldg2}. \taal{Application de la règle des cosinus}{Toepassing van de cosinus-regel}~:
+  \begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+            \cos a_2 & = & \cos b_2 \cos c_2 + \sin b_2 \sin c_2 \cos A_2 = \numprint{0.664442} \\ \\
+a_2 & = & \degprint{48.3605} = \dmsprint{48}{21}{38} \\ \\
+\cbl{h_{\star}} & = & \degprint{90} - a_2 \cbl{= +\degprint{41.6395} = +\dmsprint{41}{38}{22}} \\
+      \end{array}
+  \end{eqnarray*}
+(\taal{la solution alternative pour $a_2$ n'a pas de sens}{de alternatieve oplossing voor $a_2$ heeft geen zin})
+
+
+%\newpage
+\textbf{\cbl{\taal{Question 8~: Calculez les coordonnées du point le plus au sud qui est atteint lors de la navigation en grand cercle entre le point de départ et l’endroit d’atterrissage}{Vraag 8~: Bereken de coördinaten van het meest zuidelijke punt dat wordt bereikt bij de grootcirkelnavigatie tussen de vertrek- en landingsplaats.}}}
+
+\taal{Partant du triangle sphérique dans le Figure}{Vertrekkend van de boldriehoek in Figuur}~\vref{fig:OefNoodldg1}, \taal{nous en construisons un nouveau, inscrit dans le précédent, notamment avec}{construeren we er een nieuwe, ingeschreven in de vorige, namelijk met}
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+    c_3 &=& c_1=\degprint{90}-\varphi_{dep}\\
+B_3 &=& B_1 = \degprint{360}-A’_{dep} \\
+C_3 &=& \degprint{90}
+      \end{array}
+  \end{eqnarray*}
+\taal{comme ont l’a déjà fait (dans des exercices précédents) pour rechercher le point le plus au nord, avec}{zoals we reeds eerder deden om (in vorige oefeningen) het meest noordelijke punt te zoeken, met} $C_3 = \degprint{90}$, \taal{parce qu’également ici l’orthodrome doit localement être tangent au cercle parallèle local pour le point recherché le long de la navigation}{omdat voor het gezochte punt langsheen de navigatie ook hier de orthodroom lokaal rakend moet zijn aan de lokale parallelcirkel}.
+
+\taal{Application d’une formule des \emph{4 éléments consécutifs}}
+{Toepassing van één van de formules van de \emph{4 opeenvolgende elementen}}~:
+ \begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+      \cot c_3 \sin a_3 - \cot C_3 \sin B_3 &=& \cos a_3 \cos B_3 \\ 
+\cot c_3 \sin a_3 - \cot \degprint{90} \sin B_3 &=& \cos a_3 \cos B_3 \\ 
+\cot c_3 \sin a_3  &=& \cos a_3 \cos B_3 \\ 
+\tan a_3 &=& \cos a_3 . \tan c_3 = \numprint{-4.489032} \\ \\ 
+a_3 &=& -\degprint{77.44155} =  +\degprint{282.55845}= +\dmsprint{282}{33}{30} \\
+      \begin{array}[!ht]{lcl}
+\mbox{\taal{ou}{of}}\\
+      \end{array}
+&=& +\degprint{102.55845}= +\dmsprint{102}{33}{30}
+      \end{array}
+  \end{eqnarray*}
+  \taal{Dans la \textit{Question 3} on a toutefois déterminé que}{In \textit{Vraag 3} bepaalden we echter dat} $a_1=\degprint{40.8825}=\dmsprint{40}{52}{57}$ \taal{(sur le même arc orthodrome que $a_3$), et ceci est mis en opposition avec deux solutions-candidat pour}{(op dezelfde orthodrome boog als $a_3$), en dit staat tegenover twee kandidaat-oplossingen voor} $a_3$, \taal{qui sont tous deux}{die beiden} $>a_1$.\\ \cbl{\taal{Ceci signifie simplement que le point recherché \textit{le plus au sud} de l’orthodrome se situe \textbf{au-delà} de l’endroit d’atterrissage. Le point le plus au sud de cette navigation et donc simplement l’endroit- même d’atterrissage}{Dit wil eenvoudigweg zeggen dat het gezochte \textit{meest zuidelijke} punt van de orthodroom zich \textbf{voorbij} de landingsplaats bevindt. Het meest zuidelijke punt van deze navigatie is dus gewoon de landingsplaats zelf}.}
