@@ -89,15 +89,16 @@ $\cbl{t_{\text{landing}}}=\hmprint{17}{00}+\hmprint{6}{30}-\hmprint{2}{23}\cbl{=
 
 \textbf{\cbl{\taal{Question 4~: Quel est l'azimut lors de l'atterrissage de détresse}{Vraag 4~: Welke is de azimut bij de noodlanding}}}~?
 
-\taal{Ceci nécessite le calcul de}{Dit vraagt de berekening van} $C_1$. \taal{Vu le type de navigation, on peut s'attendre à un résultat pour}{Gezien het type navigatie, kan men zich voor} $C_1$ \taal{dans le \emph{quadrant I}, donc on se contente de l'application de la règle des sinus pour trouver}{verwachten aan een resultaat binnen het \emph{kwadrant I}, dus we kunnen ons beperken tot de toepassing van de sinus-regel voor het vinden van} $C_1$~:
-\begin{eqnarray*}
-      \displaystyle\frac{\sin C_1}{\sin c_1} &=& \displaystyle\frac{\sin A_1}{\sin a_1} \\ \\
-      \sin C_1 &=& \displaystyle\frac{\sin A_1 \sin c_1}{\sin a_1} = \numprint{0.886967} \\ \\
-      C_1 &=& \degprint{62.494619} = \dmsprint{62}{29}{40.63} \\ \\
-      \cbl{A'_{\text{landing}}}&=&C_1+\degprint{180}= \dmsprint{242}{29}{40.63}\cbl{= \degprint{242}} \\
-  \end{eqnarray*}
+\taal{Ceci nécessite le calcul de}{Dit vraagt de berekening van} $C_1$. \taal{Pour éviter le doute pour la solution à retenir pour}{Om twijfel te vermijden over de te weerhouden oplossing voor} $C_1$, \taal{il est préférable de se servir de la formules des 3 angles et 1 côté}{is het raadzaam om gebruik te maken van de formule voor 3 hoeken en 1 zijde}~:
 
-\taal{En cas de doute, le résultat peut être vérifié en se servant d’une autre formule de la trigonométrie sphérique}{Bij twijfel kan het resultaat worden nagekeken worden aan de hand van een andere formule van de boldriehoeksmeetkunde}.
+ \begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+      \cos C_1 &=& -\cos A_1 \cos B_1 + \sin A_1 \sin B_1 \cos c_1 \\ \\
+      \cos C_1 &=& \numprint{0.461832}\\ \\
+      C_1 &=& \degprint{62.494619} = \dmsprint{62}{29}{40.63}\\ \\
+      \cbl{A'_{\text{landing}}}&=&C_1+\degprint{180}= \dmsprint{242}{29}{40.63}\cbl{= \degprint{242}}
+      \end{array}
+  \end{eqnarray*}
 
 
 \textbf{\cbl{\taal{Question 5~: Imaginons une navigation alternative pour rejoindre la position de l'atterrissage à partir du point de départ, ne suivant qu'une portion de cercle parallèle et une portion de cercle méridien (ou l'inverse).\\ Est-ce que la navigation \emph{méridien-après-parallèle} est la plus courte des deux, ou bien \emph{parallèle-après-méridien}~? Calculez la longueur de cette (la plus courte des deux possibilités) navigation alternative}
@@ -214,6 +215,8 @@ $\alpha +$ LHA $= \lambda +$ GST
       \end{array}
   \end{eqnarray*}
 
+\taal{L'éventuel doute qui persisterait concernant le choix correct du quadrant pour $C_2$, sera levé après la question 7 (voir plus bas)}{De eventuele twijfel die eventueel nog zou blijven aangaande de kwadrantkeuze voor $C_2$ zal worden opgeheven na vraag 7 (zie verder)}.
+
 \taal{Comme déjà annoncé, le seul moyen de pouvoir continuer la résolution, est d’appliquer une des formules supplémentaires de \ref{section:ExtraFormules}, notamment}{Zoals reeds aangekondigd, kunnen we nu enkel verder, mits één van de aanvullende formules van \ref{section:ExtraFormules} toe te passen, namelijk}
 \begin{eqnarray*}
       \begin{array}[!ht]{rcl}
@@ -252,6 +255,27 @@ a_2 & = & \degprint{48.3605} = \dmsprint{48}{21}{38} \\ \\
 (\taal{la solution alternative pour $a_2$ n'a pas de sens}{de alternatieve oplossing voor $a_2$ heeft geen zin})
 
 
+\textbf{\cbl{\taal{Contrôle de la solution alternative pour l'angle}{\newpage Nazicht van de alternatieve oplossing voor de hoek} $C_2$}}
+
+\taal{Ci-dessous, les calculs des questions 6 et 7 sont repris pour la solution alternative pour l'angle}{Hieronder worden de berekeningen van vragen 6 en 7 hernomen voor de alternatieve oplossing voor de hoek} $C_2$~:
+\begin{eqnarray*}
+      \begin{array}[!ht]{rcl}
+      C_2 &=& \degprint{112.7946} = \dmsprint{112}{47}{41}\\ \\
+      \displaystyle\cos A_2 &=& \displaystyle\frac{\sin B_2 \sin C_2 \cos b_2 \cos c_2 - \cos B_2 \cos C_2}{1 - \sin B_2 \sin C_2 \sin b_2 \sin c_2} = \numprint{-0.317388} \\ \\
+      A_2 &=& \cbl{\degprint{108.50502} = \dmsprint{105}{30}{18} = \mbox{ LHA}} \\ \\
+      \cbl{\lambda_{\text{landing}}}&=& \alpha_{\star} + \mbox{ LHA} - { GST} =\degprint{+030.4500}=\dmsprint{+030}{27}{00} \cbl{=\hdmsprint{E}{030}{27}{00}}\\ \\
+      \cbl{\lambda_{\text{dept}}}&=& \lambda_{\text{landing}} + A_1 =\degprint{+066.1908}=\dmsprint{+066}{11}{27} \cbl{= \hdmsprint{E}{066}{11}{27}} \\ \\
+       \cos a_2 & = & \cos b_2 \cos c_2 + \sin b_2 \sin c_2 \cos A_2 = \numprint{-0.060422} \\ \\
+a_2 & = & \degprint{93.4641} = \dmsprint{93}{27}{51} \\ \\
+\cbl{h_{\star}} & = & \degprint{90} - a_2 \cbl{= -\degprint{3.4641} = -\dmsprint{3}{27}{51}}
+      \end{array}
+  \end{eqnarray*}
+
+
+\taal{Cette solution corresponderait à l'observation d'un astre se trouvant en dessous de l'horizon}{Deze oplossing zou overeenstemmen met de waarneming naar een hemellichaam onder de horizon} ($h_{\star}<\degprint{0}$), \taal{ce qui n'a bien entendu pas de sens. C'est donc bien la solution de $C_2$ du premier quadrant qu'il y a lieu de retenir comme la solution correcte}{hetgeen uiteraard geen zin heeft. Het is dus wel degelijk de oplossing voor $C_2$ binnen het eerste kwadrant die men als juiste oplossing moet weerhouden}.
+
+
+\taal{\newpage}{}
 %\newpage
 \textbf{\cbl{\taal{Question 8~: Calculez les coordonnées du point le plus au sud qui est atteint lors de la navigation en grand cercle entre le point de départ et l’endroit d’atterrissage}{Vraag 8~: Bereken de coördinaten van het meest zuidelijke punt dat wordt bereikt bij de grootcirkelnavigatie tussen de vertrek- en landingsplaats.}}}
 
