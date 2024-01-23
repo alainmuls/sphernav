@@ -1,0 +1,58 @@
+\documentclass[french,12pt]{article}
+
+\usepackage[french]{babel}
+\usepackage{graphicx}
+\usepackage{color}
+\usepackage{a4wide}
+\usepackage{xspace}
+\usepackage{enumerate}
+\usepackage{indentfirst}
+\usepackage{epsfig}
+\usepackage{epsf}
+\usepackage{enumerate}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{tabularx}
+\usepackage{multicol}
+\usepackage{multirow}
+\usepackage{fancyhdr}
+\usepackage[french]{varioref}
+\usepackage{amssymb}
+\usepackage{times}
+% \usepackage{mathptm}
+\usepackage[latin1]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{numprint}
+\usepackage{SIunits}
+
+\begin{document}
+
+
+\section*{MGRS -- Formulary} % (fold)
+\label{sec:mgrs}
+
+
+  \begin{description}
+    \item[Zone numbers]: \textbf{01} to \textbf{60} covering $\lambda \in \left[ -\degprint{180} \ldots{} +\degprint{180} \right]$
+
+    \item[First letter]: using letters \textbf{C \ldots{} X} of (adapted) alphabet covering  $\varphi \in \left[ -\degprint{80} \ldots{} +\degprint{84} \right]$ starting from South and building up towards North
+
+    \item[Second letter]: depends on modulo of Zone number:
+    \begin{itemize}
+      \item zone number = $3 k + 1$ $\rightarrow$ use of letters \textbf{A \ldots{} H}
+      \item zone number = $3 k + 2$ $\rightarrow$ use of letters \textbf{J \ldots{} R}
+      \item zone number = $3 k$ $\rightarrow$ use of letters \textbf{S \ldots{} Z}
+    \end{itemize}
+
+    \item[Third letter]: 20 letters \textbf{A \ldots{} V} used as strips of \numprint[\kilo\meter]{100} building up towards North, starting from equator.
+
+    \begin{tabular}{c|c}
+      Zone $= 2 m +1$ & Zone $= 2 m$ \\ \midrule
+      \includegraphics[width=.5\textwidth]{./letter3_1.png} & \includegraphics[width=.5\textwidth]{./letter3_2.png}
+    \end{tabular}
+
+  \end{description}
+
+\end{document}
