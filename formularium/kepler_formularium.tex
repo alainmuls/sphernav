@@ -24,6 +24,9 @@
 \usepackage[T1]{fontenc}
 \usepackage{booktabs}
 \usepackage{amsmath}
+\usepackage{numprint}
+\usepackage[squaren]{SIunits}
+% \usepackage{siunitx}
 
 \begin{document}
 
@@ -41,7 +44,8 @@
 
         halve kleine as & $b=a \sqrt{1-e^{2}} \Leftrightarrow e=\sqrt{\frac{a^{2}-b^{2}}{a^{2}}}$ & demi petit axe \\
 
-        afplatting & $f=\frac{a-b}{a}$ & aplatissement \\ [5pt]  & e=\sqrt{f(2-f)} & \\\midrule
+        afplatting & $f=\frac{a-b}{a}$ & aplatissement \\
+        & $e=\sqrt{f(2-f)}$ & \\\midrule
 
         afstand van het perigeum & $r_{p}=a(1-e)$ &  distance du péricentre \\
 
@@ -92,10 +96,10 @@
 
     \begin{tabular}{rclc}
       \toprule
-      $R_{\oplus} = a$ & = & 6378,137 Km & (WGS84) \\
-      $f_{\oplus}$ & = & 1/298,257223563 & (WGS84) \\
-      G & = & 6,672.10$^{-11}$ N m$^{2}$/Kg$^{2}$ \\
-      $\mu_{\oplus} = \text{K}_{\oplus} = \text{GM}_{\oplus}$ & = & 398600,5 Km$^{3}$/s$^{2}$ & (WGS84) \\
+      $R_{\oplus} = a$ & = & \numprint[\kilo\meter]{6378,137} & (WGS84) \\
+      $f_{\oplus}$ & = & 1/\numprint{298,257223563} & (WGS84) \\
+      G & = &  \numprint[\newton\meter\squaren{}\per\kilo\gram\squaren{}]{6.672E-11} \\
+      $\mu_{\oplus} = \text{K}_{\oplus} = \text{GM}_{\oplus}$ & = & \numprint[\kilo\meter\cubed\per\second\squaren{}]{398600.5} \\
       \bottomrule
     \end{tabular}
   \end{center}
